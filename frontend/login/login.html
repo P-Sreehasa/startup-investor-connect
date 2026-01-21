@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <h2>Login</h2>
+
+    <form id="loginForm">
+
+        <div class="form-row">
+            <label class="required">Email</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="form-row">
+            <label class="required">Password</label>
+            <input type="password" name="password" required>
+        </div>
+
+        <div class="form-row">
+            <label class="required">Role</label>
+            <select name="role" required>
+                <option value="startup">Startup</option>
+                <option value="investor">Investor</option>
+            </select>
+        </div>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+</div>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

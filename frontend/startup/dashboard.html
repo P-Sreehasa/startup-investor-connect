@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Startup Dashboard</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<h2>Startup Dashboard</h2>
+
+<p>Welcome! Click below to load your recommended investors.</p>
+
+<button onclick="getRecommendations(1)">Load Recommendations</button>
+
+<h3>Your Top Matches</h3>
+<div id="recommendationBox"></div>
+
+<h3>Compatibility Radar</h3>
+<canvas id="matchRadar" width="300" height="300"></canvas>
+
+<h3>Factor Breakdown</h3>
+<div id="factorBreakdown"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>
