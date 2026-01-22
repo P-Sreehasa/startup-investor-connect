@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Investor Registration</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<h2>Investor Registration</h2>
+
+
+<form id="investorForm">
+
+    <h3>Account Details</h3>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="password" name="password" placeholder="Password" required>
+
+    <h3>Basic Information</h3>
+    <input type="text" name="name" placeholder="Investor Name / Fund Name" required>
+    <input type="text" name="preferred_sectors" placeholder="Preferred Sectors (comma separated)" required>
+
+    <h3>Investment Preferences</h3>
+    <input type="number" name="investment_min" placeholder="Minimum Investment Amount (₹)" required>
+    <input type="number" name="investment_max" placeholder="Maximum Investment Amount (₹)" required>
+    <input type="text" name="stage_preference" placeholder="Stage Preference (Seed, Series A...)" required>
+    <input type="text" name="risk_tolerance" placeholder="Risk Tolerance (Low, Medium, High)" required>
+
+    <h3>Other Details</h3>
+    <input type="text" name="location" placeholder="Location" required>
+    <input type="text" name="business_model_preference" placeholder="Business Model Preference (B2B/B2C)" required>
+    <input type="text" name="investor_type" placeholder="Investor Type (Angel, VC, etc.)" required>
+    <input type="text" name="geography_preference" placeholder="Geography Preference (India, Global...)" required>
+
+    <h3>Interests</h3>
+    <input type="text" name="interest_tags" placeholder="Interest Tags (AI, SaaS, Fintech...)" required>
+    <textarea name="investment_thesis" placeholder="Investment Thesis / Philosophy" rows="4" required></textarea>
+
+    <button type="submit">Register Investor</button>
+</form>
+
+<script src="../main.js"></script>
+
+</body>
+</html>
