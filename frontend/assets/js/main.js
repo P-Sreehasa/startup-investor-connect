@@ -56,7 +56,7 @@ document.addEventListener("submit", async function (e) {
     } else if (form.id === "investorForm") {
         url = `${baseURL}/investor/register`;
     } else {
-        return; // Ignore other forms
+        return; 
     }
 
     const res = await fetch(url, {
@@ -66,12 +66,19 @@ document.addEventListener("submit", async function (e) {
     });
 
     const result = await res.json();
-    if (!res.ok) return alert(result.error || "Registration failed.");
 
-    // save token and redirect
+    if (!res.ok) {
+        alert(result.error || "Registration failed");
+        return;
+    }
+
+// save token and redirect
     setToken(result.token);
     localStorage.setItem("user_id", result.id);
-    localStorage.setItem("user_role", form.id === "startupForm" ? "startup" : "investor");
+    localStorage.setItem(
+        "user_role",
+        form.id === "startupForm" ? "startup" : "investor"
+    );
 
     if (form.id === "startupForm") {
         window.location.href = "dashboard.html";
@@ -104,8 +111,8 @@ async function authFetch(url, options = {}) {
 async function getStartupRecommendations() {
     try {
         const res = await authFetch(`${baseURL}/recommend/startup`);
-        const list = await res.json();
-        displayRecommendations(list);
+        const data = await res.json();
+        displayRecommendations(data.results || []);
     } catch (e) {
         console.error(e);
     }
@@ -115,8 +122,9 @@ async function getStartupRecommendations() {
 async function getInvestorRecommendations() {
     try {
         const res = await authFetch(`${baseURL}/recommend/investor`);
-        const list = await res.json();
-        displayInvestorRecommendations(list);
+        const data = await res.json();
+        console.log("Investor recs payload:", data);
+        displayInvestorRecommendations(data.results || []);
     } catch (e) {
         console.error(e);
     }
@@ -297,9 +305,6 @@ function displayRecommendations(recommendations) {
         });
     });
 }
-
-
-
 function displayInvestorRecommendations(recs) {
     const container = document.getElementById("investorRecommendationBox");
     if (!container) {
@@ -382,14 +387,53 @@ function displayInvestorRecommendations(recs) {
 
 
 // AUTO LOAD DASHBOARD
+
 document.addEventListener("DOMContentLoaded", function () {
     const p = window.location.pathname;
+
+    if (p.includes("details.html")) {
+        loadDeepDive();
+        return;
+    }
+
     if (p.includes("startup/dashboard.html")) {
         getStartupRecommendations();
     } else if (p.includes("investor/dashboard.html")) {
         getInvestorRecommendations();
     }
+
+    if (document.getElementById("feed")) {
+        fetchFeed();
+    }
+
+    if (document.getElementById("matchesBox")) {
+        fetchMatches();
+    }
 });
+
+
+/*
+document.addEventListener("DOMContentLoaded", function () {
+    const p = window.location.pathname;
+
+    // Existing analytical mode 
+    if (p.includes("startup/dashboard.html")) {
+        getStartupRecommendations();
+    } else if (p.includes("investor/dashboard.html")) {
+        getInvestorRecommendations();
+    }
+
+    // Discovery feed auto-load 
+    if (document.getElementById("feed")) {
+        fetchFeed();
+    }
+
+    if (document.getElementById("matchesBox")) {
+        fetchMatches();
+    }
+});
+*/
+
 
 
 // Wrapper to allow inline calls like onclick="getRecommendations()" 
@@ -494,3 +538,231 @@ function displayBars(containerElement, breakdown) {
         containerElement.appendChild(row);
     });
 }
+
+let feedOffset = 0;
+const feedLimit = 5;
+
+function getRole() {
+    return localStorage.getItem("user_role");
+}
+
+/*function getFeedEndpoint() {
+    const role = getRole();
+    return role === "startup"
+        ? `${baseURL}/recommend/startup`
+        : `${baseURL}/recommend/investor`;
+}*/
+
+function getTargetRole() {
+    return getRole() === "startup" ? "investor" : "startup";
+}
+
+
+async function fetchFeed() {
+    try {
+        const role = getRole();
+
+        const endpoint =
+            role === "startup"
+                ? `${baseURL}/recommend/startup?limit=${feedLimit}&offset=${feedOffset}`
+                : `${baseURL}/recommend/investor?limit=${feedLimit}&offset=${feedOffset}`;
+
+        const res = await authFetch(endpoint);
+        const data = await res.json();
+
+        renderFeedCards(data.results || []);
+        feedOffset += feedLimit;
+    } catch (e) {
+        console.error("Feed error:", e);
+    }
+}
+
+
+function renderFeedCards(items) {
+    const container = document.getElementById("feed");
+    if (!container) return;
+
+    items.forEach(item => {
+        const id = item.investor_id || item.startup_id;
+
+        const card = document.createElement("div");
+        card.className = "recommend-card";
+
+        card.innerHTML = `
+            <div class="rec-header">
+                <h3 class="rec-title">${escapeHtml(item.name || "Profile")}</h3>
+            </div>
+
+            <div class="rec-expl">
+                <strong>Shown because:</strong>
+                <div class="key-reasons">
+                    ${(item.why_shown || ["Overall compatibility"])
+                        .map(r => `<span class="reason-badge">${escapeHtml(r)}</span>`)
+                        .join("")}
+                </div>
+            </div>
+
+            <div class="rec-actions">
+                <button class="small-btn" 
+                    onclick="sendInteraction(${id}, 'interested', this)">
+                    ❤️ Interested
+                </button>
+                
+                <button class="small-btn" 
+                    onclick="sendInteraction(${id}, 'skipped', this)">
+                    ❌ Skip
+                </button>
+                
+                <button class="small-btn"
+                    onclick="viewPreviewDetails(${id})">
+                    🔍 View Details
+                </button>
+            </div>
+        `;
+
+        container.appendChild(card);
+    });
+}
+
+let UI_STATE = "FEED";
+function openDeepDive(profileId) {
+   UI_STATE = "DETAILS";
+   hideFeed();
+   renderDeepDive(profileId);
+}
+
+async function sendInteraction(toUserId, action, btn) {
+    try {
+        const res = await authFetch(`${baseURL}/interact`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                to_user_id: toUserId,
+                to_role: getTargetRole(),
+                action: action
+            })
+        });
+
+        const result = await res.json();
+        if (result.match) showMatchPopup();
+
+        const card = btn.closest(".recommend-card");
+        if (card) card.remove();
+    } catch (e) {
+        console.error("Interaction failed:", e);
+    }
+}
+
+
+async function fetchMatches() {
+    try {
+        const res = await authFetch(`${baseURL}/matches`);
+        const matches = await res.json();
+        renderMatches(matches);
+    } catch (e) {
+        console.error("Match fetch failed", e);
+    }
+}
+
+function renderMatches(matches) {
+    const box = document.getElementById("matchesBox");
+    if (!box) return;
+
+    box.innerHTML = "";
+
+    if (!matches.length) {
+        box.innerHTML = "<p class='small'>Matches appear only after both sides show interest.</p>";
+        return;
+    }
+
+    matches.forEach(m => {
+        const div = document.createElement("div");
+        div.className = "recommend-card";
+        div.innerHTML = `
+            <strong>${escapeHtml(m.name)}</strong>
+            <p class="small">You both showed interest</p>
+        `;
+        box.appendChild(div);
+    });
+}
+
+function showMatchPopup() {
+    const popup = document.createElement("div");
+    popup.style.position = "fixed";
+    popup.style.top = "0";
+    popup.style.left = "0";
+    popup.style.right = "0";
+    popup.style.bottom = "0";
+    popup.style.background = "rgba(0,0,0,0.5)";
+    popup.style.display = "flex";
+    popup.style.alignItems = "center";
+    popup.style.justifyContent = "center";
+    popup.style.zIndex = "9999";
+
+    popup.innerHTML = `
+        <div style="background:#fff;padding:28px;border-radius:12px;text-align:center;max-width:320px">
+            <h2>It’s a Match!</h2>
+            <p>You both showed interest.</p>
+            <button onclick="this.closest('div').parentElement.remove()">Close</button>
+        </div>
+    `;
+
+    document.body.appendChild(popup);
+}
+
+
+window.viewPreviewDetails = async function (profileId) {
+    try {
+        // Store selected profile temporarily
+        localStorage.setItem("preview_profile_id", profileId);
+
+        // Navigate to deep-dive view (modal or page)
+        window.location.href = "details.html";
+
+    } catch (e) {
+        console.error("Failed to open preview:", e);
+    }
+};
+
+async function loadDeepDive() {
+    const profileId = localStorage.getItem("preview_profile_id");
+    if (!profileId) return;
+
+    const role = localStorage.getItem("user_role");
+    const endpoint =
+        role === "startup"
+            ? `${baseURL}/recommend/startup`
+            : `${baseURL}/recommend/investor`;
+
+    const res = await authFetch(endpoint);
+    const data = await res.json();
+
+    // find the selected profile
+    const match = (data.results || []).find(
+        p => (p.investor_id || p.startup_id) == profileId
+    );
+
+    if (!match) {
+        alert("Details not found.");
+        return;
+    }
+
+    // Render
+    document.getElementById("detailsHeader").innerHTML =
+        `<strong>${escapeHtml(match.name)}</strong>`;
+
+    document.getElementById("scoreBox").innerHTML =
+        `<h1>${Math.round(match.score)}%</h1>`;
+
+    renderRadar("detailRadar", match.breakdown);
+    displayBars(
+        document.getElementById("detailBreakdown"),
+        match.breakdown
+    );
+
+    document.getElementById("detailExplanation").innerHTML =
+        formatExplanation(match.explanation);
+}
+
+
+

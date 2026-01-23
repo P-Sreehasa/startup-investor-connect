@@ -7,6 +7,7 @@ from ml.ranker import rank_investors, rank_startups
 from ml.explain import explain_match
 from utils.auth_utils import hash_password, check_password, create_jwt, decode_jwt
 from functools import wraps
+from ml.micro_explain import micro_explanations
 
 
 # SERVE FRONTEND STATIC FILES
@@ -58,6 +59,22 @@ def fetch_startup_by_id(cursor, id):
 def fetch_investor_by_id(cursor, id):
     cursor.execute("SELECT * FROM investors WHERE id=%s", (id,))
     return cursor.fetchone()
+
+
+def check_mutual_interest(cursor, from_id, from_role, to_id, to_role):
+    """
+    Checks whether the opposite user has already marked
+    the current user as 'interested'.
+    """
+    query = """
+    SELECT 1 FROM interactions
+    WHERE from_user_id=%s AND from_role=%s
+      AND to_user_id=%s AND to_role=%s
+      AND action='interested'
+    """
+    cursor.execute(query, (to_id, to_role, from_id, from_role))
+    return cursor.fetchone() is not None
+
 
 
 # REGISTER STARTUP (with email+password)
@@ -171,6 +188,20 @@ def login():
     return jsonify({"message": "Logged in", "token": token, "id": user["id"]})
 
 
+def get_excluded_user_ids(cursor, from_user_id, from_role, to_role):
+    query = """
+    SELECT to_user_id
+    FROM interactions
+    WHERE from_user_id = %s
+      AND from_role = %s
+      AND to_role = %s
+      AND action IN ('interested', 'skipped', 'saved')
+    """
+    cursor.execute(query, (from_user_id, from_role, to_role))
+    rows = cursor.fetchall()
+    return {row["to_user_id"] for row in rows}
+
+
 # RECOMMEND - startup uses investors ranked (Protected by JWT, verifies role=startup)
 @app.get("/recommend/startup")
 @jwt_required
@@ -181,6 +212,11 @@ def recommend_for_startup():
         return jsonify({"error": "Only startups can access this"}), 403
 
     startup_id = payload.get("id")
+
+    # Pagination
+    limit = int(request.args.get("limit", 10))
+    offset = int(request.args.get("offset", 0))
+
     conn = get_db_connection()
     cursor = conn.cursor(dictionary=True)
 
@@ -188,17 +224,42 @@ def recommend_for_startup():
     if not startup:
         return jsonify([])
 
+    # Fetch all investors
     cursor.execute("SELECT * FROM investors")
     investors = cursor.fetchall()
+
+    # Fetch excluded investors (already interacted)
+    excluded_ids = get_excluded_user_ids(
+        cursor,
+        from_user_id=startup_id,
+        from_role="startup",
+        to_role="investor"
+    )
+
     cursor.close()
     conn.close()
 
+    # Rank all investors
     ranked = rank_investors(startup, investors)
-    for r in ranked:
-        inv = next(i for i in investors if i["id"] == r["investor_id"])
-        r["explanation"] = explain_match(startup, inv, r["score"])
 
-    return jsonify(ranked)
+    # Filter out excluded
+    filtered = [
+        r for r in ranked
+        if r["investor_id"] not in excluded_ids
+    ]
+
+    # Paginate like a feed
+    feed = filtered[offset: offset + limit]
+
+    for item in feed:
+        item["why_shown"] = micro_explanations(item.get("breakdown"))
+
+    return jsonify({
+        "total_candidates": len(filtered),
+        "offset": offset,
+        "limit": limit,
+        "results": feed
+    })
 
 
 # RECOMMEND - investor uses startups ranked (protected)
@@ -210,24 +271,153 @@ def recommend_for_investor():
         return jsonify({"error": "Only investors can access this"}), 403
 
     investor_id = payload.get("id")
+
+    limit = int(request.args.get("limit", 10))
+    offset = int(request.args.get("offset", 0))
+
     conn = get_db_connection()
     cursor = conn.cursor(dictionary=True)
+
     investor = fetch_investor_by_id(cursor, investor_id)
     if not investor:
         return jsonify([])
 
     cursor.execute("SELECT * FROM startups")
     startups = cursor.fetchall()
+
+    excluded_ids = get_excluded_user_ids(
+        cursor,
+        from_user_id=investor_id,
+        from_role="investor",
+        to_role="startup"
+    )
+
     cursor.close()
     conn.close()
 
-    # rank_startups should be implemented similar to rank_investors
+ # rank_startups should be implemented similar to rank_investors
     ranked = rank_startups(investor, startups)
-    for r in ranked:
-        su = next(s for s in startups if s["id"] == r["startup_id"])
-        r["explanation"] = explain_match(su, investor, r["score"])
 
+    filtered = [
+        r for r in ranked
+        if r["startup_id"] not in excluded_ids
+    ]
+
+    feed = filtered[offset: offset + limit]
+
+    for item in feed:
+        item["why_shown"] = micro_explanations(item.get("breakdown"))
+
+    return jsonify({
+        "total_candidates": len(filtered),
+        "offset": offset,
+        "limit": limit,
+        "results": feed
+    })
     return jsonify(ranked)
+
+@app.post("/interact")
+@jwt_required
+def interact():
+    payload = request.user
+    from_user_id = payload.get("id")
+    from_role = payload.get("role")
+
+    data = request.json or {}
+    to_user_id = data.get("to_user_id")
+    to_role = data.get("to_role")
+    action = data.get("action")
+
+    if not to_user_id or not to_role or not action:
+        return jsonify({"error": "to_user_id, to_role, and action are required"}), 400
+
+    if action not in ("interested", "skipped", "saved"):
+        return jsonify({"error": "Invalid action"}), 400
+
+    if from_role == to_role:
+        return jsonify({"error": "Cross-role interaction only"}), 400
+
+    conn = get_db_connection()
+    cursor = conn.cursor(dictionary=True)
+
+    try:
+        insert_query = """
+        INSERT IGNORE INTO interactions
+        (from_user_id, from_role, to_user_id, to_role, action)
+        VALUES (%s, %s, %s, %s, %s)
+        """
+        cursor.execute(insert_query, (
+            from_user_id, from_role,
+            to_user_id, to_role,
+            action
+        ))
+        conn.commit()
+
+        mutual = False
+        if action == "interested":
+            mutual = check_mutual_interest(
+                cursor,
+                from_user_id, from_role,
+                to_user_id, to_role
+            )
+
+        return jsonify({
+            "status": "ok",
+            "action": action,
+            "mutual_interest": mutual
+        })
+
+    except Exception as e:
+        conn.rollback()
+        return jsonify({"error": "Database error", "details": str(e)}), 500
+
+    finally:
+        cursor.close()
+        conn.close()
+
+
+@app.get("/matches")
+@jwt_required
+def get_matches():
+    payload = request.user
+    user_id = payload.get("id")
+    role = payload.get("role")
+
+    opposite_role = "investor" if role == "startup" else "startup"
+
+    conn = get_db_connection()
+    cursor = conn.cursor(dictionary=True)
+
+    query = """
+    SELECT i1.to_user_id AS match_id
+    FROM interactions i1
+    JOIN interactions i2
+      ON i1.from_user_id = i2.to_user_id
+     AND i1.to_user_id = i2.from_user_id
+     AND i1.action = 'interested'
+     AND i2.action = 'interested'
+    WHERE i1.from_user_id = %s
+      AND i1.from_role = %s
+      AND i1.to_role = %s
+    """
+    cursor.execute(query, (user_id, role, opposite_role))
+    matches = cursor.fetchall()
+
+    results = []
+
+    for m in matches:
+        if opposite_role == "investor":
+            cursor.execute("SELECT id, name, investor_type FROM investors WHERE id=%s", (m["match_id"],))
+        else:
+            cursor.execute("SELECT id, name, sector FROM startups WHERE id=%s", (m["match_id"],))
+        profile = cursor.fetchone()
+        if profile:
+            results.append(profile)
+
+    cursor.close()
+    conn.close()
+
+    return jsonify(results)
 
 
 # Run
