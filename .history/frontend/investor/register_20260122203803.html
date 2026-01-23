@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Investor Registration</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Investor Registration</h2>
+
+    <!-- <form id="investorForm"> -->
+        <form method="POST" action="/investor/register">
+
+
+        <h3>Account Details</h3>
+        <div class="form-row">
+            <label class="required">Email</label>
+            <input type="email" name="email" required>
+        </div>
+
+        <div class="form-row">
+            <label class="required">Password</label>
+            <input type="password" name="password" required>
+        </div>
+
+        <h3>Basic Information</h3>
+
+        <div class="form-grid-2">
+
+            <div class="form-row">
+                <label class="required">Investor Name</label>
+                <input type="text" name="name" required>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Preferred Sectors</label>
+                <input type="text" name="preferred_sectors" placeholder="Fintech, SaaS, Healthcare..." required>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Investment Range (₹)</label>
+                <div class="inline-row">
+                    <input type="number" name="investment_min" placeholder="Min" required>
+                    <input type="number" name="investment_max" placeholder="Max" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Stage Preference</label>
+                <input type="text" name="stage_preference" placeholder="Seed, Series A..." required>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Risk Tolerance</label>
+                <select name="risk_tolerance" required>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Location</label>
+                <input type="text" name="location" placeholder="India, Global..." required>
+            </div>
+
+        </div> 
+
+        <h3>Investment Preferences</h3>
+        <div class="form-grid-2">
+
+            <div class="form-row">
+                <label class="required">Business Model Preference</label>
+                <input type="text" name="business_model_preference" placeholder="B2B, B2C, SaaS..." required>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Investor Type</label>
+                <select name="investor_type" required>
+                    <option>Angel Investor</option>
+                    <option>Venture Capital</option>
+                    <option>Corporate VC</option>
+                    <option>Family Office</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Geography Preference</label>
+                <select name="geography_preference" required>
+                    <option>India Only</option>
+                    <option>Global</option>
+                    <option>Asia-Pacific</option>
+                    <option>US & Europe</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label class="required">Interest Tags</label>
+                <input type="text" name="interest_tags" placeholder="AI, Deeptech, Fintech..." required>
+            </div>
+
+        </div>
+
+        <div class="form-row">
+            <label class="required">Investment Thesis</label>
+            <textarea name="investment_thesis" placeholder="Describe your investment strategy..." required></textarea>
+        </div>
+
+        <button type="submit">Register Investor</button>
+
+    </form>
+</div>
+
+<!-- <script src="../assets/js/main.js"></script> -->
+</body>
+</html>

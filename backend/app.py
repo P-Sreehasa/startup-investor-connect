@@ -1,6 +1,6 @@
 # backend/app.py
 import os
-from flask import Flask, request, jsonify
+from flask import Flask, request, jsonify, redirect
 from flask_cors import CORS
 from database.db import get_db_connection
 from ml.ranker import rank_investors, rank_startups 
@@ -120,39 +120,51 @@ def register_startup():
 # REGISTER INVESTOR
 @app.post("/investor/register")
 def register_investor():
-    data = request.json or {}
-    required = ["email", "password", "name", "preferred_sectors", "investment_min", "investment_max", "stage_preference", "risk_tolerance", "location", "business_model_preference", "investor_type", "geography_preference", "interest_tags", "investment_thesis"]
+    data = request.form   # 🔥 THIS IS THE KEY CHANGE
+
+    required = [
+        "email", "password", "name", "preferred_sectors",
+        "investment_min", "investment_max", "stage_preference",
+        "risk_tolerance", "location", "business_model_preference",
+        "investor_type", "geography_preference", "interest_tags",
+        "investment_thesis"
+    ]
+
     for k in required:
         if k not in data:
-            return jsonify({"error": f"Missing {k}"}), 400
+            return f"Missing {k}", 400
 
     pwd_hash = hash_password(data["password"])
+
     conn = get_db_connection()
     cursor = conn.cursor()
+
     query = """
-    INSERT INTO investors (name, email, password_hash, preferred_sectors, investment_min, investment_max, stage_preference,
-        risk_tolerance, location, business_model_preference, investor_type, geography_preference, interest_tags, investment_thesis)
+    INSERT INTO investors
+    (name, email, password_hash, preferred_sectors, investment_min,
+     investment_max, stage_preference, risk_tolerance, location,
+     business_model_preference, investor_type, geography_preference,
+     interest_tags, investment_thesis)
     VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
     """
-    vals = (
-        data.get("name"), data.get("email"), pwd_hash, data.get("preferred_sectors"),
-        data.get("investment_min"), data.get("investment_max"), data.get("stage_preference"),
-        data.get("risk_tolerance"), data.get("location"), data.get("business_model_preference"),
-        data.get("investor_type"), data.get("geography_preference"), data.get("interest_tags"), data.get("investment_thesis")
-    )
-    try:
-        cursor.execute(query, vals)
-        conn.commit()
-        new_id = cursor.lastrowid
-    except Exception as e:
-        conn.rollback()
-        return jsonify({"error": "DB error", "details": str(e)}), 500
-    finally:
-        cursor.close()
-        conn.close()
 
-    token = create_jwt({"id": new_id, "role": "investor", "email": data.get("email")})
-    return jsonify({"message": "Investor registered", "id": new_id, "token": token})
+    vals = (
+        data["name"], data["email"], pwd_hash,
+        data["preferred_sectors"], data["investment_min"],
+        data["investment_max"], data["stage_preference"],
+        data["risk_tolerance"], data["location"],
+        data["business_model_preference"], data["investor_type"],
+        data["geography_preference"], data["interest_tags"],
+        data["investment_thesis"]
+    )
+
+    cursor.execute(query, vals)
+    conn.commit()
+    cursor.close()
+    conn.close()
+
+    # ✅ redirect instead of JSON
+    return redirect("/investor/dashboard")
 
 
 
@@ -315,6 +327,13 @@ def recommend_for_investor():
         "results": feed
     })
     return jsonify(ranked)
+@app.get("/investor/dashboard")
+def investor_dashboard():
+    return app.send_static_file("investor/dashboard.html")
+
+@app.get("/investor/register")
+def investor_register_page():
+    return app.send_static_file("investor/register.html")
 
 @app.post("/interact")
 @jwt_required
