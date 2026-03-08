@@ -1,0 +1,159 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui container" style="max-width: 700px; margin-top: 50px;">
+    <div class="ui segment raised">
+        <h2 class="ui header center aligned text-primary">Startup Registration</h2>
+
+        <form id="startupForm" method="POST" action="/startup/register" class="ui form"
+            onsubmit="return validatePitch()">
+
+            <div class="field">
+                <label>Startup Name <span style="color: red;">*</span></label>
+                <input type="text" name="Name" required placeholder="e.g. Acme Corp">
+            </div>
+
+            <div class="field">
+                <label>Email <span style="color: red;">*</span></label>
+                <input type="email" name="Email" required placeholder="founder@example.com">
+            </div>
+
+            <div class="field">
+                <label>Password <span style="color: red;">*</span></label>
+                <input type="password" name="Password" required minlength="6" placeholder="******">
+                <div class="ui visible message info tiny">
+                    Min 6 chars, 1 uppercase, 1 lowercase, 1 number.
+                </div>
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Sector <span style="color: red;">*</span></label>
+                    <select name="Sector" required class="ui dropdown">
+                        <option value="">Select Sector</option>
+                        {% for s in sectors %}
+                        <option value="{{ s }}">{{ s }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Funding Stage <span style="color: red;">*</span></label>
+                    <select name="Funding_stage" required class="ui dropdown">
+                        <option value="">Select Stage</option>
+                        {% for st in stages %}
+                        <option value="{{ st }}">{{ st }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Location <span style="color: red;">*</span></label>
+                    <select name="Location" required class="ui dropdown search">
+                        <option value="">Select City</option>
+                        {% for c in cities %}
+                        <option value="{{ c }}">{{ c }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Funding Needed (₹) <span style="color: red;">*</span></label>
+                    <select name="Funding_needed" required class="ui dropdown">
+                        <option value="">Select Amount</option>
+                        {% for val, label in inv_values %}
+                        {% if val > 0 %}
+                        <option value="{{ val }}">{{ label }}</option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Team Size <span style="color: red;">*</span></label>
+                    <select name="Team_size" required class="ui dropdown">
+                        <option value="">Select Size</option>
+                        <option value="1-5">1-5 members</option>
+                        <option value="5-10">5-10 members</option>
+                        <option value="10-50">10-50 members</option>
+                        <option value="50-200">50-200 members</option>
+                        <option value="200+">200+ members</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Annual Revenue <span style="color: red;">*</span></label>
+                    <select name="Revenue" required class="ui dropdown">
+                        <option value="">Select Revenue</option>
+                        {% for label, val in rev_ranges %}
+                        <option value="{{ val }}">{{ label }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="field">
+                <!-- Customer Segment Removed -->
+
+                <div class="field">
+                    <label>Elevator Pitch <span style="color: red;">*</span></label>
+                    <textarea name="Pitch_text" id="pitchText" required minlength="50" rows="5"
+                        placeholder="Describe your startup in 50+ characters..."></textarea>
+                    <small id="pitchError" style="color: red; display: none;"></small>
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-top: 20px;">
+                    <a href="/" class="ui button large">Back</a>
+                    <button class="ui button fluid primary large" type="submit">Register Startup</button>
+                </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Initialize Semantic UI Dropdowns
+    $(document).ready(function () {
+        $('.ui.dropdown').dropdown();
+    });
+
+    function validatePitch() {
+        var text = document.getElementById("pitchText").value;
+        var errorSpan = document.getElementById("pitchError");
+
+        // 1. Check repetition (e.g. aaaaa)
+        if (/(.)\1{4,}/.test(text)) {
+            errorSpan.innerText = "Please allow for natural language. Too many repeating characters.";
+            errorSpan.style.display = "block";
+            return false;
+        }
+
+        // 2. Check for gibberish (No spaces in long text)
+        var words = text.trim().split(/\s+/);
+        var avgLen = words.reduce((a, b) => a + b.length, 0) / words.length;
+
+        if (words.length < 5) {
+            errorSpan.innerText = "Please write a descriptive pitch (at least 5 words).";
+            errorSpan.style.display = "block";
+            return false;
+        }
+
+        if (avgLen > 15) {
+            errorSpan.innerText = "Pitch contains suspiciously long words. Please use real sentences.";
+            errorSpan.style.display = "block";
+            return false;
+        }
+
+        // 3. Simple Vowel Check (Approximate)
+        var vowels = text.match(/[aeiou]/gi);
+        if (!vowels || (vowels.length / text.length) < 0.1) {
+            errorSpan.innerText = "Text does not resemble valid English.";
+            errorSpan.style.display = "block";
+            return false;
+        }
+
+        errorSpan.style.display = "none";
+        return true;
+    }
+</script>
+{% endblock %}

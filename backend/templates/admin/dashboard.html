@@ -1,0 +1,411 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui container" style="padding-top: 30px; padding-bottom: 50px;">
+
+    <div class="ui segment profile-segment">
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <div style="background: #F1F5F9; color: var(--accent); padding: 12px; border-radius: 50%;">
+                <i class="shield alternate icon large" style="margin:0;"></i>
+            </div>
+            <div>
+                <h2 class="ui header" style="margin: 0; color: var(--primary);">
+                    Admin Portal
+                    <div class="sub header" style="margin-top: 5px;">Manage all registered users, startups, and
+                        investors.</div>
+                </h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Analytics Section -->
+    <div class="ui grid stackable" style="margin-bottom: 30px;">
+        <div class="ten wide column">
+            <div class="ui segment raised" style="height: 100%;">
+                <h3 class="ui header">Platform Analytics</h3>
+                <canvas id="platformChart" style="max-height: 300px;"></canvas>
+            </div>
+        </div>
+        <div class="six wide column">
+            <div class="ui segment raised"
+                style="height: 100%; display: flex; flex-direction: column; justify-content: center;">
+                <h3 class="ui header">Quick Stats</h3>
+                <div class="ui statistics mini">
+                    <div class="statistic">
+                        <div class="value">{{ stats.startups }}</div>
+                        <div class="label">Startups</div>
+                    </div>
+                    <div class="statistic">
+                        <div class="value">{{ stats.investors }}</div>
+                        <div class="label">Investors</div>
+                    </div>
+                    <div class="statistic">
+                        <div class="value">{{ stats.tickets_open }}</div>
+                        <div class="label">Open Tickets</div>
+                    </div>
+                </div>
+                <div class="ui divider"></div>
+                <div>
+                    <p><b>System Health:</b> <span class="ui label green">Operational</span></p>
+                    <p><b>Database:</b> <span class="ui label green">Connected</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Password Reset Requests Section -->
+    {% if reset_requests %}
+    <h3 class="ui header red">
+        <i class="exclamation triangle icon"></i>
+        <div class="content">Password Reset Requests ({{ reset_requests|length }})</div>
+    </h3>
+
+    <div class="ui segment raised red">
+        <table class="ui celled table">
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in reset_requests %}
+                <tr>
+                    <td>{{ r.id }}</td>
+                    <td><b>{{ r.email }}</b></td>
+                    <td>{{ r.role|capitalize }}</td>
+                    <td>
+                        <button class="ui button red small" onclick="openResetModal('{{ r.id }}', '{{ r.email }}')">
+                            <i class="key icon"></i> Reset Password
+                        </button>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Reset Modal -->
+    <div class="ui modal tiny" id="resetModal">
+        <div class="header">Reset User Password</div>
+        <div class="content">
+            <p>You are reseting password for: <b id="resetEmailDisplay"></b></p>
+            <div class="ui message warning">
+                <div class="header">Security Protocol</div>
+                <ul class="list">
+                    <li>Enter a <b>unique temporary password</b> below.</li>
+                    <li>Copy it and send it to the user SECURELY.</li>
+                    <li>The system will NOT send it for you.</li>
+                </ul>
+            </div>
+
+            <form id="resetForm" method="POST" class="ui form">
+                <div class="field">
+                    <label>Temporary Password</label>
+                    <input type="text" name="temp_password" placeholder="e.g. Temp@UsingName123" required minlength="6">
+                </div>
+                <div class="actions" style="text-align: right; margin-top: 20px;">
+                    <div class="ui button cancel">Cancel</div>
+                    <button type="submit" class="ui button red">Set & Copy</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    {% endif %}
+
+    <!-- Startups Section -->
+    <h3 class="ui header teal">
+        <i class="rocket icon"></i>
+        <div class="content">Startups ({{ startups|length }})</div>
+    </h3>
+
+    <div class="ui segment">
+        <div style="overflow-x: auto;">
+            <table class="ui celled striped table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Sector</th>
+                        <th>Stage</th>
+                        <th>Location</th>
+                        <th>Funding Needed</th>
+                        <th>Team</th>
+                        <th>Revenue</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for s in startups %}
+                    <tr>
+                        <td>{{ s.id }}</td>
+                        <td>
+                            <h4 class="ui header">
+                                <div class="content">
+                                    {{ s.Name }}
+                                </div>
+                            </h4>
+                        </td>
+                        <td>{{ s.Email }}</td>
+                        <td>
+                            <div class="ui label">{{ s.Sector }}</div>
+                        </td>
+                        <td>{{ s.Funding_stage }}</td>
+                        <td>{{ s.Location }}</td>
+                        <td>₹{{ s.Funding_needed }}</td>
+                        <td>{{ s.Team_size }}</td>
+                        <td>₹{{ s.Revenue }}</td>
+                        <td class="collapsing">
+                            <div class="ui buttons small">
+                                <a href="/admin/edit-startup/{{ s.id }}" class="ui button blue icon">
+                                    <i class="edit icon"></i>
+                                </a>
+                                <div class="or"></div>
+                                <form action="/admin/delete-user/{{ s.id }}" method="POST" style="display:inline;"
+                                    onsubmit="return confirm('Are you sure? This will simulate an email notification to the user.');">
+                                    <button type="submit" class="ui button red icon">
+                                        <i class="trash icon"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Investors Section -->
+    <h3 class="ui header violet" style="margin-top: 40px;">
+        <i class="briefcase icon"></i>
+        <div class="content">Investors ({{ investors|length }})</div>
+    </h3>
+
+    <div class="ui segment">
+        <div style="overflow-x: auto;">
+            <table class="ui celled striped table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Sectors</th>
+                        <th>Stage Pref</th>
+                        <th>Location</th>
+                        <th>Budget Range</th>
+                        <th>Risk</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in investors %}
+                    <tr>
+                        <td>{{ i.id }}</td>
+                        <td>
+                            <h4 class="ui header">
+                                <div class="content">
+                                    {{ i.Name }}
+                                </div>
+                            </h4>
+                        </td>
+                        <td>{{ i.Email }}</td>
+                        <td>{{ i.Preferred_sectors }}</td>
+                        <td>{{ i.Stage_preference }}</td>
+                        <td>{{ i.Location }}</td>
+                        <td>₹{{ i.Min_investment }} - ₹{{ i.Max_investment }}</td>
+                        <td>
+                            {% if i.Risk_tolerance == 'High' %}
+                            <div class="ui label red">High</div>
+                            {% elif i.Risk_tolerance == 'Medium' %}
+                            <div class="ui label orange">Medium</div>
+                            {% else %}
+                            <div class="ui label green">Low</div>
+                            {% endif %}
+                        </td>
+                        <td class="collapsing">
+                            <div class="ui buttons small">
+                                <a href="/admin/edit-investor/{{ i.id }}" class="ui button blue icon">
+                                    <i class="edit icon"></i>
+                                </a>
+                                <div class="or"></div>
+                                <form action="/admin/delete-user/{{ i.id }}" method="POST" style="display:inline;"
+                                    onsubmit="return confirm('Are you sure? This will simulate an email notification to the user.');">
+                                    <button type="submit" class="ui button red icon">
+                                        <i class="trash icon"></i>
+                                    </button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- User Queries Section -->
+    <h3 class="ui header blue" style="margin-top: 40px;">
+        <i class="envelope outline icon"></i>
+        <div class="content">User Queries ({{ tickets|length }})</div>
+    </h3>
+
+    <div class="ui segment">
+        <div style="overflow-x: auto;">
+            <table class="ui celled striped table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>User</th>
+                        <th>Subject</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for t in tickets %}
+                    <tr class="{% if t.status == 'open' %}warning{% endif %}">
+                        <td>{{ t.id }}</td>
+                        <td>
+                            <b>{{ t.name }}</b><br>
+                            <small>{{ t.email }}</small>
+                        </td>
+                        <td>
+                            <b>{{ t.subject }}</b>
+                            <div class="ui accordion">
+                                <div class="title">
+                                    <i class="dropdown icon"></i> Show Message
+                                </div>
+                                <div class="content">
+                                    <p>{{ t.message }}</p>
+                                    {% if t.admin_response %}
+                                    <div class="ui message info small">
+                                        <b>Admin Reply:</b> {{ t.admin_response }}
+                                    </div>
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </td>
+                        <td>{{ t.created_at }}</td>
+                        <td>
+                            {% if t.status == 'open' %}
+                            <div class="ui label yellow">Open</div>
+                            {% else %}
+                            <div class="ui label green">Resolved</div>
+                            {% endif %}
+                        </td>
+                        <td>
+                            {% if t.status == 'open' %}
+                            <button class="ui button blue small"
+                                onclick="openReplyModal('{{ t.id }}', '{{ t.email }}')">
+                                <i class="reply icon"></i> Reply
+                            </button>
+                            {% else %}
+                            <button class="ui button disabled small">
+                                <i class="check icon"></i> Done
+                            </button>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Reply Modal -->
+    <div class="ui modal tiny" id="replyModal">
+        <div class="header">Reply to User</div>
+        <div class="content">
+            <p>Replying to: <b id="replyEmailDisplay"></b></p>
+            <form id="replyForm" method="POST" class="ui form">
+                <div class="field">
+                    <label>Your Response</label>
+                    <textarea name="response" rows="5" placeholder="Type your reply here..." required></textarea>
+                </div>
+                <div class="actions" style="text-align: right; margin-top: 20px;">
+                    <div class="ui button cancel">Cancel</div>
+                    <button type="submit" class="ui button blue">Send & Resolve</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        $('.ui.accordion').accordion();
+
+        function openResetModal(id, email) {
+            $('#resetForm').attr('action', '/admin/reset-password/' + id);
+            $('#resetEmailDisplay').text(email);
+            $('#resetModal').modal('show');
+        }
+
+        function openReplyModal(id, email) {
+            $('#replyForm').attr('action', '/admin/ticket/' + id + '/reply');
+            $('#replyEmailDisplay').text(email);
+            $('#replyModal').modal('show');
+        }
+
+        // Initialize Chart
+        const ctx = document.getElementById('platformChart');
+        if (ctx) {
+            // Safe injection of Flask data into JS
+            const stats = {{ stats | tojson
+        }};
+
+        new Chart(ctx, {
+            type: 'bar', // Mixed chart
+            data: {
+                labels: ['Startups', 'Investors', 'Open Tickets', 'Resolved Tickets'],
+                datasets: [{
+                    label: 'Count',
+                    data: [
+                        stats.startups,
+                        stats.investors,
+                        stats.tickets_open,
+                        stats.tickets_resolved
+                    ],
+                    backgroundColor: [
+                        'rgba(16, 185, 129, 0.6)', // Green (Startups)
+                        'rgba(139, 92, 246, 0.6)', // Violet (Investors)
+                        'rgba(245, 158, 11, 0.6)', // Orange (Open)
+                        'rgba(59, 130, 246, 0.6)'  // Blue (Resolved)
+                    ],
+                    borderColor: [
+                        'rgba(16, 185, 129, 1)',
+                        'rgba(139, 92, 246, 1)',
+                        'rgba(245, 158, 11, 1)',
+                        'rgba(59, 130, 246, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    title: {
+                        display: true,
+                        text: 'Real-time Platform Metrics'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { stepSize: 1 }
+                    }
+                }
+            }
+        });
+        }
+    </script>
+</div>
+{% endblock %}

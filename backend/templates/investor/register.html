@@ -1,0 +1,124 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui container" style="max-width: 700px; margin-top: 50px;">
+    <div class="ui segment raised" style="border-top: 5px solid #8e44ad;">
+        <h2 class="ui header center aligned" style="color: #8e44ad;">Investor Registration</h2>
+
+        <form id="investorForm" method="POST" action="/investor/register" class="ui form">
+
+            <div class="field">
+                <label>Name <span style="color: red;">*</span></label>
+                <input type="text" name="Name" required placeholder="Your Name or Firm Name">
+            </div>
+
+            <div class="field">
+                <label>Email <span style="color: red;">*</span></label>
+                <input type="email" name="Email" required placeholder="investor@example.com">
+            </div>
+
+            <div class="field">
+                <label>Password <span style="color: red;">*</span></label>
+                <input type="password" name="Password" required minlength="6" placeholder="******">
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Location Preference <span style="color: red;">*</span></label>
+                    <select name="Location" required class="ui dropdown search">
+                        <option value="">Select City</option>
+                        {% for c in cities %}
+                        <option value="{{ c }}">{{ c }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Primary Sector Interest <span style="color: red;">*</span></label>
+                    <select name="Preferred_sectors" required class="ui dropdown">
+                        <option value="">Select Sector</option>
+                        {% for s in sectors %}
+                        <option value="{{ s }}">{{ s }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Stage Preference <span style="color: red;">*</span></label>
+                <select name="Stage_preference" required class="ui dropdown">
+                    <option value="">Select Stage</option>
+                    {% for st in stages %}
+                    <option value="{{ st }}">{{ st }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Minimum Investment (₹) <span style="color: red;">*</span></label>
+                    <select name="Min_investment" required class="ui dropdown">
+                        <option value="">Select Min Amount</option>
+                        {% for val, label in inv_values %}
+                        {% if val > 0 %}
+                        <option value="{{ val }}">{{ label }}</option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Maximum Investment (₹) <span style="color: red;">*</span></label>
+                    <select name="Max_investment" required class="ui dropdown">
+                        <option value="">Select Max Amount</option>
+                        {% for val, label in inv_values %}
+                        {% if val > 0 %}
+                        <option value="{{ val }}">{{ label }}</option>
+                        {% endif %}
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+
+            <div class="two fields">
+                <div class="field">
+                    <label>Risk Tolerance <span style="color: red;">*</span></label>
+                    <select name="Risk_tolerance" required class="ui dropdown">
+                        <option value="">Select Tolerance</option>
+                        <option value="High">High (Early Stage / Aggressive)</option>
+                        <option value="Medium">Medium (Balanced)</option>
+                        <option value="Low">Low (Conservative / Late Stage)</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label>Preferred Team Size <span style="color: red;">*</span></label>
+                    <select name="Preferred_team_size" required class="ui dropdown">
+                        <option value="">Select Size Preference</option>
+                        <option value="1-5">1-5 members</option>
+                        <option value="5-10">5-10 members</option>
+                        <option value="10-50">10-50 members</option>
+                        <option value="50+">50+ members</option>
+                        <option value="Any">Any</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="field">
+                <label>Past Investments</label>
+                <textarea name="Past_investments" rows="3"
+                    placeholder="List notable past investments or portfolio companies (Optional)..."></textarea>
+            </div>
+
+            <div style="display: flex; gap: 10px; margin-top: 20px;">
+                <a href="/" class="ui button large">Back</a>
+                <button class="ui button fluid large" style="background-color: #8e44ad; color: white;"
+                    type="submit">Register Investor</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+        $('.ui.dropdown').dropdown();
+    });
+</script>
+{% endblock %}

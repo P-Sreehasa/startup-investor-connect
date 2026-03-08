@@ -1,0 +1,10 @@
+graph LR
+    User[User Input] -->|Profile Data| Preprocess[Preprocessing Module]
+    Preprocess -->|Cleaned Data| FeatureEng[Feature Engineering]
+    FeatureEng -->|Feature Vectors| MLModel[Random Forest Model]
+    
+    MLModel -->|Match Probability| Scorer[Scoring Engine]
+    DB[(Database)] -->|Fetch Candidates| Scorer
+    
+    Scorer -->|Ranked List| Output[Dashboard UI]
+    Output -->|Display| User

@@ -1,0 +1,95 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="form-container"
+    style="max-width: 600px; margin: 30px auto; padding: 20px; border: 1px solid #eee; border-radius: 8px;">
+    <h2>Edit Startup: {{ startup.Name }}</h2>
+
+    <form method="POST" action="/admin/edit-startup/{{ startup.id }}">
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Name <span
+                    style="color: red;">*</span></label>
+            <input type="text" name="Name" value="{{ startup.Name }}" required class="form-control"
+                style="width: 100%; padding: 8px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Sector <span
+                    style="color: red;">*</span></label>
+            <select name="Sector" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ startup.Sector }}" selected>{{ startup.Sector }} (Current)</option>
+                <option value="FinTech">FinTech</option>
+                <option value="HealthTech">HealthTech</option>
+                <option value="EdTech">EdTech</option>
+                <option value="AI">AI / ML</option>
+                <option value="RealEstate">Real Estate</option>
+                <option value="Ecommerce">E-commerce</option>
+                <option value="SaaS">SaaS</option>
+                <option value="Agritech">Agritech</option>
+                <option value="Logistics">Logistics</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Funding Stage <span
+                    style="color: red;">*</span></label>
+            <select name="Funding_stage" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ startup.Funding_stage }}" selected>{{ startup.Funding_stage }} (Current)</option>
+                <option value="Pre-Seed">Pre-Seed</option>
+                <option value="Seed">Seed</option>
+                <option value="Series A">Series A</option>
+                <option value="Series B+">Series B+</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Location <span
+                    style="color: red;">*</span></label>
+            <select name="Location" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ startup.Location }}" selected>{{ startup.Location }} (Current)</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Pune">Pune</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Global">Global / Remote</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Funding Needed (₹) <span
+                    style="color: red;">*</span></label>
+            <input type="number" name="Funding_needed" value="{{ startup.Funding_needed }}" required
+                class="form-control" style="width: 100%; padding: 8px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Team Size <span
+                    style="color: red;">*</span></label>
+            <select name="Team_size" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ startup.Team_size }}" selected>{{ startup.Team_size }} (Current)</option>
+                <option value="1-5">1-5 members</option>
+                <option value="5-10">5-10 members</option>
+                <option value="10-50">10-50 members</option>
+                <option value="50+">50+ members</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Revenue (₹) <span
+                    style="color: red;">*</span></label>
+            <input type="number" name="Revenue" value="{{ startup.Revenue }}" required class="form-control"
+                style="width: 100%; padding: 8px;">
+        </div>
+
+        <div class="ui two buttons" style="gap: 15px;">
+            <button type="submit" class="ui button primary large">Update Startup</button>
+            <a href="/admin/dashboard" class="ui button grey large">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}

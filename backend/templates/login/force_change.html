@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui container" style="max-width: 500px; margin-top: 60px;">
+    <div class="ui segment raised">
+        <h2 class="ui header center aligned">
+            <i class="lock icon red"></i>
+            <div class="content">
+                Security Update Required
+                <div class="sub header">You are using a temporary password. Please set a new secure password to
+                    continue.</div>
+            </div>
+        </h2>
+
+        <form class="ui form" action="/force-password-change" method="POST">
+            <div class="field">
+                <label>New Password</label>
+                <input type="password" name="new_password" placeholder="Enter new password" required>
+                <small style="color: grey;">At least 6 chars, 1 uppercase, 1 lowercase, 1 number</small>
+            </div>
+
+            <button class="ui button red fluid large" type="submit">Update Password & Login</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

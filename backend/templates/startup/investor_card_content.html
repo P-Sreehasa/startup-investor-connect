@@ -1,0 +1,74 @@
+<!-- Header -->
+<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+    <h3 class="ui header" style="margin: 0; color: var(--primary);">
+        <i class="briefcase icon text-accent" style="font-size: 1rem; vertical-align: middle; margin-right: 5px;"></i>
+        {{ inv.Name or inv.name or inv.Investor_Name or "Investor" }}
+    </h3>
+    <div
+        style="background: var(--accent); padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: 0.85rem; color: white; white-space: nowrap; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+        {{ inv.score }}% Match
+    </div>
+</div>
+
+<!-- Details Grid -->
+<div class="ui list" style="margin-bottom: 20px;">
+    <div class="item">
+        <strong style="color: var(--secondary); margin-right: 5px;">Sectors:</strong>
+        <span style="color: var(--primary);">{{ inv.Preferred_sectors }}</span>
+    </div>
+    <div class="item">
+        <strong style="color: var(--secondary); margin-right: 5px;">Stage:</strong>
+        <span style="color: var(--primary);">{{ inv.Stage_preference }}</span>
+    </div>
+    <div class="item">
+        <strong style="color: var(--secondary); margin-right: 5px;">Range:</strong>
+        <span style="color: var(--primary);">₹{{ inv.Min_investment }} - ₹{{ inv.Max_investment }}</span>
+    </div>
+    <div class="item">
+        <strong style="color: var(--secondary); margin-right: 5px;">Risk:</strong>
+        <span style="color: var(--primary);">{{ inv.Risk_tolerance }}</span>
+    </div>
+    <div class="item">
+        <strong style="color: var(--secondary); margin-right: 5px;">Location:</strong>
+        <span style="color: var(--primary);">{{ inv.Location }}</span>
+    </div>
+</div>
+
+<!-- Why This Match (Toggle) -->
+<div class="why-match-container" style="margin-bottom: 15px;">
+    <button type="button" onclick="toggleWhyMatch(this)" class="ui button basic fluid mini"
+        style="color: var(--accent) !important; box-shadow: 0 0 0 1px var(--accent) inset !important;">
+        ✨ Why this match?
+    </button>
+    <div class="match-explanation"
+        style="display: none; margin-top: 10px; background: #F1F5F9; border-left: 3px solid var(--accent); padding: 10px; border-radius: 4px; font-size: 0.9rem; color: var(--primary);">
+        <ul style="margin: 0; padding-left: 20px;">
+            {% for reason in inv.analysis.split(' • ') %}
+            <li style="margin-bottom: 4px;">{{ reason|safe }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+
+<!-- Contact Info (Toggle) -->
+<div class="contact-info"
+    style="display: none; margin-bottom: 15px; padding: 15px; background: #F8FAFC; border-radius: 8px; border: 1px solid var(--border-color); text-align: center;">
+    <p style="margin: 0 0 10px 0; color: var(--secondary); font-size: 0.9rem;">Reach out directly:</p>
+    <a href="mailto:{{ inv.Email }}" class="ui button primary small fluid">
+        <i class="envelope icon"></i> Email Investor
+    </a>
+</div>
+
+<button type="button" onclick="toggleContact(this)" class="ui button fluid basic secondary small">
+    Show Contact
+</button>
+
+<!-- View More -->
+{% if not is_modal and inv.related_matches %}
+<div style="margin-top: 10px; text-align: center;">
+    <button onclick="$('#modal-{{ modal_id }}').modal('show');" class="ui button basic mini"
+        style="color: var(--accent) !important; box-shadow: 0 0 0 1px var(--accent) inset !important;">
+        View Matches in {{ inv.range_group }}
+    </button>
+</div>
+{% endif %}

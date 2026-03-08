@@ -1,0 +1,14 @@
+graph TD
+    User((User)) -->|HTTPS Requests| Frontend[Frontend: HTML/CSS/JS]
+    Frontend -->|API Calls| Backend[Backend: Flask Application]
+    
+    subgraph "Server Side"
+        Backend -->|Auth & Logic| Controller[App Controller]
+        Controller -->|Query| DB[(MySQL Database)]
+        Controller -->|Predict| ML[ML Engine]
+        
+        ML -->|Load Model| ModelFiles[Pickle Files]
+        ML -->|Fetch Data| DB
+    end
+    
+    Backend -->|Rendered Pages| Frontend

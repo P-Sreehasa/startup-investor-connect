@@ -1,0 +1,22 @@
+graph LR
+    S((Startup))
+    I((Investor))
+    
+    subgraph "Startup-Investor Connect"
+        UC1[Register & Login]
+        UC2[Create Profile]
+        UC3[View Matches]
+        UC4[Filter Results]
+        UC5[View Profile Details]
+    end
+    
+    S --> UC1
+    S --> UC2
+    S --> UC3
+    S --> UC5
+    
+    I --> UC1
+    I --> UC2
+    I --> UC3
+    I --> UC4
+    I --> UC5

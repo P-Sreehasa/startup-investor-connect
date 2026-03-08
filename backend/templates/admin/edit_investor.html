@@ -1,0 +1,96 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="form-container"
+    style="max-width: 600px; margin: 30px auto; padding: 20px; border: 1px solid #eee; border-radius: 8px;">
+    <h2>Edit Investor: {{ investor.Name }}</h2>
+
+    <form method="POST" action="/admin/edit-investor/{{ investor.id }}">
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Name <span
+                    style="color: red;">*</span></label>
+            <input type="text" name="Name" value="{{ investor.Name }}" required class="form-control"
+                style="width: 100%; padding: 8px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Location <span
+                    style="color: red;">*</span></label>
+            <select name="Location" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ investor.Location }}" selected>{{ investor.Location }} (Current)</option>
+                <option value="Bangalore">Bangalore</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Chennai">Chennai</option>
+                <option value="Pune">Pune</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Global">Global / Remote</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Primary Sector Interest <span
+                    style="color: red;">*</span></label>
+            <select name="Preferred_sectors" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ investor.Preferred_sectors }}" selected>{{ investor.Preferred_sectors }} (Current)
+                </option>
+                <option value="FinTech">FinTech</option>
+                <option value="HealthTech">HealthTech</option>
+                <option value="EdTech">EdTech</option>
+                <option value="AI">AI / ML</option>
+                <option value="RealEstate">Real Estate</option>
+                <option value="Ecommerce">E-commerce</option>
+                <option value="SaaS">SaaS</option>
+                <option value="Agritech">Agritech</option>
+                <option value="Logistics">Logistics</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Stage Preference <span
+                    style="color: red;">*</span></label>
+            <select name="Stage_preference" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ investor.Stage_preference }}" selected>{{ investor.Stage_preference }} (Current)
+                </option>
+                <option value="Pre-Seed">Pre-Seed</option>
+                <option value="Seed">Seed</option>
+                <option value="Series A">Series A</option>
+                <option value="Series B+">Series B+</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Min Investment (₹) <span
+                    style="color: red;">*</span></label>
+            <input type="number" name="Min_investment" value="{{ investor.Min_investment }}" required
+                class="form-control" style="width: 100%; padding: 8px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Max Investment (₹) <span
+                    style="color: red;">*</span></label>
+            <input type="number" name="Max_investment" value="{{ investor.Max_investment }}" required
+                class="form-control" style="width: 100%; padding: 8px;">
+        </div>
+
+        <div style="margin-bottom: 15px;">
+            <label style="display:block; margin-bottom: 5px; font-weight: 600;">Risk Tolerance <span
+                    style="color: red;">*</span></label>
+            <select name="Risk_tolerance" required class="form-control" style="width: 100%; padding: 8px;">
+                <option value="{{ investor.Risk_tolerance }}" selected>{{ investor.Risk_tolerance }} (Current)</option>
+                <option>Low</option>
+                <option>Medium</option>
+                <option>High</option>
+            </select>
+        </div>
+
+        <div class="ui two buttons" style="gap: 15px;">
+            <button type="submit" class="ui button primary large">Update Investor</button>
+            <a href="/admin/dashboard" class="ui button grey large">Cancel</a>
+        </div>
+    </form>
+</div>
+{% endblock %}
