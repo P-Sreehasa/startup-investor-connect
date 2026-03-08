@@ -1,444 +1,970 @@
-# backend/app.py
 import os
-from flask import Flask, request, jsonify, redirect
+import pandas as pd
+from flask import Flask, request, render_template, redirect, session, flash, url_for
 from flask_cors import CORS
-from database.db import get_db_connection
-from ml.ranker import rank_investors, rank_startups 
-from ml.explain import explain_match
-from utils.auth_utils import hash_password, check_password, create_jwt, decode_jwt
 from functools import wraps
-from ml.micro_explain import micro_explanations
 
+from utils.validators import *
+from utils.auth_utils import hash_password, check_password
+from database.db import get_db_connection
+from ml.recommender import rank_startup_to_investors, rank_investor_to_startups
+from utils.constants import (
+    INDIAN_CITIES, FUNDING_STAGES, SECTORS, 
+    REVENUE_RANGES, INVESTMENT_RANGES,
+    INVESTMENT_VALUES
+)
+from utils.email_logger import log_email
 
-# SERVE FRONTEND STATIC FILES
-frontend_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "frontend"))
+def group_and_filter_matches(matches):
+    """
+    Filters matches to ensure strict uniqueness and returns a structured list of up to 2 main cards.
+    Each main card can have up to 3 related matches in its modal.
+    Total unique matches displayed: up to 8.
+    """
+    # 1. Strict Deduplication by Name (keeping highest score)
+    seen = {}
+    for m in matches:
+        # Normalize name key
+        name = m.get("Name") or m.get("name") or m.get("Investor_Name")
+        if not name: 
+            continue
+            
+        if name not in seen or m["score"] > seen[name]["score"]:
+            seen[name] = m
+            
+    # 2. Sort by Score Descending
+    unique_matches = sorted(
+        seen.values(), 
+        key=lambda x: x["score"], 
+        reverse=True
+    )
+    
+    # 3. Take Top 8 Unique Matches
+    top_picks = unique_matches[:8]
+    
+    display_matches = []
+    
+    # Logic: 
+    # Match 1 (Main) -> Related: Matches 3, 4, 5
+    # Match 2 (Main) -> Related: Matches 6, 7, 8
+    
+    if len(top_picks) > 0:
+        c1 = top_picks[0]
+        # Assign indices 2, 3, 4 as related to #1
+        c1["related_matches"] = top_picks[2:5]
+        
+        # Update range_group label for UI consistency if mixing ranges
+        # If the main card is high score but related are lower, generic label is safer
+        # keeping original logic for now, but ensure it exists
+        if "range_group" not in c1:
+             c1["range_group"] = "Top"
+             
+        display_matches.append(c1)
+        
+    if len(top_picks) > 1:
+        c2 = top_picks[1]
+        # Assign indices 5, 6, 7 as related to #2
+        c2["related_matches"] = top_picks[5:8]
+        
+        if "range_group" not in c2:
+             c2["range_group"] = "Top"
+             
+        display_matches.append(c2)
+        
+    # Ensure range_group is set for all related matches too
+    for dm in display_matches:
+        if "score" in dm:
+            s = dm["score"]
+            if s >= 90: dm["range_group"] = "90+"
+            elif s >= 80: dm["range_group"] = "80-89"
+            elif s >= 70: dm["range_group"] = "70-79"
+            else: dm["range_group"] = "Below 70"
+            
+        for rm in dm.get("related_matches", []):
+            if "score" in rm:
+                s = rm["score"]
+                if s >= 90: rm["range_group"] = "90+"
+                elif s >= 80: rm["range_group"] = "80-89"
+                elif s >= 70: rm["range_group"] = "70-79"
+                else: rm["range_group"] = "Below 70"
 
-app = Flask(
-    __name__,
-    static_folder=frontend_dir,
-    static_url_path=""
+    return {"matches": display_matches, "below_70_matches": []}
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+
+STARTUPS_DF = pd.read_csv(os.path.join(DATA_DIR, "cleaned", "startup_cleaned.csv"))
+INVESTORS_DF = pd.read_csv(os.path.join(DATA_DIR, "cleaned", "investor_cleaned.csv"))
+
+app = Flask(__name__)
+app.secret_key = os.environ.get("SECRET_KEY", "startup_investor_connect_secret_key")
+
+# --- SESSION SECURITY LOCKDOWN ---
+app.config.update(
+    SESSION_COOKIE_HTTPONLY=True,
+    SESSION_COOKIE_SECURE=False, # Set to True in production with HTTPS
+    SESSION_COOKIE_SAMESITE='Lax',
+    PERMANENT_SESSION_LIFETIME=1800 # 30 minutes
 )
 CORS(app)
 
-# Health check
-@app.get("/ping")
-def ping():
-    return "pong", 200
+def login_required(role_or_func=None):
+    # Case 1: Used as @login_required (no parentheses)
+    if callable(role_or_func):
+        f = role_or_func
+        @wraps(f)
+        def decorated(*args, **kwargs):
+            if "user_id" not in session:
+                if request.method == "GET":
+                     # Optional: Store next URL?
+                     pass
+                return redirect("/login")
+            return f(*args, **kwargs)
+        return decorated
 
-# Serve index.html on root
-@app.route("/")
-def home():
-    return app.send_static_file("index.html")
-
-
-# AUTH DECORATOR
-def jwt_required(f):
-    @wraps(f)
-    def wrapper(*args, **kwargs):
-        auth = request.headers.get("Authorization", None)
-        if not auth:
-            return jsonify({"error": "Missing Authorization header"}), 401
-        parts = auth.split()
-        if parts[0].lower() != "bearer" or len(parts) != 2:
-            return jsonify({"error": "Invalid Authorization header format. Use: Bearer <token>"}), 401
-        token = parts[1]
-        try:
-            payload = decode_jwt(token)
-            request.user = payload  # attach payload (id, role, etc.)
-        except Exception as e:
-            return jsonify({"error": "Invalid or expired token", "details": str(e)}), 401
-        return f(*args, **kwargs)
+    # Case 2: Used as @login_required(role='admin') or @login_required()
+    role = role_or_func
+    def wrapper(f):
+        @wraps(f)
+        def decorated(*args, **kwargs):
+            if "user_id" not in session:
+                return redirect("/login")
+            if role and session.get("role") != role:
+                return "Unauthorized", 403
+            return f(*args, **kwargs)
+        return decorated
     return wrapper
 
-
-# UTIL: fetch single startup/investor by id
-def fetch_startup_by_id(cursor, id):
-    cursor.execute("SELECT * FROM startups WHERE id=%s", (id,))
-    return cursor.fetchone()
-
-def fetch_investor_by_id(cursor, id):
-    cursor.execute("SELECT * FROM investors WHERE id=%s", (id,))
-    return cursor.fetchone()
-
-
-def check_mutual_interest(cursor, from_id, from_role, to_id, to_role):
+@app.after_request
+def add_header(response):
     """
-    Checks whether the opposite user has already marked
-    the current user as 'interested'.
+    Add headers to both force latest IE rendering engine or prompt to install Google Chrome Frame,
+    and also to cache the rendered page for 0 seconds.
     """
-    query = """
-    SELECT 1 FROM interactions
-    WHERE from_user_id=%s AND from_role=%s
-      AND to_user_id=%s AND to_role=%s
-      AND action='interested'
-    """
-    cursor.execute(query, (to_id, to_role, from_id, from_role))
-    return cursor.fetchone() is not None
+    response.headers['X-UA-Compatible'] = 'IE=Edge,chrome=1'
+    response.headers['Cache-Control'] = 'no-cache, no-store, must-revalidate, max-age=0'
+    response.headers['Pragma'] = 'no-cache'
+    response.headers['Expires'] = '0'
+    response.headers['Vary'] = 'Cookie'
+    
+    # Security Headers
+    response.headers['X-Frame-Options'] = 'SAMEORIGIN'
+    response.headers['X-Content-Type-Options'] = 'nosniff'
+    response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://code.jquery.com https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self';"
+    
+    return response
+
+@app.errorhandler(404)
+def page_not_found(e):
+    return render_template('error.html', error_code="404", error_message="We couldn't find the page you're looking for."), 404
+
+@app.errorhandler(500)
+def internal_server_error(e):
+    return render_template('error.html', error_code="500", error_message="Our servers are having a bit of a moment. Please try again later."), 500
+
+@app.errorhandler(403)
+def access_denied(e):
+    return render_template('error.html', error_code="403", error_message="You don't have permission to access this area."), 403
 
 
-
-# REGISTER STARTUP (with email+password)
-@app.post("/startup/register")
-def register_startup():
-    data = request.json or {}
-    required = ["email", "password", "name", "sector", "funding_stage", "funding_needed", "location", "business_model", "startup_type", "product_maturity", "market_served", "customer_segment", "usp", "pitch_text"]
-    for k in required:
-        if k not in data:
-            return jsonify({"error": f"Missing {k}"}), 400
-
-    pwd_hash = hash_password(data["password"])
-    # Insert into DB (use columns explicitly to avoid order errors)
+@app.get("/")
+def home():
+    # Hybrid Stats Strategy: CSV Data + Real DB Counts
+    # 1. Startups
+    csv_startups = len(STARTUPS_DF)
+    
     conn = get_db_connection()
-    cursor = conn.cursor()
-    query = """
-    INSERT INTO startups (name, email, password_hash, sector, funding_stage, funding_needed, location,
-        revenue, growth_rate, team_size, business_model, startup_type, product_maturity,
-        market_served, customer_segment, usp, pitch_text)
-    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
-    """
-    vals = (
-        data.get("name"), data.get("email"), pwd_hash, data.get("sector"), data.get("funding_stage"),
-        data.get("funding_needed"), data.get("location"), data.get("revenue"), data.get("growth_rate"),
-        data.get("team_size"), data.get("business_model"), data.get("startup_type"), data.get("product_maturity"),
-        data.get("market_served"), data.get("customer_segment"), data.get("usp"), data.get("pitch_text")
+    cur = conn.cursor()
+    cur.execute("SELECT COUNT(*) FROM users WHERE role='startup'")
+    db_startups = cur.fetchone()[0]
+    
+    total_startups = csv_startups + db_startups
+    
+    # 2. Investors
+    csv_investors = len(INVESTORS_DF)
+    cur.execute("SELECT COUNT(*) FROM users WHERE role='investor'")
+    db_investors = cur.fetchone()[0]
+    total_investors = csv_investors + db_investors
+    
+    # 3. Investment Opportunities (Startups seeking funding)
+    # For CSV, assume 2% are actively seeking urgent funding (heuristic) or use a static number
+    csv_opportunities = 44 
+    cur.execute("SELECT COUNT(*) FROM startups WHERE Funding_needed > 0")
+    db_opportunities = cur.fetchone()[0]
+    total_opportunities = csv_opportunities + db_opportunities
+    
+    # 4. Matches/Interactions 
+    # Heuristic: Total Startups * 0.8 (Hypothetical) + Real Interactions
+    csv_matches = int(csv_startups * 0.8)
+    # If we had an interactions table populated, we'd query it. For now, just use the heuristic.
+    total_matches = csv_matches
+    
+    conn.close()
+    
+    # Helper to calculate stats
+    # ... (existing stats logic) ...
+    return render_template(
+        "index.html",
+        total_startups=total_startups,
+        total_investors=total_investors,
+        total_opportunities=total_opportunities,
+        total_matches=total_matches
     )
-    try:
-        cursor.execute(query, vals)
+
+# --- STATIC PAGES ---
+@app.route('/about')
+def about():
+    return render_template('generic.html', 
+        title="About Us", 
+        subtitle="Empowering Innovation Through Connection",
+        content="Startup-Investor Connect is a next-generation platform designed to bridge the gap between visionary entrepreneurs and strategic investors. <br><br> Our mission is to democratize access to capital and investment opportunities, especially for startups in emerging markets (Tier 2 & Tier 3 cities). By leveraging smart matching algorithms, we ensure that every connection has the highest potential for success.")
+
+@app.route('/privacy')
+def privacy():
+    return render_template('generic.html', 
+        title="Privacy Policy", 
+        subtitle="Your Data Security is Our Priority",
+        content="We value your privacy. This policy outlines how we collect, use, and protect your personal information.<br><br>1. <strong>Data Collection</strong>: We collect only essential information required for matching.<br>2. <strong>Data Usage</strong>: Your data is used exclusively for platform functionality.<br>3. <strong>Security</strong>: We employ industry-standard encryption to safeguard your data.")
+
+@app.route('/terms')
+def terms():
+    return render_template('generic.html', 
+        title="Terms of Service", 
+        subtitle="Usage Guidelines",
+        content="By using Startup-Investor Connect, you agree to our terms.<br><br>1. <strong>Authenticity</strong>: Users must provide accurate profile information.<br>2. <strong>Respect</strong>: Professional conduct is expected in all interactions.<br>3. <strong>Liability</strong>: The platform is a facilitator and is not liable for investment outcomes.")
+
+
+@app.route('/contact', methods=['GET', 'POST'])
+def contact():
+    # If user is logged in, pre-fill name/email? Optional enhancement.
+    if request.method == 'POST':
+        name = request.form['name']
+        email = request.form['email']
+        subject = request.form['subject']
+        message = request.form['message']
+        
+        conn = get_db_connection()
+        cur = conn.cursor()
+        cur.execute("INSERT INTO support_tickets (name, email, subject, message) VALUES (%s, %s, %s, %s)",
+                    (name, email, subject, message))
         conn.commit()
-        new_id = cursor.lastrowid
-    except Exception as e:
-        conn.rollback()
-        return jsonify({"error": "DB error", "details": str(e)}), 500
-    finally:
-        cursor.close()
+        cur.close()
         conn.close()
+        
+        flash('Your query has been submitted. We will get back to you soon!', 'success')
+        return redirect(url_for('contact'))
+        
+    return render_template('contact.html')
 
-    token = create_jwt({"id": new_id, "role": "startup", "email": data.get("email")})
-    return jsonify({"message": "Startup registered", "id": new_id, "token": token})
 
-
-# REGISTER INVESTOR
-@app.post("/investor/register")
-def register_investor():
-    data = request.form   # 🔥 THIS IS THE KEY CHANGE
-
-    required = [
-        "email", "password", "name", "preferred_sectors",
-        "investment_min", "investment_max", "stage_preference",
-        "risk_tolerance", "location", "business_model_preference",
-        "investor_type", "geography_preference", "interest_tags",
-        "investment_thesis"
-    ]
-
-    for k in required:
-        if k not in data:
-            return f"Missing {k}", 400
-
-    pwd_hash = hash_password(data["password"])
+@app.route('/admin/dashboard')
+@login_required
+def admin_dashboard():
+    if session.get('role') != 'admin':
+        flash("Unauthorized access.", "error")
+        return redirect(url_for('login_page'))
 
     conn = get_db_connection()
-    cursor = conn.cursor()
+    cur = conn.cursor(dictionary=True)
 
-    query = """
-    INSERT INTO investors
-    (name, email, password_hash, preferred_sectors, investment_min,
-     investment_max, stage_preference, risk_tolerance, location,
-     business_model_preference, investor_type, geography_preference,
-     interest_tags, investment_thesis)
-    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
-    """
+    # 1. Password Reset Requests
+    cur.execute("SELECT id, email, role FROM users WHERE reset_requested=1")
+    reset_requests = cur.fetchall()
 
-    vals = (
-        data["name"], data["email"], pwd_hash,
-        data["preferred_sectors"], data["investment_min"],
-        data["investment_max"], data["stage_preference"],
-        data["risk_tolerance"], data["location"],
-        data["business_model_preference"], data["investor_type"],
-        data["geography_preference"], data["interest_tags"],
-        data["investment_thesis"]
-    )
+    # 2. Startups
+    cur.execute("SELECT * FROM startups")
+    startups = cur.fetchall()
 
-    cursor.execute(query, vals)
-    conn.commit()
-    cursor.close()
+    # 3. Investors
+    cur.execute("SELECT * FROM investors")
+    investors = cur.fetchall()
+    
+    # 4. Support Tickets (New)
+    cur.execute("SELECT * FROM support_tickets ORDER BY status ASC, created_at DESC")
+    tickets = cur.fetchall()
+
     conn.close()
 
-    # ✅ redirect instead of JSON
-    return redirect("/investor/dashboard")
+    # --- Analytics Payload ---
+    stats = {
+        "startups": len(startups),
+        "investors": len(investors),
+        "tickets_open": sum(1 for t in tickets if t['status'] == 'open'),
+        "tickets_resolved": sum(1 for t in tickets if t['status'] == 'resolved')
+    }
 
+    return render_template('admin/dashboard.html', 
+                           reset_requests=reset_requests,
+                           startups=startups,
+                           investors=investors,
+                           tickets=tickets,
+                           stats=stats)
 
+@app.route('/admin/ticket/<int:id>/reply', methods=['POST'])
+@login_required
+def reply_ticket(id):
+    if session.get('role') != 'admin':
+        return jsonify({'error': 'Unauthorized'}), 403
+        
+    response = request.form['response']
+    
+    conn = get_db_connection()
+    cur = conn.cursor(dictionary=True) # Dictionary cursor needed to get email
+    
+    # Get user email
+    cur.execute("SELECT email FROM support_tickets WHERE id=%s", (id,))
+    ticket_data = cur.fetchone()
+    
+    cur.execute("UPDATE support_tickets SET admin_response=%s, status='resolved' WHERE id=%s", (response, id))
+    conn.commit()
+    conn.close()
+    
+    if ticket_data:
+        log_email(ticket_data['email'], f"Reply to Ticket #{id}", response)
+    
+    flash('Response sent successfully! Ticket resolved.', 'success')
+    return redirect(url_for('admin_dashboard'))
 
-# LOGIN (shared endpoint)
+@app.before_request
+def validate_csrf():
+    """
+    Primitive manual CSRF protection.
+    Generates a token if missing, and validates on POST/PUT/DELETE.
+    """
+    if 'csrf_token' not in session:
+        import secrets
+        session['csrf_token'] = secrets.token_hex(16)
+    
+    if request.method in ["POST", "PUT", "DELETE"]:
+        # Skip token check for registration/initial login to avoid deadlocks
+        # But for dashboards and admin actions, it's critical
+        token = request.form.get("csrf_token")
+        if not token or token != session.get("csrf_token"):
+            # If it's a login attempt, we can be more lenient on the first try but log it
+            if request.path == "/login" and not token:
+                return # Allow initial login
+            flash("Security check failed: Invalid CSRF token. Please try again.", "error")
+            return redirect(request.referrer or "/")
+
+@app.before_request
+def check_force_password_change():
+    """
+    Check if the user has a temporary password. If so, force them
+    to change it before they can access any other page besides static or logout.
+    Also implements a global 'Wait Time' rate limit for login attempts.
+    """
+    if "static" in request.path:
+        return
+
+    # Basic Rate Limiting Check
+    if request.endpoint in ['login', 'request_reset']:
+        last_attempt = session.get('last_auth_attempt')
+        if last_attempt:
+            import time
+            elapsed = time.time() - last_attempt
+            if elapsed < 2: # 2 second wait between attempts
+                flash("Please wait a moment before trying again.", "warning")
+                return redirect("/")
+
+    if session.get("is_temporary_password") and request.path not in ["/force-password-change", "/logout"]:
+        flash("You must change your temporary password first.", "warning")
+        return redirect("/force-password-change")
+
+@app.get("/login")
+def login_page():
+    # If user is logged in, redirect to dashboard (unless temp pass)
+    if "user_id" in session:
+         if session.get("is_temporary_password"):
+             return redirect("/force-password-change")
+             
+         role = session.get("role")
+         if role == "admin": return redirect("/admin/dashboard")
+         if role == "startup": return redirect(f"/startup/dashboard/{session['user_id']}")
+         return redirect(f"/investor/dashboard/{session['user_id']}")
+         
+    return render_template("login/login.html")
+
 @app.post("/login")
 def login():
-    data = request.json or {}
-    role = data.get("role")
-    email = data.get("email")
-    password = data.get("password")
-    if not role or role not in ("startup", "investor"):
-        return jsonify({"error": "role must be 'startup' or 'investor'"}), 400
-    if not email or not password:
-        return jsonify({"error": "email and password required"}), 400
+    email = sanitize_email(request.form.get("email", ""))
+    password = request.form.get("password", "")
 
     conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)
-    if role == "startup":
-        cursor.execute("SELECT * FROM startups WHERE email=%s", (email,))
-    else:
-        cursor.execute("SELECT * FROM investors WHERE email=%s", (email,))
-    user = cursor.fetchone()
-    cursor.close()
-    conn.close()
+    cur = conn.cursor(dictionary=True)
+    cur.execute("SELECT * FROM users WHERE email=%s", (email,))
+    user = cur.fetchone()
 
     if not user:
-        return jsonify({"error": "User not found"}), 404
+        import time
+        session['last_auth_attempt'] = time.time()
+        flash("User not found", "error")
+        return redirect("/login")
 
-    if not check_password(password, user.get("password_hash") or user.get("password")):
-        return jsonify({"error": "Invalid credentials"}), 401
+    if not check_password(password, user["password"]):
+        flash("Invalid credentials", "error")
+        return redirect("/login")
 
-    token = create_jwt({"id": user["id"], "role": role, "email": email})
-    return jsonify({"message": "Logged in", "token": token, "id": user["id"]})
+    session["user_id"] = user["id"]
+    session["role"] = user["role"]
+    # Provide default for is_temporary_password (0 if None)
+    session["is_temporary_password"] = user.get("is_temporary_password", 0)
 
+    if session["is_temporary_password"]:
+        return redirect("/force-password-change")
 
-def get_excluded_user_ids(cursor, from_user_id, from_role, to_role):
-    query = """
-    SELECT to_user_id
-    FROM interactions
-    WHERE from_user_id = %s
-      AND from_role = %s
-      AND to_role = %s
-      AND action IN ('interested', 'skipped', 'saved')
-    """
-    cursor.execute(query, (from_user_id, from_role, to_role))
-    rows = cursor.fetchall()
-    return {row["to_user_id"] for row in rows}
+    if user["role"] == "admin":
+        return redirect("/admin/dashboard")
+    if user["role"] == "startup":
+        return redirect(f"/startup/dashboard/{user['id']}")
+    return redirect(f"/investor/dashboard/{user['id']}")
 
-
-# RECOMMEND - startup uses investors ranked (Protected by JWT, verifies role=startup)
-@app.get("/recommend/startup")
-@jwt_required
-def recommend_for_startup():
-    # token payload has id & role
-    payload = request.user
-    if payload.get("role") != "startup":
-        return jsonify({"error": "Only startups can access this"}), 403
-
-    startup_id = payload.get("id")
-
-    # Pagination
-    limit = int(request.args.get("limit", 10))
-    offset = int(request.args.get("offset", 0))
-
+@app.post("/request-reset")
+def request_reset():
+    email = request.form.get("email")
     conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)
-
-    startup = fetch_startup_by_id(cursor, startup_id)
-    if not startup:
-        return jsonify([])
-
-    # Fetch all investors
-    cursor.execute("SELECT * FROM investors")
-    investors = cursor.fetchall()
-
-    # Fetch excluded investors (already interacted)
-    excluded_ids = get_excluded_user_ids(
-        cursor,
-        from_user_id=startup_id,
-        from_role="startup",
-        to_role="investor"
-    )
-
-    cursor.close()
+    cur = conn.cursor()
+    # Set reset_requested = 1
+    cur.execute("UPDATE users SET reset_requested=1 WHERE email=%s", (email,))
+    
+    if cur.rowcount > 0:
+        flash("Request sent to Admin. You will be contacted via email.", "success")
+    else:
+        # Security: don't reveal if email exists, but for this MVP asking user to register is fine
+        flash("Email not found. Please register.", "error")
+        
+    conn.commit()
     conn.close()
+    return redirect("/login")
 
-    # Rank all investors
-    ranked = rank_investors(startup, investors)
+@app.route("/force-password-change", methods=["GET", "POST"])
+def force_password_change():
+    if "user_id" not in session:
+        return redirect("/login")
+        
+    if request.method == "POST":
+        new_pass = request.form.get("new_password")
+        if not validate_password(new_pass):
+             flash("""Password must be at least 6 characters, contain one uppercase, one lowercase, and one number""", "error")
+             return redirect("/force-password-change")
+             
+        hashed = hash_password(new_pass)
+        user_id = session["user_id"]
+        
+        conn = get_db_connection()
+        cur = conn.cursor()
+        cur.execute("UPDATE users SET password=%s, is_temporary_password=0 WHERE id=%s", (hashed, user_id))
+        conn.commit()
+        conn.close()
+        
+        session["is_temporary_password"] = 0
+        flash("Password updated successfully!", "success")
+        
+        # Redirect based on role
+        if session["role"] == "admin":
+             return redirect("/admin/dashboard")
+        elif session["role"] == "startup":
+             return redirect(f"/startup/dashboard/{user_id}")
+        else:
+             return redirect(f"/investor/dashboard/{user_id}")
 
-    # Filter out excluded
-    filtered = [
-        r for r in ranked
-        if r["investor_id"] not in excluded_ids
-    ]
+    return render_template("login/force_change.html")
 
-    # Paginate like a feed
-    feed = filtered[offset: offset + limit]
+@app.get("/logout")
+def logout():
+    session.clear()
+    return redirect("/")
 
-    for item in feed:
-        item["why_shown"] = micro_explanations(item.get("breakdown"))
-
-    return jsonify({
-        "total_candidates": len(filtered),
-        "offset": offset,
-        "limit": limit,
-        "results": feed
-    })
-
-
-# RECOMMEND - investor uses startups ranked (protected)
-@app.get("/recommend/investor")
-@jwt_required
-def recommend_for_investor():
-    payload = request.user
-    if payload.get("role") != "investor":
-        return jsonify({"error": "Only investors can access this"}), 403
-
-    investor_id = payload.get("id")
-
-    limit = int(request.args.get("limit", 10))
-    offset = int(request.args.get("offset", 0))
-
-    conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)
-
-    investor = fetch_investor_by_id(cursor, investor_id)
-    if not investor:
-        return jsonify([])
-
-    cursor.execute("SELECT * FROM startups")
-    startups = cursor.fetchall()
-
-    excluded_ids = get_excluded_user_ids(
-        cursor,
-        from_user_id=investor_id,
-        from_role="investor",
-        to_role="startup"
+@app.get("/startup/register")
+def startup_register_page():
+    if "user_id" in session:
+        return redirect(f"/startup/dashboard/{session['user_id']}")
+    return render_template("startup/register.html", 
+        cities=INDIAN_CITIES, 
+        stages=FUNDING_STAGES, 
+        sectors=SECTORS,
+        rev_ranges=REVENUE_RANGES,
+        inv_values=INVESTMENT_VALUES
     )
-
-    cursor.close()
-    conn.close()
-
- # rank_startups should be implemented similar to rank_investors
-    ranked = rank_startups(investor, startups)
-
-    filtered = [
-        r for r in ranked
-        if r["startup_id"] not in excluded_ids
-    ]
-
-    feed = filtered[offset: offset + limit]
-
-    for item in feed:
-        item["why_shown"] = micro_explanations(item.get("breakdown"))
-
-    return jsonify({
-        "total_candidates": len(filtered),
-        "offset": offset,
-        "limit": limit,
-        "results": feed
-    })
-    return jsonify(ranked)
-@app.get("/investor/dashboard")
-def investor_dashboard():
-    return app.send_static_file("investor/dashboard.html")
 
 @app.get("/investor/register")
 def investor_register_page():
-    return app.send_static_file("investor/register.html")
+    if "user_id" in session:
+        return redirect(f"/investor/dashboard/{session['user_id']}")
+    return render_template("investor/register.html",
+        cities=INDIAN_CITIES, 
+        stages=FUNDING_STAGES, 
+        sectors=SECTORS,
+        inv_values=INVESTMENT_VALUES
+    )
 
-@app.post("/interact")
-@jwt_required
-def interact():
-    payload = request.user
-    from_user_id = payload.get("id")
-    from_role = payload.get("role")
+@app.post("/startup/register")
+def register_startup():
+    data = request.form
 
-    data = request.json or {}
-    to_user_id = data.get("to_user_id")
-    to_role = data.get("to_role")
-    action = data.get("action")
+    name = sanitize_text(data.get("Name", ""))
+    email = sanitize_email(data.get("Email", ""))
+    password = data.get("Password", "")
+    funding_needed = data.get("Funding_needed") # Now coming from a select if updated, or text
+    team_size = data.get("Team_size")
+    revenue = data.get("Revenue") # Now sends max value
 
-    if not to_user_id or not to_role or not action:
-        return jsonify({"error": "to_user_id, to_role, and action are required"}), 400
+    if not validate_name(name):
+        flash("Invalid name", "error")
+        return redirect("/startup/register")
+    if not validate_email(email):
+        flash("Invalid email", "error")
+        return redirect("/startup/register")
+    if not validate_password(password):
+        flash("""Password must be at least 6 characters, contain one uppercase, one lowercase, and one number""", "error")
+        return redirect("/startup/register")
+    
+    # Text Length Validation
+    pitch = data.get("Pitch_text", "")
+    # Customer Segment Removed
 
-    if action not in ("interested", "skipped", "saved"):
-        return jsonify({"error": "Invalid action"}), 400
 
-    if from_role == to_role:
-        return jsonify({"error": "Cross-role interaction only"}), 400
+    # Strict Pitch Validation
+    is_valid_pitch, error_msg = validate_pitch_strict(pitch)
+    if not is_valid_pitch:
+        flash(error_msg, "error")
+        return redirect("/startup/register")
+
+    # Team Size is now a range string (e.g. "1-5"), so we can't use isdigit()
+    # Financial Guard
+    try:
+        funding_clean = int(''.join(filter(str.isdigit, str(funding_needed))))
+        if funding_clean < 0 or funding_clean > 1000000000: # Max 1 Billion
+            flash("Funding requested must be between 0 and 1,000,000,000.", "error")
+            return redirect("/startup/register")
+    except:
+        flash("Funding needed must be a valid number", "error")
+        return redirect("/startup/register")
+
+    # Length Guards
+    if len(name) > 100:
+        flash("Name is too long (max 100 characters).", "error")
+        return redirect("/startup/register")
+    if len(pitch) > 5000:
+        flash("Pitch is too long (max 5000 characters).", "error")
+        return redirect("/startup/register")
+
+    # Revenue Parsing (Range -> Approx Numeric Value for DB)
+    # The dropdown now sends the max value directly (e.g. 5000000)
+    # But for backward compatibility or if manual input, we check
+    try:
+        revenue_clean = int(''.join(filter(str.isdigit, str(revenue))))
+    except:
+        revenue_clean = 0
+
+
+    hashed = hash_password(password)
 
     conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)
+    cur = conn.cursor()
 
     try:
-        insert_query = """
-        INSERT IGNORE INTO interactions
-        (from_user_id, from_role, to_user_id, to_role, action)
-        VALUES (%s, %s, %s, %s, %s)
-        """
-        cursor.execute(insert_query, (
-            from_user_id, from_role,
-            to_user_id, to_role,
-            action
-        ))
-        conn.commit()
-
-        mutual = False
-        if action == "interested":
-            mutual = check_mutual_interest(
-                cursor,
-                from_user_id, from_role,
-                to_user_id, to_role
-            )
-
-        return jsonify({
-            "status": "ok",
-            "action": action,
-            "mutual_interest": mutual
-        })
-
+        cur.execute(
+            "INSERT INTO users (email, password, role) VALUES (%s,%s,%s)",
+            (email, hashed, "startup")
+        )
     except Exception as e:
-        conn.rollback()
-        return jsonify({"error": "Database error", "details": str(e)}), 500
+        print(f"Registration Error: {e}")
+        flash("Email already registered or invalid data.", "error")
+        return redirect("/startup/register")
 
-    finally:
-        cursor.close()
-        conn.close()
+    user_id = cur.lastrowid
 
+    cur.execute("""
+        INSERT INTO startups
+        (id, Name, Email, Sector, Funding_stage, Location,
+         Funding_needed, Team_size, Revenue,
+         Customer_segment, Pitch_text)
+        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+    """, (
+        user_id,
+        name,
+        email,
+        data.get("Sector"),
+        data.get("Funding_stage"),
+        data.get("Location"),
+        funding_clean,
+        team_size, # Store as string (e.g. "10-50")
+        revenue_clean,
+        "", # Customer_segment is removed
+        data.get("Pitch_text")
+    ))
 
-@app.get("/matches")
-@jwt_required
-def get_matches():
-    payload = request.user
-    user_id = payload.get("id")
-    role = payload.get("role")
-
-    opposite_role = "investor" if role == "startup" else "startup"
-
-    conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)
-
-    query = """
-    SELECT i1.to_user_id AS match_id
-    FROM interactions i1
-    JOIN interactions i2
-      ON i1.from_user_id = i2.to_user_id
-     AND i1.to_user_id = i2.from_user_id
-     AND i1.action = 'interested'
-     AND i2.action = 'interested'
-    WHERE i1.from_user_id = %s
-      AND i1.from_role = %s
-      AND i1.to_role = %s
-    """
-    cursor.execute(query, (user_id, role, opposite_role))
-    matches = cursor.fetchall()
-
-    results = []
-
-    for m in matches:
-        if opposite_role == "investor":
-            cursor.execute("SELECT id, name, investor_type FROM investors WHERE id=%s", (m["match_id"],))
-        else:
-            cursor.execute("SELECT id, name, sector FROM startups WHERE id=%s", (m["match_id"],))
-        profile = cursor.fetchone()
-        if profile:
-            results.append(profile)
-
-    cursor.close()
+    conn.commit()
+    cur.close()
     conn.close()
 
-    return jsonify(results)
+    session["user_id"] = user_id
+    session["role"] = "startup"
+
+    return redirect(f"/startup/dashboard/{user_id}")
+
+@app.post("/investor/register")
+def register_investor():
+    data = request.form
+
+    name = sanitize_text(data.get("Name", ""))
+    email = sanitize_email(data.get("Email", ""))
+    password = data.get("Password", "")
+    min_inv = data.get("Min_investment")
+    max_inv = data.get("Max_investment")
+
+    if not validate_name(name):
+        flash("Invalid name", "error")
+        return redirect("/investor/register")
+    if not validate_email(email):
+        flash("Invalid email", "error")
+        return redirect("/investor/register")
+    if not validate_password(password):
+        flash("""Password must be at least 6 characters, contain one uppercase, one lowercase, and one number""", "error")
+        return redirect("/investor/register")
+        
+    try:
+        min_val = int(min_inv)
+        max_val = int(max_inv)
+        if min_val < 0 or max_val < 0:
+             flash("Investment values cannot be negative.", "error")
+             return redirect("/investor/register")
+        if min_val > max_val:
+             flash("Minimum investment cannot be greater than maximum.", "error")
+             return redirect("/investor/register")
+        if max_val > 1000000000: # 1 Billion
+             flash("Maximum investment cannot exceed 1,000,000,000.", "error")
+             return redirect("/investor/register")
+    except:
+        flash("Investment values must be numeric.", "error")
+        return redirect("/investor/register")
+
+    # Length Guards
+    if len(name) > 100:
+        flash("Name is too long (max 100 characters).", "error")
+        return redirect("/investor/register")
+
+    hashed = hash_password(password)
+
+    conn = get_db_connection()
+    cur = conn.cursor()
+
+    try:
+        cur.execute(
+            "INSERT INTO users (email, password, role) VALUES (%s,%s,%s)",
+            (email, hashed, "investor")
+        )
+    except Exception as e:
+        print(f"Registration Error: {e}")
+        flash("Email already registered or invalid data.", "error")
+        return redirect("/investor/register")
+
+    user_id = cur.lastrowid
+
+    cur.execute("""
+        INSERT INTO investors
+        (id, Name, Email, Location, Preferred_sectors,
+         Stage_preference, Min_investment, Max_investment,
+         Risk_tolerance, Preferred_team_size, Past_investments)
+        VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+    """, (
+        user_id,
+        name,
+        email,
+        data.get("Location"),
+        data.get("Preferred_sectors"),
+        data.get("Stage_preference"),
+        int(min_inv),
+        int(max_inv),
+        data.get("Risk_tolerance"),
+        data.get("Preferred_team_size"),
+        data.get("Past_investments")
+    ))
+
+    conn.commit()
+    cur.close()
+    conn.close()
+
+    session["user_id"] = user_id
+    session["role"] = "investor"
+
+    return redirect(f"/investor/dashboard/{user_id}")
 
 
-# Run
+@app.get("/startup/dashboard/<int:user_id>")
+@login_required("startup")
+def startup_dashboard(user_id):
+    current_user_id = session.get("user_id")
+    # SECURITY: Prevent ID guessing. Non-admins can ONLY view their own dashboard.
+    if session.get("role") != "admin" and current_user_id != user_id:
+        flash("Access denied: You can only view your own dashboard.", "error")
+        return redirect(f"/startup/dashboard/{current_user_id}")
+
+    conn = get_db_connection()
+    cur = conn.cursor(dictionary=True)
+
+    cur.execute("SELECT * FROM startups WHERE id=%s", (user_id,))
+    startup = cur.fetchone()
+
+    if not startup:
+        return "Startup not found", 404
+
+    # DB investors
+    cur.execute("SELECT * FROM investors")
+    db_investors = cur.fetchall()
+
+    # CSV investors
+    csv_investors = INVESTORS_DF.to_dict(orient="records")
+
+    # Remove duplicates (based on Email)
+    db_emails = {i["Email"] for i in db_investors}
+    filtered_csv = [i for i in csv_investors if i["Email"] not in db_emails]
+
+    investors = db_investors + filtered_csv
+
+    all_matches = rank_startup_to_investors(startup, investors, top_n=20) # Strict by default
+    display_matches = group_and_filter_matches(all_matches)
+    
+    broad_matches = {"matches": []}
+    show_broad_prompt = False
+    
+    if not display_matches["matches"] and not display_matches["below_70_matches"]:
+        # Fallback: Fetch broad matches
+        all_broad = rank_startup_to_investors(startup, investors, top_n=20, strict=False)
+        broad_matches = group_and_filter_matches(all_broad)
+        
+        # Only prompt if we actually found something broadly
+        if broad_matches["matches"] or broad_matches["below_70_matches"]:
+            show_broad_prompt = True
+
+    cur.close()
+    conn.close()
+
+    return render_template(
+        "startup/dashboard.html",
+        startup=startup,
+        matches=display_matches["matches"],
+        broad_matches=broad_matches,
+        show_broad_prompt=show_broad_prompt
+    )
+
+
+@app.get("/investor/dashboard/<int:user_id>")
+@login_required("investor")
+def investor_dashboard(user_id):
+    current_user_id = session.get("user_id")
+    # SECURITY: Prevent ID guessing. Non-admins can ONLY view their own dashboard.
+    if session.get("role") != "admin" and current_user_id != user_id:
+        flash("Access denied: You can only view your own dashboard.", "error")
+        return redirect(f"/investor/dashboard/{current_user_id}")
+
+
+    conn = get_db_connection()
+    cur = conn.cursor(dictionary=True)
+
+    cur.execute("SELECT * FROM investors WHERE id=%s", (user_id,))
+    investor = cur.fetchone()
+
+    if not investor:
+        return "Investor not found", 404
+
+    # DB startups
+    cur.execute("SELECT * FROM startups")
+    db_startups = cur.fetchall()
+
+    # CSV startups
+    csv_startups = STARTUPS_DF.to_dict(orient="records")
+
+    # Remove duplicates
+    db_emails = {s["Email"] for s in db_startups}
+    filtered_csv = [s for s in csv_startups if s["Email"] not in db_emails]
+
+    startups = db_startups + filtered_csv
+
+    all_matches = rank_investor_to_startups(investor, startups, top_n=50) 
+    display_matches = group_and_filter_matches(all_matches)
+    
+    broad_matches = {"matches": []}
+    show_broad_prompt = False
+    
+    if not display_matches["matches"] and not display_matches["below_70_matches"]:
+        all_broad = rank_investor_to_startups(investor, startups, top_n=50, strict=False)
+        broad_matches = group_and_filter_matches(all_broad)
+        
+        if broad_matches["matches"] or broad_matches["below_70_matches"]:
+            show_broad_prompt = True
+
+    cur.close()
+    conn.close()
+
+    return render_template(
+        "investor/dashboard.html",
+        investor=investor,
+        matches=display_matches["matches"],
+        broad_matches=broad_matches,
+        show_broad_prompt=show_broad_prompt
+    )
+
+
+
+
+@app.post("/admin/delete-user/<int:user_id>")
+@login_required("admin")
+def delete_user(user_id):
+    conn = get_db_connection()
+    cur = conn.cursor(dictionary=True)
+    
+    # Simulate Notification
+    cur.execute("SELECT email FROM users WHERE id=%s", (user_id,))
+    user = cur.fetchone()
+    if user:
+        subject = "Application Notification"
+        body = "Specific changes have been implemented to your account, or it has been removed by the admin for policy compliance."
+        log_email(user['email'], subject, body)
+        flash(f"User {user['email']} deleted and notification sent.", "success")
+    
+    cur.execute("DELETE FROM users WHERE id=%s", (user_id,))
+    conn.commit()
+    conn.close()
+    return redirect("/admin/dashboard")
+
+@app.post("/admin/reset-password/<int:user_id>")
+@login_required("admin")
+def admin_reset_password(user_id):
+    temp_password = request.form.get("temp_password")
+    
+    if not temp_password or len(temp_password) < 4:
+        flash("Temporary password too short", "error")
+        return redirect("/admin/dashboard")
+        
+    hashed = hash_password(temp_password)
+    
+    conn = get_db_connection()
+    cur = conn.cursor(dictionary=True)
+    
+    # Get email
+    cur.execute("SELECT email FROM users WHERE id=%s", (user_id,))
+    user = cur.fetchone()
+    
+    # Update password, turn off reset_requested, TURN ON is_temporary_password
+    cur.execute("""
+        UPDATE users 
+        SET password=%s, reset_requested=0, is_temporary_password=1 
+        WHERE id=%s
+    """, (hashed, user_id))
+    
+    conn.commit()
+    conn.close()
+    
+    if user:
+         log_email(user['email'], "Password Reset Successful", f"Your temporary password is: {temp_password}\nPlease login and change it immediately.")
+    
+    flash(f"Password reset to: {temp_password}. Email sent to user.", "success")
+    return redirect("/admin/dashboard")
+
+
+
+@app.route("/admin/edit-startup/<int:id>", methods=["GET", "POST"])
+@login_required("admin")
+def edit_startup(id):
+    conn = get_db_connection()
+    
+    if request.method == "POST":
+        d = request.form
+        name = sanitize_text(d.get("Name", ""))
+        funding_needed = d.get("Funding_needed", "0")
+        revenue = d.get("Revenue", "0")
+
+        # Validation Guards
+        if len(name) > 100:
+            flash("Name is too long (max 100 characters).", "error")
+            return redirect(f"/admin/edit-startup/{id}")
+            
+        try:
+            funding_clean = int(''.join(filter(str.isdigit, str(funding_needed))))
+            if funding_clean < 0 or funding_clean > 1000000000:
+                flash("Funding must be between 0 and 1,000,000,000.", "error")
+                return redirect(f"/admin/edit-startup/{id}")
+            
+            revenue_clean = int(''.join(filter(str.isdigit, str(revenue))))
+        except:
+            flash("Numeric fields must contain valid numbers.", "error")
+            return redirect(f"/admin/edit-startup/{id}")
+
+        cur = conn.cursor()
+        cur.execute("""
+            UPDATE startups 
+            SET Name=%s, Sector=%s, Funding_stage=%s, Location=%s, 
+                Funding_needed=%s, Team_size=%s, Revenue=%s
+            WHERE id=%s
+        """, (
+            name, d.get("Sector"), d.get("Funding_stage"), d.get("Location"),
+            funding_clean, d.get("Team_size"), revenue_clean, id
+        ))
+        conn.commit()
+        conn.close()
+        flash("Startup updated successfully", "success")
+        return redirect("/admin/dashboard")
+        
+    cur = conn.cursor(dictionary=True)
+    cur.execute("SELECT * FROM startups WHERE id=%s", (id,))
+    startup = cur.fetchone()
+    conn.close()
+    return render_template("admin/edit_startup.html", startup=startup)
+
+@app.route("/admin/edit-investor/<int:id>", methods=["GET", "POST"])
+@login_required("admin")
+def edit_investor(id):
+    conn = get_db_connection()
+    
+    if request.method == "POST":
+        d = request.form
+        name = sanitize_text(d.get("Name", ""))
+        min_inv = d.get("Min_investment", "0")
+        max_inv = d.get("Max_investment", "0")
+
+        # Validation Guards
+        if len(name) > 100:
+            flash("Name is too long (max 100 characters).", "error")
+            return redirect(f"/admin/edit-investor/{id}")
+
+        try:
+            min_val = int(min_inv)
+            max_val = int(max_inv)
+            if min_val < 0 or max_val < 0:
+                 flash("Investment values cannot be negative.", "error")
+                 return redirect(f"/admin/edit-investor/{id}")
+            if min_val > max_val:
+                 flash("Minimum investment cannot be greater than maximum.", "error")
+                 return redirect(f"/admin/edit-investor/{id}")
+            if max_val > 1000000000:
+                 flash("Maximum investment cannot exceed 1,000,000,000.", "error")
+                 return redirect(f"/admin/edit-investor/{id}")
+        except:
+            flash("Investment values must be numeric.", "error")
+            return redirect(f"/admin/edit-investor/{id}")
+
+        cur = conn.cursor()
+        cur.execute("""
+            UPDATE investors
+            SET Name=%s, Location=%s, Preferred_sectors=%s, Stage_preference=%s,
+                Min_investment=%s, Max_investment=%s, Risk_tolerance=%s
+            WHERE id=%s
+        """, (
+            name, d.get("Location"), d.get("Preferred_sectors"), d.get("Stage_preference"),
+            min_val, max_val, d.get("Risk_tolerance"), id
+        ))
+        conn.commit()
+        conn.close()
+        flash("Investor updated successfully", "success")
+        return redirect("/admin/dashboard")
+        
+    cur = conn.cursor(dictionary=True)
+    cur.execute("SELECT * FROM investors WHERE id=%s", (id,))
+    investor = cur.fetchone()
+    conn.close()
+    return render_template("admin/edit_investor.html", investor=investor)
+
 if __name__ == "__main__":
-    app.run(debug=True)
+    is_debug = os.environ.get("FLASK_DEBUG", "False").lower() == "true"
+    app.run(debug=is_debug)

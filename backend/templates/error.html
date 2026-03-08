@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui middle aligned center aligned grid" style="min-height: 80vh;">
+    <div class="column" style="max-width: 600px;">
+        <h1 class="ui red header" style="font-size: 4em;">
+            <div class="content">
+                {{ error_code if error_code else "Oops!" }}
+                <div class="sub header" style="margin-top: 20px;">
+                    {{ error_message if error_message else "Something went wrong on our end." }}
+                </div>
+            </div>
+        </h1>
+
+        <div class="ui huge divider"></div>
+
+        <p style="font-size: 1.2em; color: #666; margin-bottom: 30px;">
+            We've logged this issue, but if you need immediate help, please contact support.
+        </p>
+
+        <a href="/" class="ui primary huge button">
+            <i class="home icon"></i>
+            Take Me Home
+        </a>
+    </div>
+</div>
+{% endblock %}

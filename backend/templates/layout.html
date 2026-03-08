@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Startup-Investor Connect{% endblock %}</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='assets/css/style.css') }}">
+
+  <!-- JS (jQuery & Semantic UI - required in Head for inline scripts) -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>
+  <style>
+    /* GLOBAL DESIGN SYSTEM */
+    :root {
+      /* Palette */
+      --primary: #0F172A;
+      /* Slate 900 - Tech/Professional */
+      --secondary: #64748B;
+      /* Slate 500 - Subtext */
+      --accent: #10B981;
+      /* Emerald 500 - Success/Growth (Startup Theme) */
+      --background: #F1F5F9;
+      /* Slate 100 - Clean Background */
+      --card-bg: #FFFFFF;
+      --border-color: #E2E8F0;
+      /* Slate 200 */
+
+      /* Semantic Overrides */
+      --font-main: 'Inter', sans-serif;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background-color: var(--background);
+      margin: 0;
+      color: var(--primary);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Navbar Styling */
+    .navbar-dynamic {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .navbar-dynamic .logo a {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--primary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .navbar-dynamic .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--secondary);
+      margin-left: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    /* --- UNIFIED CARD STYLES --- */
+    /* Forces all Semantic UI cards to behave identically */
+    .ui.card,
+    .ui.cards>.card {
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+      border: 1px solid var(--border-color) !important;
+      border-radius: 12px !important;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+      overflow: hidden;
+    }
+
+    .ui.card:hover,
+    .ui.cards>.card:hover {
+      transform: translateY(-5px) !important;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+      border-color: var(--accent) !important;
+      cursor: pointer;
+    }
+
+    .ui.card>.content,
+    .ui.cards>.card>.content {
+      padding: 1.5rem !important;
+    }
+
+    /* --- UNIFIED SEGMENT STYLES --- */
+    .ui.segment {
+      border: 1px solid var(--border-color) !important;
+      border-radius: 12px !important;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+      background: white !important;
+    }
+
+    /* Top Border Accent for Profiles - Consistent Green/Success */
+    .profile-segment {
+      border-top: 4px solid var(--accent) !important;
+    }
+
+    /* --- UNIFIED BUTTON STYLES --- */
+    .ui.button {
+      font-weight: 600 !important;
+      border-radius: 8px !important;
+      transition: all 0.2s ease !important;
+    }
+
+    .ui.button:hover {
+      filter: brightness(0.95);
+      transform: translateY(-1px);
+    }
+
+    .ui.primary.button,
+    .ui.blue.button {
+      background-color: var(--primary) !important;
+    }
+
+    .ui.accent.button,
+    .ui.green.button,
+    .ui.teal.button {
+      background-color: var(--accent) !important;
+      color: white !important;
+    }
+
+    /* Typography Overrides */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      color: var(--primary) !important;
+    }
+
+    .sub.header {
+      color: var(--secondary) !important;
+    }
+
+    /* Utility */
+    .text-secondary {
+      color: var(--secondary) !important;
+    }
+
+    .text-accent {
+      color: var(--accent) !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar-dynamic">
+    <div class="logo">
+      <a href="/">🌱 <span>Startup-Investor</span> Connect</a>
+    </div>
+    <div class="nav-links">
+      {% if session.get('user_id') %}
+      <span>Logged in as <strong>{{ session.get('role')|capitalize }}</strong></span>
+
+      {% if session.get('role') == 'admin' %}
+      <a href="/admin/dashboard">Admin Dashboard</a>
+      {% elif session.get('role') == 'startup' %}
+      <a href="/startup/dashboard/{{ session.get('user_id') }}">Dashboard</a>
+      {% elif session.get('role') == 'investor' %}
+      <a href="/investor/dashboard/{{ session.get('user_id') }}">Dashboard</a>
+      {% endif %}
+
+      <a href="/logout" style="color: #dc3545;">Logout</a>
+      {% else %}
+      <!-- Login link removed as requested (Handled by Hero Section) -->
+      {% endif %}
+    </div>
+  </nav>
+
+  <!-- Flash Messages (Handled by SweetAlert2) -->
+
+
+  <!-- Main Content -->
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+  <script>
+    // Global CSRF Token Injection
+    document.addEventListener('DOMContentLoaded', function () {
+      const csrfToken = "{{ session.get('csrf_token', '') }}";
+      if (csrfToken) {
+        document.querySelectorAll('form').forEach(form => {
+          if (!form.querySelector('input[name="csrf_token"]')) {
+            const input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = 'csrf_token';
+            input.value = csrfToken;
+            form.appendChild(input);
+          }
+        });
+      }
+    });
+  </script>
+
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+    // Global Toast Mixin
+    window.Toast = Swal.mixin({
+      toast: true,
+      position: 'top-end',
+      showConfirmButton: false,
+      timer: 3000,
+      timerProgressBar: true,
+      didOpen: (toast) => {
+        toast.addEventListener('mouseenter', Swal.stopTimer)
+        toast.addEventListener('mouseleave', Swal.resumeTimer)
+      }
+    });
+
+    // Handle Flask Flash Messages
+    document.addEventListener('DOMContentLoaded', function () {
+      {% with messages = get_flashed_messages(with_categories = true) %}
+      {% if messages %}
+      {% for category, message in messages %}
+      var icon = 'info';
+      var cat = '{{ category }}';
+      if (cat === 'success') icon = 'success';
+      else if (cat === 'error') icon = 'error';
+      else if (cat === 'warning') icon = 'warning';
+
+      window.Toast.fire({
+        icon: icon,
+        title: {{ message | tojson }}
+      });
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+    });
+  </script>
+
+  <!-- Navigation Hardening & Lockdown Mechanism (Refined) -->
+  <script>
+    (function () {
+      // 1. BFCache Killer & Force Reload on History navigation
+      window.addEventListener('pageshow', function (event) {
+        if (event.persisted || (window.performance && window.performance.navigation.type === 2)) {
+          window.location.reload();
+        }
+      });
+
+      // 2. Advanced History Pinning
+      // We use a specific state indicator to detect real back-navigation attempts
+      function pinState() {
+        window.history.pushState({ pinned: true }, "", window.location.href);
+      }
+
+      // Initial pinning
+      pinState();
+
+      window.addEventListener('popstate', function (event) {
+        // Aggressively push forward to negate the back-click
+        pinState();
+
+        // Only show toast if we are on a protected route and it's a real navigation attempt
+        const protectedPaths = ['dashboard', 'admin', 'profile'];
+        const isProtected = protectedPaths.some(p => window.location.pathname.includes(p));
+
+        if (isProtected && window.Toast) {
+          window.Toast.fire({
+            icon: 'warning',
+            title: 'Navigation restricted to in-app links.'
+          });
+        }
+      });
+
+      // 3. Right-Click Protection (Selective)
+      document.addEventListener('contextmenu', function (e) {
+        if (window.location.pathname.includes('dashboard') || window.location.pathname.includes('admin')) {
+          e.preventDefault();
+        }
+      });
+
+      // 4. History Sanitization
+      if (window.history.replaceState) {
+        window.history.replaceState({ pinned: true }, "", window.location.href);
+      }
+    })();
+  </script>
+
+  <!-- Main Custom JS (Global) -->
+  <script src="{{ url_for('static', filename='assets/js/main.js') }}"></script>
+</body>
+
+</html>

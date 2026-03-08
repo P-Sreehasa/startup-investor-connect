@@ -1,0 +1,212 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<!-- ================= HERO ================= -->
+<section class="hero">
+
+  <div class="hero-badge">
+    🌱 Connecting visionaries with capital
+  </div>
+
+  <h1>
+    Where <span>Startups</span> and <span>Investors</span><br>
+    Build Meaningful Connections
+  </h1>
+
+  <p>
+    A smart platform that helps startups discover the right investors
+    and investors find high-potential startups through intelligent matching.
+  </p>
+
+  <div class="hero-buttons">
+    <button class="cta-btn primary-btn" onclick="openModal('registerModal')">
+      Sign Up / Register →
+    </button>
+
+    <div style="margin-top: 15px;">
+      <a href="#" onclick="openModal('loginModal')"
+        style="color: #64748b; text-decoration: underline; font-size: 0.95rem;">
+        Already an existing user?
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== MODALS ===== -->
+
+<!-- Register Modal -->
+<div id="registerModal" class="ui modal tiny">
+  <i class="close icon"></i>
+  <div class="header">
+    Select Registration Type
+  </div>
+  <div class="content">
+    <div class="ui two column grid center aligned">
+      <div class="column">
+        <a href="/startup/register" class="ui button huge teal fluid">
+          <i class="rocket icon"></i>
+          I'm a Startup
+        </a>
+      </div>
+      <div class="column">
+        <a href="/investor/register" class="ui button huge violet fluid">
+          <i class="briefcase icon"></i>
+          I'm an Investor
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="ui modal tiny">
+  <i class="close icon"></i>
+  <div class="header">
+    Select Login Type
+  </div>
+  <div class="content">
+    <div class="ui one column grid center aligned">
+      <div class="column" style="margin-bottom: 10px;">
+        <a href="/login?role=user" class="ui button huge blue fluid">
+          <i class="user icon"></i>
+          Startup / Investor Login
+        </a>
+      </div>
+      <div class="ui horizontal divider">OR</div>
+      <div class="column">
+        <a href="/login?role=admin" class="ui button huge black fluid">
+          <i class="shield alternate icon"></i>
+          Admin Access
+        </a>
+      </div>
+      <div class="column" style="margin-top: 15px;">
+        <a href="#" onclick="$('#loginModal').modal('hide'); $('#forgotPasswordModal').modal('show'); return false;"
+          style="color: #64748b; font-size: 0.9rem; text-decoration: underline;">
+          Forgot Password?
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add Forgot Password Modal to Home Page as well -->
+<div id="forgotPasswordModal" class="ui modal tiny">
+  <i class="close icon"></i>
+  <div class="header">
+    Request Password Reset
+  </div>
+  <div class="content">
+    <form class="ui form" action="/request-reset" method="POST">
+      <div class="field">
+        <label>Enter your registered Email</label>
+        <input type="email" name="email" placeholder="user@example.com" required>
+      </div>
+      <p style="color: #666; font-size: 0.9rem;">
+        The Admin will be notified to reset your password. You will receive instructions via email.
+      </p>
+      <button type="submit" class="ui button primary fluid">Send Request</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openModal(id) {
+    $('#' + id).modal('show');
+  }
+</script>
+<!-- ===== OBJECTIVES SECTION ===== -->
+<section class="info-section">
+  <div class="ui container">
+    <h2 class="section-title">Core Objectives</h2>
+
+    <div class="info-grid-flex">
+      <!-- Card 1 -->
+      <div class="info-card">
+        <i class="huge teal handshake icon"></i>
+        <h3>Matching</h3>
+        <p>Smart algorithms to connect startups with the perfect investors.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="info-card">
+        <i class="huge teal money bill alternate outline icon"></i>
+        <h3>Investment Access</h3>
+        <p>Facilitating capital flow to promising ventures.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="info-card">
+        <i class="huge teal globe icon"></i>
+        <h3>Emerging Markets</h3>
+        <p>Bridging the gap for startups in Tier 2 & Tier 3 cities.</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="info-card">
+        <i class="huge teal chart line icon"></i>
+        <h3>Growth Marketplace</h3>
+        <p>A virtual ecosystem for innovation and scaling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== PORTAL SUMMARY ===== -->
+<section class="summary-section">
+  <div class="ui container">
+    <h2 class="section-title">Platform Impact</h2>
+
+    <div class="summary-grid">
+      <!-- Metric 1 -->
+      <div class="summary-card">
+        <i class="big rocket icon" style="color: #6366f1; margin-bottom: 10px;"></i>
+        <div class="stat-number">{{ total_startups }}+</div>
+        <p>Startups Registered</p>
+      </div>
+
+      <!-- Metric 2 -->
+      <div class="summary-card">
+        <i class="big users icon" style="color: #10b981; margin-bottom: 10px;"></i>
+        <div class="stat-number">{{ total_investors }}+</div>
+        <p>Active Investors</p>
+      </div>
+
+      <!-- Metric 3 -->
+      <div class="summary-card">
+        <i class="big lightbulb outline icon" style="color: #f59e0b; margin-bottom: 10px;"></i>
+        <div class="stat-number">{{ total_opportunities }}+</div>
+        <p>Funding Opportunities</p>
+      </div>
+
+      <!-- Metric 4 -->
+      <div class="summary-card">
+        <i class="big handshake outline icon" style="color: #ec4899; margin-bottom: 10px;"></i>
+        <div class="stat-number">{{ total_matches }}+</div>
+        <p>Potential Connections</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="ui container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <h3>🌱 Startup-Investor Connect</h3>
+        <p>Empowering the next generation of innovators.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/about">About Us</a>
+        <a href="/contact">Contact Us</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Startup-Investor Connect. All rights reserved.
+    </div>
+  </div>
+</footer>
+{% endblock %}

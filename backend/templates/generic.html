@@ -1,0 +1,18 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="ui container" style="padding: 60px 0; min-height: 60vh;">
+    <h1 class="ui header" style="font-size: 36px; margin-bottom: 30px;">
+        {{ title }}
+        <div class="sub header" style="margin-top: 10px; font-size: 18px;">{{ subtitle }}</div>
+    </h1>
+
+    <div class="ui segment" style="padding: 40px; font-size: 16px; line-height: 1.8;">
+        <p>{{ content|safe }}</p>
+
+        <div class="ui divider"></div>
+
+        <a href="/" class="ui button">Back to Home</a>
+    </div>
+</div>
+{% endblock %}

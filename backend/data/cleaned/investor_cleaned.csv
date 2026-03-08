@@ -1,0 +1,2001 @@
+Id,Name,Preferred_sectors,Min_investment,Max_investment,Preferred_team_size,Past_investments,Email,Stage_preference,Risk_tolerance,Location
+1,Ananya Patel,Agritech,384969,2185956,42,30,ananyapatel1@gmail.com,Bootstrapped,Low,Kolkata
+2,Neha Kapoor,CleanTech,400905,1765395,48,23,nehakapoor2@gmail.com,Venture Capital,Medium,Mumbai
+3,Priya Reddy,E-Commerce,406351,4972564,43,2,priyareddy3@gmail.com,Series B,Medium,Mumbai
+4,Rohan Patel,CleanTech,109174,1153875,15,21,rohanpatel4@gmail.com,Bootstrapped,Low,Bangalore
+5,Aditya Iyer,SaaS,141890,3215120,48,13,adityaiyer5@gmail.com,Series C,Low,Mumbai
+6,Priya Singh,AI,179937,4323796,27,24,priyasingh6@gmail.com,Series C,Low,Delhi
+7,Rohan Sharma,EdTech,67882,3664904,9,21,rohansharma7@gmail.com,Bootstrapped,Low,Pune
+8,Ishaan Nair,AI,127945,1055002,47,9,ishaannair8@gmail.com,Series A,Medium,Mumbai
+9,Reyansh Patel,E-Commerce,153361,1140086,31,7,reyanshpatel9@gmail.com,Bootstrapped,High,Ahmedabad
+10,Ishaan Patel,Agritech,329641,3422801,23,25,ishaanpatel10@gmail.com,Series A,Low,Chennai
+11,Ananya Nair,Agritech,238649,2173344,21,17,ananyanair11@gmail.com,Pre-Seed,Medium,Delhi
+12,Priya Gupta,HealthTech,287998,4260951,47,28,priyagupta12@gmail.com,Series A,Medium,Bangalore
+13,Rohan Sharma,HealthTech,296611,4718852,10,15,rohansharma13@gmail.com,Seed,Low,Kolkata
+14,Aditya Kapoor,Agritech,479169,3794599,25,8,adityakapoor14@gmail.com,Series C,Medium,Delhi
+15,Neha Patel,Agritech,335958,1498059,12,25,nehapatel15@gmail.com,Series A,Medium,Ahmedabad
+16,Aisha Gupta,Agritech,235876,4078661,13,19,aishagupta16@gmail.com,Seed,High,Delhi
+17,Reyansh Reddy,FinTech,220205,1208590,11,21,reyanshreddy17@gmail.com,Bootstrapped,Low,Pune
+18,Priya Kapoor,FinTech,294045,604591,2,26,priyakapoor18@gmail.com,Bootstrapped,High,Mumbai
+19,Rohan Kapoor,FinTech,259831,4389345,2,1,rohankapoor19@gmail.com,Series A,Low,Chennai
+20,Priya Nair,E-Commerce,416502,2280907,20,23,priyanair20@gmail.com,Bootstrapped,High,Chennai
+21,Aisha Reddy,EdTech,390906,4651367,47,9,aishareddy21@gmail.com,Venture Capital,Low,Pune
+22,Arjun Reddy,E-Commerce,323881,3457463,49,10,arjunreddy22@gmail.com,Bootstrapped,High,Ahmedabad
+23,Aarav Nair,AI,402194,2696917,5,1,aaravnair23@gmail.com,Seed,Medium,Mumbai
+24,Riya Iyer,AI,449150,4828328,32,18,riyaiyer24@gmail.com,Pre-Seed,High,Pune
+25,Diya Singh,EdTech,358099,1080933,33,24,diyasingh25@gmail.com,Series C,Medium,Kolkata
+26,Sai Patel,EdTech,135020,3337741,13,19,saipatel26@gmail.com,Venture Capital,High,Delhi
+27,Aarav Nair,FinTech,336195,3658950,8,18,aaravnair27@gmail.com,Series C,Medium,Mumbai
+28,Vihaan Verma,HealthTech,416175,4758811,36,9,vihaanverma28@gmail.com,Series A,Low,Hyderabad
+29,Pooja Patel,FinTech,373998,3653603,26,2,poojapatel29@gmail.com,Pre-Seed,High,Pune
+30,Reyansh Iyer,Agritech,383629,2207718,22,23,reyanshiyer30@gmail.com,Series B,Medium,Mumbai
+31,Aisha Nair,AI,425911,3992549,20,22,aishanair31@gmail.com,Pre-Seed,High,Delhi
+32,Ishaan Mehta,CleanTech,291594,3371866,5,22,ishaanmehta32@gmail.com,Venture Capital,High,Mumbai
+33,Pooja Mehta,HealthTech,171609,1291875,37,29,poojamehta33@gmail.com,Series A,Medium,Chennai
+34,Rohan Patel,SaaS,71546,2909228,4,27,rohanpatel34@gmail.com,Series A,Medium,Mumbai
+35,Meera Mehta,HealthTech,307397,2128527,20,9,meeramehta35@gmail.com,Pre-Seed,High,Mumbai
+36,Vivaan Sharma,E-Commerce,205907,1503198,18,14,vivaansharma36@gmail.com,Series A,Low,Chennai
+37,Vihaan Nair,AI,63081,3700437,34,1,vihaannair37@gmail.com,Series C,Low,Ahmedabad
+38,Krishna Nair,E-Commerce,138257,2073408,37,20,krishnanair38@gmail.com,Seed,Medium,Chennai
+39,Kavya Patel,AI,66898,983547,33,15,kavyapatel39@gmail.com,Seed,High,Pune
+40,Arjun Reddy,SaaS,439986,1869552,7,6,arjunreddy40@gmail.com,Bootstrapped,High,Bangalore
+41,Ananya Reddy,EdTech,238213,1868261,45,18,ananyareddy41@gmail.com,Series A,Low,Kolkata
+42,Vivaan Patel,Agritech,182435,773705,14,16,vivaanpatel42@gmail.com,Series C,Low,Chennai
+43,Aisha Iyer,Agritech,445629,1249041,33,21,aishaiyer43@gmail.com,Venture Capital,High,Delhi
+44,Aditya Nair,E-Commerce,292945,3456052,7,6,adityanair44@gmail.com,Pre-Seed,High,Pune
+45,Diya Sharma,AI,305672,3568619,28,7,diyasharma45@gmail.com,Pre-Seed,High,Pune
+46,Priya Kapoor,FinTech,307604,2672172,13,7,priyakapoor46@gmail.com,Pre-Seed,Medium,Bangalore
+47,Krishna Gupta,FinTech,302745,3908865,9,10,krishnagupta47@gmail.com,Series C,High,Hyderabad
+48,Diya Sharma,HealthTech,171927,3019427,31,3,diyasharma48@gmail.com,Pre-Seed,Low,Pune
+49,Aisha Gupta,EdTech,220467,3395649,6,1,aishagupta49@gmail.com,Pre-Seed,High,Hyderabad
+50,Ananya Reddy,CleanTech,242243,2906882,42,8,ananyareddy50@gmail.com,Series C,Medium,Hyderabad
+51,Neha Mehta,AI,192480,2873897,5,17,nehamehta51@gmail.com,Series B,Medium,Delhi
+52,Priya Kapoor,CleanTech,199311,1394727,32,4,priyakapoor52@gmail.com,Series B,Medium,Kolkata
+53,Rohan Nair,Agritech,287667,972800,25,6,rohannair53@gmail.com,Series A,Low,Chennai
+54,Pooja Singh,EdTech,73748,3676532,5,10,poojasingh54@gmail.com,Series A,High,Pune
+55,Krishna Singh,CleanTech,343037,1872140,7,28,krishnasingh55@gmail.com,Series A,Medium,Hyderabad
+56,Aisha Iyer,E-Commerce,339965,4622240,48,1,aishaiyer56@gmail.com,Seed,High,Hyderabad
+57,Aditya Verma,CleanTech,262096,4560866,19,21,adityaverma57@gmail.com,Pre-Seed,Low,Pune
+58,Aditya Iyer,Agritech,297281,4847507,40,24,adityaiyer58@gmail.com,Seed,High,Kolkata
+59,Vivaan Kapoor,FinTech,374144,1449095,5,19,vivaankapoor59@gmail.com,Series B,High,Ahmedabad
+60,Aditya Nair,EdTech,82866,986173,43,20,adityanair60@gmail.com,Pre-Seed,Low,Bangalore
+61,Vivaan Sharma,E-Commerce,286354,3331646,34,5,vivaansharma61@gmail.com,Venture Capital,High,Pune
+62,Riya Nair,Agritech,327208,4408968,9,20,riyanair62@gmail.com,Seed,Medium,Mumbai
+63,Aarav Singh,SaaS,296051,1909823,24,11,aaravsingh63@gmail.com,Series A,High,Chennai
+64,Vivaan Kapoor,HealthTech,261848,3359744,49,29,vivaankapoor64@gmail.com,Series C,High,Delhi
+65,Aditya Nair,FinTech,152720,3322046,19,25,adityanair65@gmail.com,Pre-Seed,Low,Hyderabad
+66,Arjun Singh,HealthTech,144742,3941694,36,17,arjunsingh66@gmail.com,Pre-Seed,Medium,Delhi
+67,Krishna Singh,AI,200618,3685857,40,13,krishnasingh67@gmail.com,Seed,High,Chennai
+68,Meera Verma,E-Commerce,251561,1061795,11,28,meeraverma68@gmail.com,Bootstrapped,High,Kolkata
+69,Ishaan Sharma,E-Commerce,398729,1413066,41,14,ishaansharma69@gmail.com,Venture Capital,High,Chennai
+70,Meera Mehta,CleanTech,425213,3610847,50,29,meeramehta70@gmail.com,Seed,Low,Mumbai
+71,Diya Mehta,CleanTech,363051,4591257,15,29,diyamehta71@gmail.com,Seed,Low,Kolkata
+72,Meera Nair,SaaS,113518,2807118,21,5,meeranair72@gmail.com,Bootstrapped,Low,Kolkata
+73,Diya Verma,FinTech,358891,4975769,12,30,diyaverma73@gmail.com,Series B,Medium,Pune
+74,Kavya Gupta,E-Commerce,284001,3685756,30,17,kavyagupta74@gmail.com,Venture Capital,Low,Ahmedabad
+75,Aditya Iyer,AI,221368,1022292,24,24,adityaiyer75@gmail.com,Bootstrapped,Low,Hyderabad
+76,Ananya Gupta,EdTech,236481,3274792,40,30,ananyagupta76@gmail.com,Venture Capital,High,Pune
+77,Diya Sharma,Agritech,302448,4974503,33,27,diyasharma77@gmail.com,Series A,Medium,Kolkata
+78,Ananya Iyer,EdTech,427218,1625038,44,30,ananyaiyer78@gmail.com,Pre-Seed,Medium,Delhi
+79,Priya Reddy,EdTech,286971,1545870,11,25,priyareddy79@gmail.com,Series A,Medium,Hyderabad
+80,Aditya Reddy,AI,388974,4594042,31,7,adityareddy80@gmail.com,Seed,Medium,Chennai
+81,Rohan Singh,CleanTech,238315,4825967,34,1,rohansingh81@gmail.com,Series A,High,Kolkata
+82,Priya Kapoor,HealthTech,268999,4592854,11,13,priyakapoor82@gmail.com,Pre-Seed,Low,Bangalore
+83,Ishaan Patel,EdTech,246165,3353534,7,28,ishaanpatel83@gmail.com,Bootstrapped,Low,Bangalore
+84,Aditya Iyer,E-Commerce,200675,3005645,24,21,adityaiyer84@gmail.com,Seed,Medium,Mumbai
+85,Ananya Reddy,AI,346643,2832507,18,10,ananyareddy85@gmail.com,Series A,High,Pune
+86,Ananya Nair,HealthTech,377129,1275443,47,5,ananyanair86@gmail.com,Venture Capital,Medium,Chennai
+87,Rohan Iyer,EdTech,348175,2053793,39,20,rohaniyer87@gmail.com,Seed,Low,Hyderabad
+88,Neha Iyer,AI,128776,1047172,42,3,nehaiyer88@gmail.com,Seed,Medium,Kolkata
+89,Sneha Reddy,HealthTech,295739,1950553,10,22,snehareddy89@gmail.com,Series A,Low,Delhi
+90,Priya Gupta,E-Commerce,72284,1578652,7,9,priyagupta90@gmail.com,Series C,Low,Ahmedabad
+91,Neha Nair,E-Commerce,369494,1178899,38,29,nehanair91@gmail.com,Venture Capital,Low,Chennai
+92,Arjun Kapoor,AI,72096,4246023,46,4,arjunkapoor92@gmail.com,Seed,Low,Chennai
+93,Aisha Singh,AI,335277,4595359,37,8,aishasingh93@gmail.com,Series C,High,Ahmedabad
+94,Aarav Patel,CleanTech,407561,2578952,39,6,aaravpatel94@gmail.com,Pre-Seed,Medium,Delhi
+95,Rohan Gupta,HealthTech,67131,2934419,44,17,rohangupta95@gmail.com,Series A,Medium,Delhi
+96,Reyansh Mehta,EdTech,137898,3413104,43,4,reyanshmehta96@gmail.com,Venture Capital,High,Chennai
+97,Kavya Verma,AI,195921,2814916,28,30,kavyaverma97@gmail.com,Seed,Low,Bangalore
+98,Krishna Reddy,FinTech,448729,1292669,26,28,krishnareddy98@gmail.com,Series C,Low,Chennai
+99,Rohan Singh,Agritech,75659,3069170,24,29,rohansingh99@gmail.com,Pre-Seed,High,Delhi
+100,Neha Nair,HealthTech,301889,1067887,16,16,nehanair100@gmail.com,Bootstrapped,Low,Ahmedabad
+101,Aditya Nair,AI,406377,1821018,35,9,adityanair101@gmail.com,Seed,Medium,Chennai
+102,Sai Iyer,AI,377130,1032559,43,27,saiiyer102@gmail.com,Bootstrapped,High,Hyderabad
+103,Aditya Gupta,Agritech,183634,3107895,42,10,adityagupta103@gmail.com,Pre-Seed,High,Kolkata
+104,Ishaan Sharma,E-Commerce,319414,4313479,22,3,ishaansharma104@gmail.com,Series A,High,Pune
+105,Sai Mehta,FinTech,220329,2729842,6,4,saimehta105@gmail.com,Bootstrapped,Low,Delhi
+106,Priya Kapoor,HealthTech,450153,2748782,24,26,priyakapoor106@gmail.com,Series B,High,Ahmedabad
+107,Riya Gupta,CleanTech,378627,4335850,27,22,riyagupta107@gmail.com,Series B,Medium,Kolkata
+108,Meera Sharma,SaaS,398845,4819135,37,7,meerasharma108@gmail.com,Series B,Medium,Hyderabad
+109,Ishaan Patel,FinTech,79157,3316103,9,13,ishaanpatel109@gmail.com,Pre-Seed,High,Pune
+110,Rohan Mehta,Agritech,344585,1696674,34,21,rohanmehta110@gmail.com,Bootstrapped,High,Mumbai
+111,Priya Patel,Agritech,265725,4408881,45,24,priyapatel111@gmail.com,Series A,Low,Bangalore
+112,Ishaan Kapoor,EdTech,241278,4372801,45,7,ishaankapoor112@gmail.com,Bootstrapped,Medium,Ahmedabad
+113,Meera Verma,E-Commerce,289779,918153,38,13,meeraverma113@gmail.com,Series A,Medium,Hyderabad
+114,Ananya Iyer,CleanTech,62980,4423150,25,24,ananyaiyer114@gmail.com,Series C,Medium,Bangalore
+115,Ishaan Sharma,SaaS,431399,3451551,16,1,ishaansharma115@gmail.com,Series B,Low,Hyderabad
+116,Krishna Verma,SaaS,312191,2327885,40,13,krishnaverma116@gmail.com,Series C,Medium,Chennai
+117,Pooja Kapoor,FinTech,261714,938453,42,13,poojakapoor117@gmail.com,Pre-Seed,Medium,Kolkata
+118,Sai Reddy,AI,475313,4925111,29,17,saireddy118@gmail.com,Seed,Low,Bangalore
+119,Ananya Reddy,EdTech,199233,4088059,22,28,ananyareddy119@gmail.com,Seed,Medium,Ahmedabad
+120,Aisha Nair,E-Commerce,51011,4917279,5,7,aishanair120@gmail.com,Series B,High,Ahmedabad
+121,Reyansh Verma,CleanTech,471114,2898156,17,27,reyanshverma121@gmail.com,Bootstrapped,Low,Chennai
+122,Ishaan Singh,AI,328984,4190295,43,29,ishaansingh122@gmail.com,Seed,High,Ahmedabad
+123,Riya Kapoor,SaaS,68890,3624587,4,25,riyakapoor123@gmail.com,Bootstrapped,Low,Hyderabad
+124,Sneha Patel,FinTech,366666,3385102,38,1,snehapatel124@gmail.com,Bootstrapped,Low,Ahmedabad
+125,Aarav Verma,FinTech,101906,1545778,44,12,aaravverma125@gmail.com,Seed,Low,Hyderabad
+126,Ananya Singh,FinTech,110276,4251111,14,1,ananyasingh126@gmail.com,Series C,Medium,Bangalore
+127,Aarav Iyer,CleanTech,263449,2153563,25,5,aaraviyer127@gmail.com,Series B,High,Mumbai
+128,Meera Sharma,CleanTech,141083,959848,10,2,meerasharma128@gmail.com,Pre-Seed,High,Ahmedabad
+129,Meera Sharma,SaaS,117539,1090172,40,8,meerasharma129@gmail.com,Bootstrapped,Medium,Chennai
+130,Diya Gupta,CleanTech,170969,1295677,28,7,diyagupta130@gmail.com,Venture Capital,Medium,Pune
+131,Aarav Patel,SaaS,56785,4163253,18,13,aaravpatel131@gmail.com,Seed,Low,Kolkata
+132,Pooja Mehta,FinTech,78176,3465874,40,15,poojamehta132@gmail.com,Series B,High,Delhi
+133,Aarav Mehta,AI,223427,4304553,20,1,aaravmehta133@gmail.com,Series A,Low,Pune
+134,Sai Gupta,Agritech,63745,2245955,33,1,saigupta134@gmail.com,Bootstrapped,High,Hyderabad
+135,Reyansh Kapoor,E-Commerce,294874,2601489,48,8,reyanshkapoor135@gmail.com,Series C,High,Mumbai
+136,Aarav Mehta,SaaS,334613,1166635,33,23,aaravmehta136@gmail.com,Venture Capital,Low,Mumbai
+137,Vihaan Kapoor,SaaS,476847,3127192,34,30,vihaankapoor137@gmail.com,Series A,Medium,Kolkata
+138,Rohan Reddy,AI,388068,2647720,50,22,rohanreddy138@gmail.com,Venture Capital,Low,Kolkata
+139,Ishaan Mehta,E-Commerce,458162,4311285,8,17,ishaanmehta139@gmail.com,Venture Capital,Medium,Hyderabad
+140,Sai Verma,AI,478303,1199614,11,20,saiverma140@gmail.com,Bootstrapped,Medium,Bangalore
+141,Ananya Mehta,Agritech,352497,1831726,28,16,ananyamehta141@gmail.com,Seed,Medium,Mumbai
+142,Krishna Gupta,AI,198853,693283,22,24,krishnagupta142@gmail.com,Bootstrapped,Low,Chennai
+143,Neha Gupta,EdTech,169231,1604223,21,22,nehagupta143@gmail.com,Venture Capital,Medium,Bangalore
+144,Riya Nair,AI,483572,4531983,50,9,riyanair144@gmail.com,Series A,Medium,Hyderabad
+145,Pooja Iyer,Agritech,50502,4757329,13,21,poojaiyer145@gmail.com,Seed,High,Pune
+146,Riya Mehta,HealthTech,255292,1264799,19,5,riyamehta146@gmail.com,Series C,Low,Kolkata
+147,Meera Sharma,CleanTech,375454,3853257,44,23,meerasharma147@gmail.com,Series B,Low,Pune
+148,Aditya Gupta,E-Commerce,298351,2933605,24,30,adityagupta148@gmail.com,Series B,Medium,Hyderabad
+149,Sai Singh,CleanTech,499998,2337446,42,16,saisingh149@gmail.com,Bootstrapped,Low,Ahmedabad
+150,Aditya Sharma,FinTech,195953,2449162,24,1,adityasharma150@gmail.com,Pre-Seed,Medium,Delhi
+151,Ananya Iyer,FinTech,276874,2881691,38,9,ananyaiyer151@gmail.com,Seed,Low,Hyderabad
+152,Neha Mehta,EdTech,298974,827020,4,2,nehamehta152@gmail.com,Pre-Seed,Low,Ahmedabad
+153,Meera Verma,EdTech,134247,1283954,34,13,meeraverma153@gmail.com,Series A,High,Ahmedabad
+154,Pooja Reddy,HealthTech,369071,4337936,29,7,poojareddy154@gmail.com,Bootstrapped,High,Hyderabad
+155,Vivaan Gupta,FinTech,342418,4176544,12,28,vivaangupta155@gmail.com,Seed,Medium,Ahmedabad
+156,Riya Verma,Agritech,182522,4574273,11,1,riyaverma156@gmail.com,Series A,High,Pune
+157,Aisha Reddy,HealthTech,474220,2786905,14,21,aishareddy157@gmail.com,Venture Capital,Low,Chennai
+158,Vivaan Verma,AI,182273,2786107,50,18,vivaanverma158@gmail.com,Series A,Low,Ahmedabad
+159,Ananya Mehta,Agritech,378619,3344460,35,8,ananyamehta159@gmail.com,Seed,Low,Delhi
+160,Ananya Sharma,SaaS,197459,4313636,10,3,ananyasharma160@gmail.com,Series A,Low,Hyderabad
+161,Vihaan Iyer,E-Commerce,410995,688675,3,3,vihaaniyer161@gmail.com,Series B,Low,Pune
+162,Krishna Iyer,AI,442913,1585680,47,8,krishnaiyer162@gmail.com,Series A,Low,Delhi
+163,Pooja Nair,CleanTech,214661,1200926,20,2,poojanair163@gmail.com,Series B,High,Kolkata
+164,Ananya Iyer,EdTech,149497,1630597,33,13,ananyaiyer164@gmail.com,Seed,Low,Delhi
+165,Vihaan Iyer,E-Commerce,241009,1321554,22,15,vihaaniyer165@gmail.com,Series C,High,Delhi
+166,Arjun Sharma,AI,457121,1133795,42,19,arjunsharma166@gmail.com,Bootstrapped,Low,Kolkata
+167,Pooja Mehta,E-Commerce,454864,3895539,26,30,poojamehta167@gmail.com,Bootstrapped,Medium,Bangalore
+168,Arjun Verma,Agritech,125996,2368034,34,29,arjunverma168@gmail.com,Seed,Low,Bangalore
+169,Sneha Sharma,SaaS,459021,3428283,38,3,snehasharma169@gmail.com,Series A,Low,Pune
+170,Vihaan Verma,CleanTech,387826,3667229,48,13,vihaanverma170@gmail.com,Series B,High,Ahmedabad
+171,Aditya Sharma,Agritech,82803,4199325,10,23,adityasharma171@gmail.com,Series C,Low,Mumbai
+172,Pooja Patel,EdTech,109551,1092149,19,1,poojapatel172@gmail.com,Series C,Low,Hyderabad
+173,Arjun Mehta,CleanTech,179284,4344738,15,26,arjunmehta173@gmail.com,Seed,Medium,Delhi
+174,Priya Iyer,AI,277607,2306527,37,27,priyaiyer174@gmail.com,Series C,Low,Chennai
+175,Aditya Iyer,Agritech,291020,4705755,35,4,adityaiyer175@gmail.com,Series B,Medium,Pune
+176,Aisha Verma,HealthTech,90478,4838059,27,6,aishaverma176@gmail.com,Bootstrapped,High,Delhi
+177,Reyansh Nair,CleanTech,85498,4840900,18,14,reyanshnair177@gmail.com,Venture Capital,Low,Chennai
+178,Aisha Verma,Agritech,71055,2307492,7,23,aishaverma178@gmail.com,Bootstrapped,High,Mumbai
+179,Riya Sharma,SaaS,154056,4509527,32,1,riyasharma179@gmail.com,Bootstrapped,Medium,Kolkata
+180,Aarav Reddy,Agritech,231101,3395653,44,2,aaravreddy180@gmail.com,Series B,Medium,Hyderabad
+181,Meera Sharma,HealthTech,180606,3529219,2,30,meerasharma181@gmail.com,Pre-Seed,Medium,Pune
+182,Vihaan Kapoor,Agritech,345496,3637167,35,7,vihaankapoor182@gmail.com,Series B,High,Mumbai
+183,Rohan Kapoor,HealthTech,108193,1077024,44,26,rohankapoor183@gmail.com,Pre-Seed,High,Kolkata
+184,Kavya Kapoor,EdTech,350653,2327813,24,20,kavyakapoor184@gmail.com,Seed,Medium,Mumbai
+185,Ananya Gupta,CleanTech,101268,2764922,24,9,ananyagupta185@gmail.com,Pre-Seed,High,Mumbai
+186,Aarav Kapoor,EdTech,217575,2926084,43,3,aaravkapoor186@gmail.com,Pre-Seed,High,Pune
+187,Ananya Iyer,SaaS,112219,4981215,5,22,ananyaiyer187@gmail.com,Seed,High,Ahmedabad
+188,Meera Kapoor,FinTech,366762,3245037,43,23,meerakapoor188@gmail.com,Series C,Low,Bangalore
+189,Neha Nair,HealthTech,86384,2830419,43,22,nehanair189@gmail.com,Seed,High,Kolkata
+190,Rohan Kapoor,SaaS,252336,3717088,13,11,rohankapoor190@gmail.com,Seed,High,Bangalore
+191,Ananya Singh,Agritech,229558,1997596,29,24,ananyasingh191@gmail.com,Series C,Medium,Mumbai
+192,Sai Verma,AI,94978,2581211,47,9,saiverma192@gmail.com,Series C,Medium,Chennai
+193,Priya Kapoor,HealthTech,162620,2666198,47,3,priyakapoor193@gmail.com,Series C,Medium,Delhi
+194,Neha Nair,CleanTech,98004,2230167,29,3,nehanair194@gmail.com,Series B,Medium,Bangalore
+195,Aarav Gupta,E-Commerce,367734,4351345,15,30,aaravgupta195@gmail.com,Series B,Medium,Pune
+196,Neha Verma,CleanTech,58005,3193752,25,9,nehaverma196@gmail.com,Pre-Seed,Low,Kolkata
+197,Meera Reddy,FinTech,323093,2711110,41,25,meerareddy197@gmail.com,Bootstrapped,High,Pune
+198,Sai Mehta,E-Commerce,332308,1279161,30,17,saimehta198@gmail.com,Venture Capital,Low,Mumbai
+199,Krishna Reddy,Agritech,224633,1662739,13,19,krishnareddy199@gmail.com,Venture Capital,High,Pune
+200,Vihaan Singh,EdTech,96005,2087951,38,14,vihaansingh200@gmail.com,Series B,Medium,Delhi
+201,Neha Verma,CleanTech,268657,2186645,47,28,nehaverma201@gmail.com,Venture Capital,Low,Chennai
+202,Sai Mehta,Agritech,82708,4778516,15,13,saimehta202@gmail.com,Venture Capital,High,Kolkata
+203,Sneha Verma,CleanTech,158453,3176012,46,24,snehaverma203@gmail.com,Pre-Seed,High,Chennai
+204,Aditya Kapoor,SaaS,105718,4892580,25,13,adityakapoor204@gmail.com,Series A,Low,Chennai
+205,Ishaan Patel,EdTech,251666,2348073,40,6,ishaanpatel205@gmail.com,Bootstrapped,Low,Delhi
+206,Meera Patel,CleanTech,283774,2462932,13,8,meerapatel206@gmail.com,Venture Capital,Medium,Pune
+207,Arjun Iyer,E-Commerce,206066,2954040,11,13,arjuniyer207@gmail.com,Series A,High,Chennai
+208,Vihaan Nair,FinTech,362996,1243254,29,7,vihaannair208@gmail.com,Pre-Seed,Low,Mumbai
+209,Arjun Verma,Agritech,483897,3555594,50,5,arjunverma209@gmail.com,Pre-Seed,Medium,Kolkata
+210,Sneha Verma,E-Commerce,218301,1053036,31,11,snehaverma210@gmail.com,Series C,Medium,Chennai
+211,Rohan Kapoor,HealthTech,97904,1869954,33,21,rohankapoor211@gmail.com,Series A,High,Delhi
+212,Neha Iyer,Agritech,159904,1080893,15,23,nehaiyer212@gmail.com,Pre-Seed,Low,Delhi
+213,Sai Verma,FinTech,118637,2707243,26,8,saiverma213@gmail.com,Bootstrapped,Medium,Hyderabad
+214,Priya Sharma,SaaS,413862,780890,15,30,priyasharma214@gmail.com,Venture Capital,High,Ahmedabad
+215,Rohan Sharma,Agritech,91346,4265181,50,18,rohansharma215@gmail.com,Seed,Medium,Delhi
+216,Priya Nair,E-Commerce,69380,1172941,35,2,priyanair216@gmail.com,Pre-Seed,Low,Ahmedabad
+217,Krishna Gupta,EdTech,303784,2749555,4,17,krishnagupta217@gmail.com,Pre-Seed,Low,Kolkata
+218,Meera Nair,FinTech,396136,1701738,32,7,meeranair218@gmail.com,Seed,Medium,Hyderabad
+219,Arjun Sharma,HealthTech,268198,874657,34,6,arjunsharma219@gmail.com,Series A,Low,Delhi
+220,Diya Sharma,FinTech,362137,3703044,42,20,diyasharma220@gmail.com,Seed,Low,Pune
+221,Aisha Mehta,Agritech,167100,3788908,6,11,aishamehta221@gmail.com,Venture Capital,Low,Ahmedabad
+222,Ishaan Patel,CleanTech,394864,2676372,6,1,ishaanpatel222@gmail.com,Series B,High,Delhi
+223,Neha Verma,FinTech,327031,2617200,41,20,nehaverma223@gmail.com,Venture Capital,Medium,Kolkata
+224,Kavya Nair,SaaS,206996,4301346,32,3,kavyanair224@gmail.com,Pre-Seed,Low,Kolkata
+225,Vivaan Verma,HealthTech,251011,3123532,28,19,vivaanverma225@gmail.com,Series C,High,Kolkata
+226,Priya Nair,AI,127268,1245122,43,3,priyanair226@gmail.com,Seed,Medium,Bangalore
+227,Sai Gupta,SaaS,82466,1174906,17,8,saigupta227@gmail.com,Series C,Low,Bangalore
+228,Neha Verma,E-Commerce,211390,948454,50,11,nehaverma228@gmail.com,Series B,High,Delhi
+229,Aisha Nair,AI,156874,714151,30,20,aishanair229@gmail.com,Seed,High,Hyderabad
+230,Meera Singh,HealthTech,228514,1661984,36,1,meerasingh230@gmail.com,Venture Capital,Medium,Hyderabad
+231,Aisha Reddy,Agritech,314060,4711473,14,27,aishareddy231@gmail.com,Series C,Medium,Pune
+232,Kavya Patel,FinTech,213701,4200599,46,18,kavyapatel232@gmail.com,Pre-Seed,Low,Ahmedabad
+233,Kavya Iyer,SaaS,172988,3688429,7,9,kavyaiyer233@gmail.com,Seed,High,Delhi
+234,Vivaan Kapoor,Agritech,319549,3323647,5,18,vivaankapoor234@gmail.com,Pre-Seed,Low,Hyderabad
+235,Aditya Singh,EdTech,493545,993221,36,27,adityasingh235@gmail.com,Series A,Medium,Pune
+236,Aditya Singh,FinTech,431460,1768875,47,29,adityasingh236@gmail.com,Bootstrapped,Low,Delhi
+237,Diya Nair,Agritech,249335,1345605,9,5,diyanair237@gmail.com,Venture Capital,Medium,Bangalore
+238,Diya Mehta,E-Commerce,457700,3585225,19,26,diyamehta238@gmail.com,Bootstrapped,Medium,Pune
+239,Ananya Kapoor,HealthTech,186544,4881673,16,21,ananyakapoor239@gmail.com,Series A,Low,Bangalore
+240,Diya Mehta,SaaS,352010,1306120,4,6,diyamehta240@gmail.com,Seed,Medium,Kolkata
+241,Neha Verma,SaaS,466461,759993,9,29,nehaverma241@gmail.com,Venture Capital,High,Mumbai
+242,Sai Reddy,SaaS,186489,4462816,5,29,saireddy242@gmail.com,Bootstrapped,Medium,Ahmedabad
+243,Riya Kapoor,CleanTech,342410,686658,50,30,riyakapoor243@gmail.com,Series A,Low,Delhi
+244,Meera Nair,HealthTech,410252,4140257,7,26,meeranair244@gmail.com,Pre-Seed,Low,Chennai
+245,Diya Nair,SaaS,335428,2554641,10,22,diyanair245@gmail.com,Seed,Medium,Hyderabad
+246,Diya Mehta,SaaS,190385,2943734,20,14,diyamehta246@gmail.com,Series A,Low,Bangalore
+247,Vihaan Reddy,E-Commerce,384642,4549084,25,20,vihaanreddy247@gmail.com,Series B,Medium,Mumbai
+248,Sai Singh,Agritech,215100,3705108,30,2,saisingh248@gmail.com,Series B,High,Pune
+249,Aisha Gupta,Agritech,160480,4051846,13,20,aishagupta249@gmail.com,Series B,High,Delhi
+250,Riya Mehta,EdTech,200698,4257261,47,6,riyamehta250@gmail.com,Series C,Medium,Mumbai
+251,Sneha Mehta,E-Commerce,167310,2423259,5,4,snehamehta251@gmail.com,Venture Capital,Medium,Mumbai
+252,Aisha Kapoor,Agritech,430401,1681642,43,25,aishakapoor252@gmail.com,Bootstrapped,High,Hyderabad
+253,Diya Sharma,Agritech,218599,3346527,43,12,diyasharma253@gmail.com,Series B,Medium,Delhi
+254,Diya Kapoor,Agritech,260396,4131276,30,12,diyakapoor254@gmail.com,Bootstrapped,Medium,Kolkata
+255,Meera Verma,AI,344807,3254671,34,25,meeraverma255@gmail.com,Venture Capital,High,Mumbai
+256,Aisha Reddy,CleanTech,306049,1235880,2,21,aishareddy256@gmail.com,Series A,High,Mumbai
+257,Rohan Sharma,Agritech,413374,3880523,18,28,rohansharma257@gmail.com,Series A,High,Kolkata
+258,Arjun Sharma,AI,161111,1399460,29,22,arjunsharma258@gmail.com,Seed,Medium,Mumbai
+259,Reyansh Mehta,AI,147569,3130001,43,14,reyanshmehta259@gmail.com,Series B,High,Kolkata
+260,Arjun Patel,AI,306951,666627,31,5,arjunpatel260@gmail.com,Bootstrapped,High,Chennai
+261,Ishaan Nair,AI,64505,818730,43,4,ishaannair261@gmail.com,Bootstrapped,High,Mumbai
+262,Arjun Sharma,Agritech,383841,1706246,50,1,arjunsharma262@gmail.com,Series B,Medium,Mumbai
+263,Priya Reddy,FinTech,62603,3013795,39,27,priyareddy263@gmail.com,Bootstrapped,Medium,Kolkata
+264,Priya Kapoor,AI,276936,2851474,31,26,priyakapoor264@gmail.com,Bootstrapped,Medium,Ahmedabad
+265,Meera Kapoor,SaaS,100718,3458470,49,21,meerakapoor265@gmail.com,Venture Capital,Medium,Bangalore
+266,Ananya Reddy,FinTech,292874,2454548,15,11,ananyareddy266@gmail.com,Series A,High,Mumbai
+267,Rohan Verma,E-Commerce,383305,4938466,36,3,rohanverma267@gmail.com,Series C,Medium,Bangalore
+268,Vihaan Gupta,CleanTech,421233,3657445,47,8,vihaangupta268@gmail.com,Bootstrapped,High,Delhi
+269,Vivaan Nair,HealthTech,105093,1840272,31,26,vivaannair269@gmail.com,Series C,Low,Delhi
+270,Riya Gupta,AI,62482,3535382,12,1,riyagupta270@gmail.com,Series A,Medium,Kolkata
+271,Rohan Singh,Agritech,324795,3808861,18,13,rohansingh271@gmail.com,Pre-Seed,High,Mumbai
+272,Vivaan Kapoor,HealthTech,269111,4163813,5,21,vivaankapoor272@gmail.com,Series A,High,Delhi
+273,Arjun Patel,Agritech,420527,4079995,10,8,arjunpatel273@gmail.com,Series C,Low,Delhi
+274,Vihaan Reddy,AI,329542,1733136,47,22,vihaanreddy274@gmail.com,Series C,Medium,Mumbai
+275,Reyansh Gupta,Agritech,96657,2321081,17,18,reyanshgupta275@gmail.com,Series B,High,Delhi
+276,Rohan Nair,CleanTech,56208,1891012,45,4,rohannair276@gmail.com,Pre-Seed,High,Delhi
+277,Ananya Iyer,AI,111821,1173339,11,21,ananyaiyer277@gmail.com,Bootstrapped,Medium,Hyderabad
+278,Sneha Sharma,Agritech,132619,2260047,48,26,snehasharma278@gmail.com,Series C,Low,Ahmedabad
+279,Neha Mehta,EdTech,199949,4839189,41,29,nehamehta279@gmail.com,Seed,High,Delhi
+280,Ananya Patel,HealthTech,290381,2476093,44,26,ananyapatel280@gmail.com,Venture Capital,Medium,Chennai
+281,Kavya Verma,Agritech,300787,1372593,23,18,kavyaverma281@gmail.com,Series C,High,Ahmedabad
+282,Kavya Kapoor,Agritech,396351,1676778,48,8,kavyakapoor282@gmail.com,Series C,Medium,Pune
+283,Meera Reddy,E-Commerce,131424,838393,10,1,meerareddy283@gmail.com,Venture Capital,High,Mumbai
+284,Sneha Sharma,E-Commerce,210029,4346006,19,11,snehasharma284@gmail.com,Bootstrapped,High,Pune
+285,Vihaan Nair,E-Commerce,317641,4840286,37,13,vihaannair285@gmail.com,Pre-Seed,Low,Ahmedabad
+286,Neha Gupta,SaaS,156340,3933478,13,23,nehagupta286@gmail.com,Pre-Seed,High,Mumbai
+287,Ananya Iyer,CleanTech,342308,1773482,19,18,ananyaiyer287@gmail.com,Series A,Low,Ahmedabad
+288,Sneha Patel,E-Commerce,62808,2615332,30,27,snehapatel288@gmail.com,Pre-Seed,Low,Ahmedabad
+289,Pooja Iyer,EdTech,310348,3289375,16,13,poojaiyer289@gmail.com,Series A,Low,Bangalore
+290,Priya Mehta,E-Commerce,331016,1632910,10,13,priyamehta290@gmail.com,Series C,High,Delhi
+291,Arjun Reddy,FinTech,207488,899246,43,6,arjunreddy291@gmail.com,Series A,High,Delhi
+292,Ananya Sharma,Agritech,432709,2498381,26,21,ananyasharma292@gmail.com,Bootstrapped,Low,Delhi
+293,Priya Singh,Agritech,376602,934975,15,21,priyasingh293@gmail.com,Series A,High,Delhi
+294,Meera Gupta,E-Commerce,162936,2796973,16,24,meeragupta294@gmail.com,Series C,Low,Ahmedabad
+295,Krishna Singh,FinTech,337135,1433900,30,28,krishnasingh295@gmail.com,Series C,Medium,Hyderabad
+296,Riya Kapoor,HealthTech,388216,1113424,33,4,riyakapoor296@gmail.com,Bootstrapped,Medium,Kolkata
+297,Vivaan Sharma,FinTech,411997,3894166,4,9,vivaansharma297@gmail.com,Series B,High,Bangalore
+298,Sneha Mehta,SaaS,491010,829096,48,18,snehamehta298@gmail.com,Series B,Low,Ahmedabad
+299,Vihaan Reddy,HealthTech,240671,2529939,9,14,vihaanreddy299@gmail.com,Venture Capital,Medium,Mumbai
+300,Pooja Mehta,E-Commerce,54268,4557094,26,11,poojamehta300@gmail.com,Pre-Seed,Low,Chennai
+301,Aditya Nair,Agritech,399356,4078086,36,19,adityanair301@gmail.com,Venture Capital,Medium,Chennai
+302,Reyansh Reddy,E-Commerce,292664,4507120,32,1,reyanshreddy302@gmail.com,Venture Capital,Low,Hyderabad
+303,Aisha Sharma,CleanTech,436195,4236384,15,22,aishasharma303@gmail.com,Series C,Low,Bangalore
+304,Aarav Nair,Agritech,81019,3305468,9,11,aaravnair304@gmail.com,Series B,Medium,Chennai
+305,Kavya Patel,FinTech,91384,3508735,10,27,kavyapatel305@gmail.com,Venture Capital,Medium,Mumbai
+306,Aisha Reddy,CleanTech,415907,3953924,24,14,aishareddy306@gmail.com,Bootstrapped,Medium,Chennai
+307,Ishaan Patel,Agritech,335047,2981250,46,6,ishaanpatel307@gmail.com,Venture Capital,Low,Bangalore
+308,Aditya Mehta,CleanTech,218306,2959165,21,4,adityamehta308@gmail.com,Series A,Low,Delhi
+309,Kavya Gupta,SaaS,441602,3846693,18,12,kavyagupta309@gmail.com,Seed,Low,Chennai
+310,Reyansh Mehta,Agritech,159048,4811271,35,10,reyanshmehta310@gmail.com,Seed,Medium,Mumbai
+311,Rohan Kapoor,Agritech,433511,4589919,30,21,rohankapoor311@gmail.com,Series A,Low,Ahmedabad
+312,Sneha Patel,CleanTech,461140,3360054,8,10,snehapatel312@gmail.com,Venture Capital,High,Kolkata
+313,Arjun Iyer,SaaS,108733,2316938,44,15,arjuniyer313@gmail.com,Venture Capital,High,Mumbai
+314,Vihaan Kapoor,FinTech,223995,2186500,33,24,vihaankapoor314@gmail.com,Venture Capital,Medium,Bangalore
+315,Aarav Kapoor,EdTech,135075,973773,5,15,aaravkapoor315@gmail.com,Series A,Medium,Kolkata
+316,Diya Sharma,SaaS,340921,1277660,5,30,diyasharma316@gmail.com,Series C,Low,Mumbai
+317,Diya Gupta,HealthTech,294545,4792815,27,16,diyagupta317@gmail.com,Series B,Low,Bangalore
+318,Aditya Reddy,E-Commerce,493862,1469671,3,17,adityareddy318@gmail.com,Series B,Medium,Hyderabad
+319,Rohan Mehta,HealthTech,322758,2193983,47,30,rohanmehta319@gmail.com,Series C,Medium,Chennai
+320,Reyansh Reddy,E-Commerce,305603,2183857,14,6,reyanshreddy320@gmail.com,Pre-Seed,High,Chennai
+321,Rohan Patel,FinTech,117599,983228,35,8,rohanpatel321@gmail.com,Seed,Medium,Hyderabad
+322,Vihaan Reddy,CleanTech,84111,3306288,41,23,vihaanreddy322@gmail.com,Pre-Seed,Low,Chennai
+323,Diya Sharma,HealthTech,53321,2545207,31,5,diyasharma323@gmail.com,Seed,Low,Ahmedabad
+324,Ishaan Singh,CleanTech,145748,4952516,28,19,ishaansingh324@gmail.com,Pre-Seed,High,Ahmedabad
+325,Ishaan Sharma,E-Commerce,428656,4375168,5,23,ishaansharma325@gmail.com,Seed,High,Bangalore
+326,Neha Kapoor,CleanTech,239284,662146,40,21,nehakapoor326@gmail.com,Venture Capital,High,Bangalore
+327,Aisha Iyer,EdTech,89664,2863316,4,1,aishaiyer327@gmail.com,Series A,Medium,Pune
+328,Sai Verma,HealthTech,377609,1480732,47,3,saiverma328@gmail.com,Bootstrapped,Medium,Ahmedabad
+329,Neha Verma,EdTech,187801,4521761,26,4,nehaverma329@gmail.com,Series A,High,Mumbai
+330,Priya Sharma,FinTech,246030,3097021,50,16,priyasharma330@gmail.com,Bootstrapped,Medium,Pune
+331,Riya Sharma,EdTech,67230,3238967,45,7,riyasharma331@gmail.com,Bootstrapped,Medium,Pune
+332,Riya Reddy,HealthTech,380738,888589,48,7,riyareddy332@gmail.com,Venture Capital,Low,Chennai
+333,Vivaan Nair,CleanTech,122705,4437338,20,1,vivaannair333@gmail.com,Series C,Low,Hyderabad
+334,Diya Iyer,CleanTech,364316,3643347,40,30,diyaiyer334@gmail.com,Series A,High,Mumbai
+335,Riya Nair,Agritech,418207,4538151,26,27,riyanair335@gmail.com,Series C,High,Bangalore
+336,Aarav Mehta,FinTech,263687,4395948,22,22,aaravmehta336@gmail.com,Pre-Seed,High,Chennai
+337,Ishaan Mehta,AI,361241,3412780,6,14,ishaanmehta337@gmail.com,Seed,Medium,Kolkata
+338,Pooja Patel,Agritech,342746,1496503,46,19,poojapatel338@gmail.com,Seed,Low,Delhi
+339,Aditya Iyer,EdTech,264326,2997540,44,10,adityaiyer339@gmail.com,Series C,Medium,Kolkata
+340,Vivaan Reddy,AI,472349,1026267,25,26,vivaanreddy340@gmail.com,Series B,High,Pune
+341,Aditya Patel,CleanTech,171023,4192031,14,10,adityapatel341@gmail.com,Series B,Low,Bangalore
+342,Priya Mehta,EdTech,497666,1653826,12,22,priyamehta342@gmail.com,Seed,Medium,Mumbai
+343,Ananya Verma,CleanTech,176698,2155201,32,1,ananyaverma343@gmail.com,Series C,High,Pune
+344,Meera Iyer,CleanTech,353305,1175109,19,13,meeraiyer344@gmail.com,Bootstrapped,Low,Chennai
+345,Vihaan Verma,SaaS,481967,1329520,35,7,vihaanverma345@gmail.com,Series A,Low,Pune
+346,Rohan Kapoor,E-Commerce,347058,1734358,34,20,rohankapoor346@gmail.com,Pre-Seed,High,Hyderabad
+347,Sneha Kapoor,Agritech,68315,919499,33,15,snehakapoor347@gmail.com,Bootstrapped,High,Pune
+348,Vihaan Verma,FinTech,99358,2935483,47,13,vihaanverma348@gmail.com,Bootstrapped,Medium,Hyderabad
+349,Sneha Mehta,AI,191616,3872330,26,17,snehamehta349@gmail.com,Series A,Medium,Bangalore
+350,Reyansh Mehta,E-Commerce,441904,2183976,19,5,reyanshmehta350@gmail.com,Bootstrapped,High,Mumbai
+351,Aisha Nair,CleanTech,262021,1868205,48,17,aishanair351@gmail.com,Pre-Seed,Low,Chennai
+352,Aarav Singh,E-Commerce,249428,4487994,44,23,aaravsingh352@gmail.com,Series C,Medium,Pune
+353,Ishaan Verma,FinTech,430831,2478864,17,25,ishaanverma353@gmail.com,Pre-Seed,High,Hyderabad
+354,Ishaan Kapoor,SaaS,420163,2487028,11,18,ishaankapoor354@gmail.com,Series B,High,Delhi
+355,Riya Nair,AI,76506,1705356,25,10,riyanair355@gmail.com,Venture Capital,Medium,Kolkata
+356,Aditya Kapoor,Agritech,323789,4746723,4,11,adityakapoor356@gmail.com,Series C,Low,Bangalore
+357,Aisha Mehta,EdTech,459727,3982764,18,7,aishamehta357@gmail.com,Series A,Low,Bangalore
+358,Aarav Verma,EdTech,428484,2197093,31,21,aaravverma358@gmail.com,Series C,Low,Delhi
+359,Krishna Patel,CleanTech,406895,2755590,37,30,krishnapatel359@gmail.com,Series B,High,Kolkata
+360,Priya Gupta,AI,166853,3925670,35,9,priyagupta360@gmail.com,Seed,Medium,Chennai
+361,Vivaan Iyer,FinTech,402434,4114850,31,8,vivaaniyer361@gmail.com,Seed,Medium,Pune
+362,Neha Reddy,HealthTech,167883,2313635,41,9,nehareddy362@gmail.com,Series C,High,Chennai
+363,Neha Sharma,FinTech,220961,4539454,5,25,nehasharma363@gmail.com,Series C,High,Kolkata
+364,Arjun Kapoor,CleanTech,350561,1719440,41,13,arjunkapoor364@gmail.com,Series B,Medium,Kolkata
+365,Rohan Sharma,CleanTech,492296,4913275,39,3,rohansharma365@gmail.com,Bootstrapped,High,Ahmedabad
+366,Diya Sharma,EdTech,285256,3176052,37,19,diyasharma366@gmail.com,Pre-Seed,Low,Kolkata
+367,Reyansh Sharma,HealthTech,279845,2315286,8,9,reyanshsharma367@gmail.com,Series A,Low,Bangalore
+368,Pooja Patel,E-Commerce,57499,4153162,5,8,poojapatel368@gmail.com,Series C,High,Hyderabad
+369,Pooja Mehta,FinTech,123949,825684,13,12,poojamehta369@gmail.com,Series C,High,Pune
+370,Diya Singh,EdTech,161672,3950254,42,8,diyasingh370@gmail.com,Bootstrapped,High,Kolkata
+371,Rohan Sharma,SaaS,339406,3501239,37,29,rohansharma371@gmail.com,Venture Capital,High,Ahmedabad
+372,Kavya Patel,EdTech,149791,4370077,48,11,kavyapatel372@gmail.com,Series C,Low,Mumbai
+373,Vivaan Singh,CleanTech,102713,2070648,13,27,vivaansingh373@gmail.com,Pre-Seed,Low,Mumbai
+374,Pooja Iyer,E-Commerce,70574,3970371,5,19,poojaiyer374@gmail.com,Seed,High,Kolkata
+375,Ananya Kapoor,SaaS,162751,4369250,15,30,ananyakapoor375@gmail.com,Series C,High,Chennai
+376,Aditya Singh,HealthTech,228854,3715695,7,24,adityasingh376@gmail.com,Seed,Medium,Bangalore
+377,Vivaan Verma,SaaS,58918,1581044,23,30,vivaanverma377@gmail.com,Series B,Medium,Bangalore
+378,Vivaan Mehta,SaaS,260818,4695679,12,29,vivaanmehta378@gmail.com,Series A,Medium,Kolkata
+379,Arjun Verma,FinTech,421813,2669722,37,18,arjunverma379@gmail.com,Series A,Low,Delhi
+380,Reyansh Kapoor,CleanTech,436269,1104606,36,20,reyanshkapoor380@gmail.com,Pre-Seed,Medium,Hyderabad
+381,Aditya Patel,Agritech,248734,1541707,36,22,adityapatel381@gmail.com,Bootstrapped,High,Delhi
+382,Riya Patel,AI,374716,4388206,15,19,riyapatel382@gmail.com,Bootstrapped,High,Kolkata
+383,Sneha Patel,CleanTech,101071,1909925,41,22,snehapatel383@gmail.com,Series A,Low,Pune
+384,Priya Patel,E-Commerce,218466,1352745,26,6,priyapatel384@gmail.com,Series B,High,Ahmedabad
+385,Aditya Nair,AI,77867,4601818,39,9,adityanair385@gmail.com,Bootstrapped,Medium,Mumbai
+386,Riya Singh,HealthTech,319314,1876749,15,22,riyasingh386@gmail.com,Bootstrapped,High,Bangalore
+387,Ananya Kapoor,Agritech,391964,4099484,8,12,ananyakapoor387@gmail.com,Series A,Medium,Mumbai
+388,Krishna Iyer,CleanTech,65019,3326633,11,17,krishnaiyer388@gmail.com,Seed,Medium,Kolkata
+389,Meera Gupta,CleanTech,289508,2016357,17,18,meeragupta389@gmail.com,Venture Capital,High,Bangalore
+390,Sai Patel,HealthTech,70099,4210434,10,6,saipatel390@gmail.com,Series B,Medium,Hyderabad
+391,Sai Singh,EdTech,246662,4381363,12,2,saisingh391@gmail.com,Bootstrapped,High,Hyderabad
+392,Vivaan Patel,SaaS,376711,1669611,47,3,vivaanpatel392@gmail.com,Venture Capital,Low,Mumbai
+393,Neha Gupta,Agritech,101926,2769508,50,8,nehagupta393@gmail.com,Venture Capital,Medium,Hyderabad
+394,Ishaan Patel,FinTech,433078,4313871,33,30,ishaanpatel394@gmail.com,Series C,Low,Chennai
+395,Meera Nair,Agritech,374729,2928092,7,24,meeranair395@gmail.com,Bootstrapped,High,Chennai
+396,Arjun Iyer,HealthTech,455865,2360744,8,9,arjuniyer396@gmail.com,Seed,Low,Mumbai
+397,Arjun Kapoor,SaaS,452614,2420017,45,12,arjunkapoor397@gmail.com,Bootstrapped,Low,Pune
+398,Arjun Iyer,CleanTech,184049,2289619,50,26,arjuniyer398@gmail.com,Series A,Medium,Bangalore
+399,Vihaan Kapoor,AI,412218,3429799,27,25,vihaankapoor399@gmail.com,Pre-Seed,Low,Ahmedabad
+400,Sai Patel,EdTech,315401,1082666,15,29,saipatel400@gmail.com,Series B,Medium,Kolkata
+401,Sai Singh,FinTech,90937,3495472,15,17,saisingh401@gmail.com,Bootstrapped,Medium,Bangalore
+402,Sai Kapoor,EdTech,191573,2292258,7,12,saikapoor402@gmail.com,Series B,High,Delhi
+403,Ananya Gupta,CleanTech,423361,698097,30,5,ananyagupta403@gmail.com,Venture Capital,Low,Mumbai
+404,Krishna Sharma,FinTech,131030,2286765,39,14,krishnasharma404@gmail.com,Series A,High,Chennai
+405,Sai Nair,E-Commerce,66790,3322318,4,14,sainair405@gmail.com,Series B,High,Bangalore
+406,Priya Iyer,SaaS,86134,4245293,16,11,priyaiyer406@gmail.com,Series B,Low,Delhi
+407,Ananya Kapoor,Agritech,190488,2581111,44,6,ananyakapoor407@gmail.com,Seed,Medium,Delhi
+408,Rohan Nair,CleanTech,211897,3249977,7,2,rohannair408@gmail.com,Series A,High,Hyderabad
+409,Riya Singh,Agritech,416265,1545945,3,2,riyasingh409@gmail.com,Venture Capital,Low,Kolkata
+410,Reyansh Kapoor,Agritech,465566,4983598,23,26,reyanshkapoor410@gmail.com,Series A,High,Chennai
+411,Vihaan Mehta,E-Commerce,225851,2903943,13,13,vihaanmehta411@gmail.com,Bootstrapped,High,Mumbai
+412,Sai Nair,AI,240266,2403523,25,30,sainair412@gmail.com,Pre-Seed,Medium,Chennai
+413,Ananya Sharma,E-Commerce,329885,829266,6,2,ananyasharma413@gmail.com,Pre-Seed,Medium,Ahmedabad
+414,Priya Singh,Agritech,469871,1323448,8,14,priyasingh414@gmail.com,Series B,Medium,Bangalore
+415,Arjun Iyer,HealthTech,221134,2576244,15,1,arjuniyer415@gmail.com,Series A,High,Mumbai
+416,Neha Nair,E-Commerce,298903,1125065,5,30,nehanair416@gmail.com,Series B,High,Hyderabad
+417,Ananya Verma,EdTech,266529,3332530,5,7,ananyaverma417@gmail.com,Venture Capital,High,Hyderabad
+418,Vivaan Verma,Agritech,453961,2465418,39,9,vivaanverma418@gmail.com,Series B,High,Chennai
+419,Vihaan Iyer,EdTech,343997,2573121,19,6,vihaaniyer419@gmail.com,Bootstrapped,Low,Hyderabad
+420,Kavya Patel,EdTech,305654,2645371,48,23,kavyapatel420@gmail.com,Pre-Seed,High,Pune
+421,Aarav Patel,AI,175355,796165,49,9,aaravpatel421@gmail.com,Bootstrapped,High,Mumbai
+422,Reyansh Patel,SaaS,143568,4985723,50,28,reyanshpatel422@gmail.com,Seed,Medium,Kolkata
+423,Pooja Mehta,E-Commerce,343639,2538161,43,29,poojamehta423@gmail.com,Series A,Medium,Kolkata
+424,Rohan Singh,EdTech,418103,3500822,21,22,rohansingh424@gmail.com,Series C,Medium,Hyderabad
+425,Arjun Iyer,AI,324794,4775101,5,27,arjuniyer425@gmail.com,Series C,High,Bangalore
+426,Neha Reddy,FinTech,298568,4915420,45,21,nehareddy426@gmail.com,Venture Capital,Low,Mumbai
+427,Krishna Iyer,SaaS,259403,3644844,15,26,krishnaiyer427@gmail.com,Bootstrapped,Low,Mumbai
+428,Arjun Gupta,HealthTech,244047,3147838,2,20,arjungupta428@gmail.com,Series C,Medium,Ahmedabad
+429,Pooja Patel,CleanTech,87279,1490148,43,27,poojapatel429@gmail.com,Series A,Low,Chennai
+430,Riya Singh,CleanTech,443561,3959662,2,8,riyasingh430@gmail.com,Venture Capital,Medium,Pune
+431,Neha Sharma,E-Commerce,429136,1645184,47,17,nehasharma431@gmail.com,Seed,Low,Kolkata
+432,Vivaan Verma,HealthTech,277293,2758812,26,21,vivaanverma432@gmail.com,Seed,Low,Ahmedabad
+433,Aditya Gupta,CleanTech,349523,2057496,18,17,adityagupta433@gmail.com,Series B,Low,Mumbai
+434,Aisha Sharma,SaaS,75177,3747348,50,30,aishasharma434@gmail.com,Seed,High,Mumbai
+435,Vivaan Iyer,SaaS,179641,2874685,21,13,vivaaniyer435@gmail.com,Series C,High,Ahmedabad
+436,Arjun Verma,Agritech,343236,4543829,16,22,arjunverma436@gmail.com,Venture Capital,High,Delhi
+437,Aditya Singh,EdTech,497542,2029852,4,6,adityasingh437@gmail.com,Venture Capital,Low,Chennai
+438,Ishaan Nair,Agritech,214008,4679355,45,23,ishaannair438@gmail.com,Bootstrapped,High,Pune
+439,Reyansh Verma,HealthTech,179513,1073428,46,24,reyanshverma439@gmail.com,Venture Capital,Low,Kolkata
+440,Ishaan Sharma,HealthTech,253567,627614,44,21,ishaansharma440@gmail.com,Series C,Low,Kolkata
+441,Kavya Nair,EdTech,477860,1833272,22,12,kavyanair441@gmail.com,Series B,Medium,Mumbai
+442,Pooja Singh,FinTech,488587,4650850,46,6,poojasingh442@gmail.com,Pre-Seed,Medium,Bangalore
+443,Sai Patel,HealthTech,460293,1613550,40,16,saipatel443@gmail.com,Pre-Seed,Low,Hyderabad
+444,Meera Verma,CleanTech,393669,1775713,47,11,meeraverma444@gmail.com,Bootstrapped,Low,Kolkata
+445,Aarav Kapoor,AI,305765,4020120,12,6,aaravkapoor445@gmail.com,Series A,Low,Ahmedabad
+446,Ishaan Patel,Agritech,253052,3611978,15,19,ishaanpatel446@gmail.com,Series B,Medium,Bangalore
+447,Reyansh Gupta,HealthTech,88562,1437343,28,16,reyanshgupta447@gmail.com,Pre-Seed,High,Kolkata
+448,Arjun Mehta,EdTech,404119,822205,8,2,arjunmehta448@gmail.com,Venture Capital,High,Mumbai
+449,Krishna Nair,AI,333781,3199402,5,22,krishnanair449@gmail.com,Venture Capital,Medium,Chennai
+450,Aarav Gupta,AI,170951,1827165,46,28,aaravgupta450@gmail.com,Pre-Seed,Low,Pune
+451,Reyansh Sharma,AI,493212,3297405,14,5,reyanshsharma451@gmail.com,Seed,High,Hyderabad
+452,Ananya Patel,E-Commerce,69118,4921533,47,10,ananyapatel452@gmail.com,Pre-Seed,Low,Kolkata
+453,Kavya Nair,CleanTech,445363,2055644,46,7,kavyanair453@gmail.com,Series A,Low,Pune
+454,Diya Mehta,E-Commerce,139404,902579,8,4,diyamehta454@gmail.com,Venture Capital,Medium,Mumbai
+455,Rohan Patel,Agritech,270386,3971745,6,29,rohanpatel455@gmail.com,Series A,Medium,Chennai
+456,Pooja Iyer,SaaS,264524,3380981,18,24,poojaiyer456@gmail.com,Series B,Medium,Ahmedabad
+457,Neha Reddy,E-Commerce,445885,4939170,18,15,nehareddy457@gmail.com,Pre-Seed,Low,Hyderabad
+458,Aditya Reddy,HealthTech,271081,3153889,36,29,adityareddy458@gmail.com,Pre-Seed,High,Mumbai
+459,Priya Singh,FinTech,484688,3407707,14,17,priyasingh459@gmail.com,Series B,Medium,Ahmedabad
+460,Ishaan Sharma,AI,373011,2318450,19,22,ishaansharma460@gmail.com,Seed,Low,Kolkata
+461,Kavya Mehta,AI,156758,1472511,7,14,kavyamehta461@gmail.com,Bootstrapped,Medium,Pune
+462,Rohan Reddy,SaaS,394357,1618783,40,1,rohanreddy462@gmail.com,Seed,Low,Ahmedabad
+463,Ananya Singh,HealthTech,242451,4761540,12,23,ananyasingh463@gmail.com,Venture Capital,Low,Ahmedabad
+464,Diya Reddy,Agritech,340275,3900639,17,2,diyareddy464@gmail.com,Series C,Low,Kolkata
+465,Neha Nair,Agritech,238291,1438011,45,1,nehanair465@gmail.com,Series C,Low,Mumbai
+466,Neha Iyer,AI,76445,1186620,37,12,nehaiyer466@gmail.com,Series B,Medium,Mumbai
+467,Aditya Iyer,FinTech,128659,2944021,39,23,adityaiyer467@gmail.com,Series C,Low,Hyderabad
+468,Pooja Gupta,Agritech,314262,850175,43,28,poojagupta468@gmail.com,Bootstrapped,Medium,Hyderabad
+469,Aarav Singh,E-Commerce,395336,4715403,4,10,aaravsingh469@gmail.com,Seed,High,Kolkata
+470,Sneha Verma,Agritech,78821,689190,50,28,snehaverma470@gmail.com,Pre-Seed,Medium,Bangalore
+471,Arjun Verma,AI,159436,1168686,43,19,arjunverma471@gmail.com,Seed,Low,Hyderabad
+472,Neha Mehta,EdTech,116154,4258518,21,5,nehamehta472@gmail.com,Pre-Seed,Medium,Delhi
+473,Vivaan Mehta,Agritech,184013,855704,32,29,vivaanmehta473@gmail.com,Series B,Medium,Kolkata
+474,Ishaan Kapoor,FinTech,404461,3915913,45,19,ishaankapoor474@gmail.com,Series C,High,Kolkata
+475,Meera Singh,EdTech,477424,4726320,33,29,meerasingh475@gmail.com,Series A,High,Delhi
+476,Aisha Gupta,EdTech,121427,2167996,32,10,aishagupta476@gmail.com,Pre-Seed,Low,Kolkata
+477,Reyansh Gupta,E-Commerce,130679,3789481,19,23,reyanshgupta477@gmail.com,Seed,Medium,Kolkata
+478,Sai Nair,HealthTech,144213,3349105,2,25,sainair478@gmail.com,Venture Capital,Low,Chennai
+479,Ishaan Patel,Agritech,274206,1446574,9,15,ishaanpatel479@gmail.com,Pre-Seed,Low,Delhi
+480,Aarav Singh,E-Commerce,173131,3419900,38,24,aaravsingh480@gmail.com,Series B,High,Ahmedabad
+481,Ishaan Mehta,HealthTech,492474,2978412,9,13,ishaanmehta481@gmail.com,Series B,High,Chennai
+482,Vihaan Gupta,E-Commerce,313854,1231316,46,23,vihaangupta482@gmail.com,Series C,Medium,Delhi
+483,Vivaan Mehta,CleanTech,176711,4909312,42,18,vivaanmehta483@gmail.com,Bootstrapped,Low,Kolkata
+484,Ishaan Singh,Agritech,145198,1382324,13,21,ishaansingh484@gmail.com,Venture Capital,Medium,Kolkata
+485,Vivaan Reddy,FinTech,147253,3218793,50,13,vivaanreddy485@gmail.com,Pre-Seed,Low,Chennai
+486,Priya Patel,FinTech,471031,1699689,23,8,priyapatel486@gmail.com,Series A,Low,Hyderabad
+487,Vihaan Sharma,AI,254972,2202002,41,4,vihaansharma487@gmail.com,Series C,Low,Mumbai
+488,Neha Kapoor,CleanTech,96650,1372474,28,21,nehakapoor488@gmail.com,Venture Capital,Low,Bangalore
+489,Aisha Reddy,CleanTech,158149,4283541,37,30,aishareddy489@gmail.com,Seed,High,Kolkata
+490,Reyansh Gupta,E-Commerce,469275,2316467,2,22,reyanshgupta490@gmail.com,Pre-Seed,Low,Bangalore
+491,Ishaan Singh,E-Commerce,494736,2955100,12,20,ishaansingh491@gmail.com,Series C,Low,Hyderabad
+492,Vihaan Singh,AI,242886,1783079,7,23,vihaansingh492@gmail.com,Venture Capital,High,Kolkata
+493,Vivaan Verma,E-Commerce,271245,1547925,50,17,vivaanverma493@gmail.com,Series C,Medium,Bangalore
+494,Rohan Patel,FinTech,293386,4847323,22,16,rohanpatel494@gmail.com,Bootstrapped,Medium,Kolkata
+495,Riya Nair,E-Commerce,251116,1243954,30,15,riyanair495@gmail.com,Bootstrapped,Low,Ahmedabad
+496,Vihaan Nair,EdTech,485995,4529498,21,27,vihaannair496@gmail.com,Series B,Medium,Hyderabad
+497,Meera Verma,E-Commerce,477981,4025840,23,17,meeraverma497@gmail.com,Bootstrapped,Low,Kolkata
+498,Ishaan Singh,E-Commerce,160489,4602071,16,17,ishaansingh498@gmail.com,Seed,Low,Ahmedabad
+499,Meera Iyer,AI,216209,855935,42,20,meeraiyer499@gmail.com,Series B,Low,Hyderabad
+500,Arjun Kapoor,EdTech,278579,1674057,34,6,arjunkapoor500@gmail.com,Series A,High,Ahmedabad
+501,Riya Patel,Agritech,356528,4298257,24,25,riyapatel501@gmail.com,Bootstrapped,Medium,Mumbai
+502,Vihaan Sharma,CleanTech,165926,753270,28,16,vihaansharma502@gmail.com,Pre-Seed,Low,Kolkata
+503,Aditya Patel,FinTech,188599,3296955,43,23,adityapatel503@gmail.com,Bootstrapped,Low,Pune
+504,Arjun Sharma,E-Commerce,261758,3500977,41,23,arjunsharma504@gmail.com,Pre-Seed,Medium,Kolkata
+505,Aditya Reddy,AI,68421,2630875,8,17,adityareddy505@gmail.com,Series A,Medium,Hyderabad
+506,Vihaan Singh,CleanTech,287852,763104,44,8,vihaansingh506@gmail.com,Pre-Seed,Medium,Chennai
+507,Rohan Reddy,HealthTech,244856,4291382,14,16,rohanreddy507@gmail.com,Seed,Low,Bangalore
+508,Aisha Singh,Agritech,469184,1414343,5,23,aishasingh508@gmail.com,Series B,High,Delhi
+509,Sneha Sharma,E-Commerce,81460,2049005,33,23,snehasharma509@gmail.com,Series B,High,Pune
+510,Diya Iyer,CleanTech,254462,797586,48,26,diyaiyer510@gmail.com,Bootstrapped,Medium,Pune
+511,Neha Sharma,CleanTech,107453,2737305,10,14,nehasharma511@gmail.com,Series B,Low,Ahmedabad
+512,Neha Mehta,CleanTech,248105,3062903,13,5,nehamehta512@gmail.com,Series A,Low,Kolkata
+513,Meera Gupta,EdTech,445761,4993944,3,24,meeragupta513@gmail.com,Venture Capital,Medium,Chennai
+514,Sneha Sharma,CleanTech,269425,1427334,29,14,snehasharma514@gmail.com,Series A,Medium,Bangalore
+515,Kavya Reddy,FinTech,304650,1453644,2,25,kavyareddy515@gmail.com,Venture Capital,Medium,Hyderabad
+516,Kavya Mehta,HealthTech,392126,2380957,8,24,kavyamehta516@gmail.com,Series A,Low,Mumbai
+517,Diya Singh,HealthTech,71367,770280,45,5,diyasingh517@gmail.com,Series A,Medium,Bangalore
+518,Vivaan Reddy,AI,264717,3010307,7,6,vivaanreddy518@gmail.com,Pre-Seed,Low,Mumbai
+519,Reyansh Gupta,CleanTech,95873,1293781,37,8,reyanshgupta519@gmail.com,Venture Capital,Medium,Ahmedabad
+520,Kavya Kapoor,E-Commerce,443113,624826,37,27,kavyakapoor520@gmail.com,Bootstrapped,Medium,Ahmedabad
+521,Reyansh Reddy,E-Commerce,246095,1178780,13,30,reyanshreddy521@gmail.com,Series A,Medium,Mumbai
+522,Priya Nair,FinTech,413437,3962134,24,14,priyanair522@gmail.com,Bootstrapped,Low,Kolkata
+523,Krishna Verma,CleanTech,94916,779638,5,18,krishnaverma523@gmail.com,Pre-Seed,High,Kolkata
+524,Ishaan Gupta,AI,95828,2116088,25,4,ishaangupta524@gmail.com,Series C,Low,Kolkata
+525,Ananya Verma,EdTech,435459,722092,34,18,ananyaverma525@gmail.com,Series C,Low,Hyderabad
+526,Diya Mehta,HealthTech,484499,2012861,12,25,diyamehta526@gmail.com,Series C,Low,Chennai
+527,Vihaan Verma,HealthTech,413521,4441749,40,21,vihaanverma527@gmail.com,Series A,Low,Hyderabad
+528,Ishaan Singh,SaaS,126140,4000212,24,3,ishaansingh528@gmail.com,Seed,High,Hyderabad
+529,Riya Sharma,E-Commerce,280861,3323323,30,4,riyasharma529@gmail.com,Series B,Medium,Pune
+530,Aisha Mehta,EdTech,114053,4696717,8,12,aishamehta530@gmail.com,Venture Capital,Medium,Bangalore
+531,Aditya Mehta,EdTech,323657,3095846,38,3,adityamehta531@gmail.com,Series A,Low,Bangalore
+532,Aditya Iyer,FinTech,459590,4183602,49,3,adityaiyer532@gmail.com,Series B,High,Mumbai
+533,Aarav Kapoor,FinTech,459723,1076074,4,3,aaravkapoor533@gmail.com,Bootstrapped,High,Chennai
+534,Arjun Nair,E-Commerce,92784,4088487,2,16,arjunnair534@gmail.com,Venture Capital,High,Kolkata
+535,Vivaan Kapoor,AI,338426,2089731,13,4,vivaankapoor535@gmail.com,Bootstrapped,Medium,Mumbai
+536,Ishaan Singh,CleanTech,411143,4193047,24,17,ishaansingh536@gmail.com,Bootstrapped,Low,Mumbai
+537,Diya Reddy,CleanTech,291462,3822000,12,1,diyareddy537@gmail.com,Series B,Low,Bangalore
+538,Aisha Singh,SaaS,488400,620429,28,14,aishasingh538@gmail.com,Bootstrapped,Medium,Pune
+539,Aditya Patel,CleanTech,286269,3175022,11,13,adityapatel539@gmail.com,Pre-Seed,High,Kolkata
+540,Aditya Reddy,SaaS,371346,4486212,46,30,adityareddy540@gmail.com,Bootstrapped,High,Kolkata
+541,Vivaan Verma,EdTech,488240,1719673,16,2,vivaanverma541@gmail.com,Pre-Seed,High,Ahmedabad
+542,Meera Sharma,AI,197665,2300067,23,15,meerasharma542@gmail.com,Venture Capital,Medium,Pune
+543,Meera Nair,SaaS,348494,683847,49,13,meeranair543@gmail.com,Pre-Seed,Medium,Bangalore
+544,Aditya Nair,EdTech,333722,1190430,34,24,adityanair544@gmail.com,Series A,Low,Mumbai
+545,Sneha Mehta,CleanTech,380464,3255375,22,8,snehamehta545@gmail.com,Bootstrapped,Low,Ahmedabad
+546,Vivaan Singh,Agritech,206447,2599146,10,30,vivaansingh546@gmail.com,Series C,Medium,Chennai
+547,Aarav Nair,Agritech,307603,2737964,4,13,aaravnair547@gmail.com,Pre-Seed,High,Delhi
+548,Pooja Gupta,AI,296379,1773272,32,7,poojagupta548@gmail.com,Series C,Medium,Hyderabad
+549,Aarav Sharma,CleanTech,242168,3786670,30,8,aaravsharma549@gmail.com,Pre-Seed,High,Delhi
+550,Sneha Singh,HealthTech,365933,3066475,10,16,snehasingh550@gmail.com,Bootstrapped,High,Chennai
+551,Ananya Sharma,AI,350797,2707338,38,18,ananyasharma551@gmail.com,Bootstrapped,High,Hyderabad
+552,Rohan Gupta,EdTech,219435,710026,44,18,rohangupta552@gmail.com,Series C,High,Kolkata
+553,Vihaan Singh,Agritech,437929,2213119,45,30,vihaansingh553@gmail.com,Seed,Medium,Ahmedabad
+554,Pooja Reddy,EdTech,499992,4813752,23,23,poojareddy554@gmail.com,Series C,High,Pune
+555,Aditya Reddy,CleanTech,206127,4090663,38,21,adityareddy555@gmail.com,Pre-Seed,Medium,Hyderabad
+556,Reyansh Nair,SaaS,158825,4864794,19,9,reyanshnair556@gmail.com,Series B,Medium,Chennai
+557,Kavya Nair,CleanTech,454691,3455502,20,9,kavyanair557@gmail.com,Venture Capital,High,Kolkata
+558,Neha Gupta,E-Commerce,300180,2082696,11,20,nehagupta558@gmail.com,Seed,Low,Bangalore
+559,Priya Verma,CleanTech,210551,2636001,25,7,priyaverma559@gmail.com,Series A,Medium,Chennai
+560,Ishaan Kapoor,CleanTech,479883,4454525,35,6,ishaankapoor560@gmail.com,Series A,High,Mumbai
+561,Sneha Nair,E-Commerce,490241,3442305,48,27,snehanair561@gmail.com,Bootstrapped,Medium,Ahmedabad
+562,Krishna Reddy,SaaS,129201,4398923,40,24,krishnareddy562@gmail.com,Pre-Seed,Low,Bangalore
+563,Reyansh Kapoor,SaaS,224206,1623731,27,4,reyanshkapoor563@gmail.com,Series C,Medium,Pune
+564,Krishna Reddy,SaaS,478738,2723430,44,4,krishnareddy564@gmail.com,Series C,High,Hyderabad
+565,Aarav Verma,HealthTech,277810,831821,41,7,aaravverma565@gmail.com,Series C,High,Kolkata
+566,Sneha Kapoor,AI,82239,791663,20,28,snehakapoor566@gmail.com,Series A,High,Delhi
+567,Vivaan Sharma,SaaS,422962,4227147,7,23,vivaansharma567@gmail.com,Series A,High,Hyderabad
+568,Rohan Gupta,Agritech,316833,913800,25,14,rohangupta568@gmail.com,Bootstrapped,Medium,Hyderabad
+569,Rohan Sharma,EdTech,97427,1270276,45,4,rohansharma569@gmail.com,Venture Capital,Low,Hyderabad
+570,Priya Mehta,FinTech,375389,4748754,48,15,priyamehta570@gmail.com,Pre-Seed,High,Ahmedabad
+571,Kavya Singh,FinTech,347538,1859135,43,30,kavyasingh571@gmail.com,Series B,Low,Ahmedabad
+572,Aisha Sharma,Agritech,347469,4801475,43,20,aishasharma572@gmail.com,Bootstrapped,High,Kolkata
+573,Krishna Singh,Agritech,157185,4109232,23,8,krishnasingh573@gmail.com,Series A,Medium,Delhi
+574,Vivaan Verma,SaaS,336075,1014538,17,13,vivaanverma574@gmail.com,Venture Capital,Medium,Kolkata
+575,Sneha Mehta,EdTech,175417,1568223,41,30,snehamehta575@gmail.com,Series C,Medium,Ahmedabad
+576,Ananya Kapoor,Agritech,447593,2245517,47,4,ananyakapoor576@gmail.com,Venture Capital,High,Hyderabad
+577,Diya Mehta,CleanTech,344101,1184920,12,25,diyamehta577@gmail.com,Series A,Low,Pune
+578,Meera Nair,CleanTech,204109,1369925,48,1,meeranair578@gmail.com,Bootstrapped,Low,Pune
+579,Vivaan Nair,Agritech,290438,1677823,34,4,vivaannair579@gmail.com,Seed,High,Pune
+580,Diya Patel,CleanTech,468969,4150968,18,23,diyapatel580@gmail.com,Venture Capital,High,Delhi
+581,Diya Reddy,EdTech,208953,1713587,26,27,diyareddy581@gmail.com,Series A,High,Kolkata
+582,Krishna Singh,HealthTech,436488,3639594,32,6,krishnasingh582@gmail.com,Pre-Seed,Medium,Kolkata
+583,Meera Verma,Agritech,451354,3793236,13,18,meeraverma583@gmail.com,Series C,Medium,Ahmedabad
+584,Ishaan Gupta,HealthTech,446278,4787851,35,30,ishaangupta584@gmail.com,Venture Capital,High,Hyderabad
+585,Diya Reddy,HealthTech,450501,3459916,16,14,diyareddy585@gmail.com,Seed,Low,Delhi
+586,Aisha Reddy,AI,164862,4225940,13,26,aishareddy586@gmail.com,Series B,High,Pune
+587,Sai Nair,HealthTech,186861,3099628,9,6,sainair587@gmail.com,Series B,High,Ahmedabad
+588,Vihaan Gupta,SaaS,322227,3775602,27,1,vihaangupta588@gmail.com,Series B,Low,Pune
+589,Vivaan Patel,FinTech,416366,3426383,37,2,vivaanpatel589@gmail.com,Pre-Seed,High,Bangalore
+590,Riya Mehta,HealthTech,422265,1837965,34,20,riyamehta590@gmail.com,Pre-Seed,High,Delhi
+591,Aarav Mehta,HealthTech,486023,2640693,23,14,aaravmehta591@gmail.com,Series A,Low,Hyderabad
+592,Riya Gupta,E-Commerce,95808,748631,21,22,riyagupta592@gmail.com,Series A,Low,Ahmedabad
+593,Aarav Sharma,E-Commerce,336690,4344317,24,13,aaravsharma593@gmail.com,Series A,High,Hyderabad
+594,Meera Mehta,Agritech,107953,4019156,38,30,meeramehta594@gmail.com,Pre-Seed,High,Ahmedabad
+595,Ananya Patel,AI,326687,4405379,12,22,ananyapatel595@gmail.com,Bootstrapped,High,Ahmedabad
+596,Ishaan Singh,Agritech,216944,4256804,20,7,ishaansingh596@gmail.com,Seed,Low,Chennai
+597,Pooja Nair,HealthTech,369834,3002904,47,9,poojanair597@gmail.com,Venture Capital,Low,Pune
+598,Rohan Verma,SaaS,486694,1871908,35,14,rohanverma598@gmail.com,Series C,Low,Kolkata
+599,Sneha Mehta,AI,463752,820721,32,7,snehamehta599@gmail.com,Series B,Medium,Mumbai
+600,Vihaan Verma,E-Commerce,146163,1938776,5,1,vihaanverma600@gmail.com,Series A,High,Mumbai
+601,Aisha Singh,AI,92829,1864558,33,26,aishasingh601@gmail.com,Bootstrapped,Low,Delhi
+602,Diya Nair,CleanTech,462991,3550552,29,19,diyanair602@gmail.com,Series C,High,Bangalore
+603,Neha Verma,FinTech,279471,3458221,24,17,nehaverma603@gmail.com,Pre-Seed,Medium,Kolkata
+604,Kavya Reddy,SaaS,235207,1310544,2,10,kavyareddy604@gmail.com,Seed,Medium,Kolkata
+605,Sai Patel,Agritech,120983,1793463,37,7,saipatel605@gmail.com,Bootstrapped,Medium,Kolkata
+606,Reyansh Gupta,FinTech,426547,4381848,8,8,reyanshgupta606@gmail.com,Series C,Low,Chennai
+607,Rohan Sharma,CleanTech,134324,2476594,23,14,rohansharma607@gmail.com,Series B,Medium,Hyderabad
+608,Neha Mehta,EdTech,437311,3946553,35,14,nehamehta608@gmail.com,Series B,Low,Ahmedabad
+609,Vihaan Gupta,HealthTech,381804,3127919,27,16,vihaangupta609@gmail.com,Pre-Seed,Medium,Pune
+610,Sneha Singh,EdTech,466781,826785,45,20,snehasingh610@gmail.com,Venture Capital,Medium,Pune
+611,Meera Singh,AI,383746,1214729,6,14,meerasingh611@gmail.com,Bootstrapped,High,Pune
+612,Kavya Kapoor,E-Commerce,103406,3318446,24,17,kavyakapoor612@gmail.com,Series C,Medium,Ahmedabad
+613,Diya Sharma,Agritech,296064,1573683,49,14,diyasharma613@gmail.com,Venture Capital,Medium,Bangalore
+614,Ananya Nair,AI,187023,4770612,10,8,ananyanair614@gmail.com,Seed,Low,Mumbai
+615,Rohan Iyer,FinTech,435234,1858020,43,27,rohaniyer615@gmail.com,Series A,Low,Ahmedabad
+616,Vivaan Reddy,HealthTech,105604,2584563,34,6,vivaanreddy616@gmail.com,Venture Capital,High,Mumbai
+617,Reyansh Kapoor,AI,463475,4401553,8,21,reyanshkapoor617@gmail.com,Series C,High,Kolkata
+618,Diya Patel,CleanTech,351790,655943,36,12,diyapatel618@gmail.com,Venture Capital,Low,Bangalore
+619,Meera Nair,E-Commerce,61908,1043056,43,19,meeranair619@gmail.com,Bootstrapped,Low,Delhi
+620,Arjun Iyer,E-Commerce,356200,2261567,26,9,arjuniyer620@gmail.com,Pre-Seed,Medium,Bangalore
+621,Meera Nair,HealthTech,294937,1541909,12,6,meeranair621@gmail.com,Pre-Seed,High,Kolkata
+622,Arjun Mehta,SaaS,172401,4641506,21,18,arjunmehta622@gmail.com,Series B,Low,Kolkata
+623,Rohan Kapoor,E-Commerce,292585,3249926,37,22,rohankapoor623@gmail.com,Bootstrapped,Low,Bangalore
+624,Sai Kapoor,Agritech,218688,1030841,24,10,saikapoor624@gmail.com,Venture Capital,Medium,Chennai
+625,Sai Sharma,EdTech,376331,4211506,7,14,saisharma625@gmail.com,Seed,Medium,Chennai
+626,Diya Sharma,AI,330511,1704691,12,17,diyasharma626@gmail.com,Seed,Low,Hyderabad
+627,Arjun Singh,SaaS,352721,3054855,42,27,arjunsingh627@gmail.com,Pre-Seed,High,Chennai
+628,Pooja Sharma,EdTech,384051,1260638,33,12,poojasharma628@gmail.com,Series C,High,Delhi
+629,Aditya Verma,CleanTech,363937,3609962,5,18,adityaverma629@gmail.com,Bootstrapped,High,Hyderabad
+630,Priya Reddy,EdTech,271794,2107201,36,2,priyareddy630@gmail.com,Pre-Seed,Medium,Pune
+631,Priya Nair,Agritech,116830,703580,31,12,priyanair631@gmail.com,Seed,Low,Delhi
+632,Rohan Mehta,EdTech,291430,1537466,8,8,rohanmehta632@gmail.com,Seed,High,Hyderabad
+633,Riya Kapoor,E-Commerce,355035,4813912,29,4,riyakapoor633@gmail.com,Seed,High,Chennai
+634,Neha Singh,E-Commerce,451129,1831404,5,22,nehasingh634@gmail.com,Bootstrapped,High,Bangalore
+635,Vihaan Sharma,HealthTech,404644,4251129,19,23,vihaansharma635@gmail.com,Series B,High,Chennai
+636,Rohan Gupta,EdTech,430611,3036052,31,3,rohangupta636@gmail.com,Pre-Seed,Medium,Kolkata
+637,Meera Mehta,E-Commerce,186327,3560150,28,17,meeramehta637@gmail.com,Series C,Low,Delhi
+638,Kavya Verma,Agritech,53618,1870625,21,11,kavyaverma638@gmail.com,Series B,High,Hyderabad
+639,Sneha Verma,SaaS,411432,1341626,41,8,snehaverma639@gmail.com,Bootstrapped,High,Delhi
+640,Riya Iyer,HealthTech,176336,3725902,42,1,riyaiyer640@gmail.com,Venture Capital,High,Delhi
+641,Kavya Verma,EdTech,482404,2344706,31,1,kavyaverma641@gmail.com,Series C,Medium,Pune
+642,Sai Singh,CleanTech,74050,2209423,40,15,saisingh642@gmail.com,Series A,Low,Mumbai
+643,Riya Reddy,CleanTech,98542,3433831,42,15,riyareddy643@gmail.com,Series B,High,Hyderabad
+644,Ishaan Mehta,E-Commerce,184751,2495294,19,19,ishaanmehta644@gmail.com,Series A,High,Ahmedabad
+645,Diya Kapoor,EdTech,339264,639551,32,26,diyakapoor645@gmail.com,Pre-Seed,Low,Hyderabad
+646,Riya Iyer,FinTech,205105,4227946,37,3,riyaiyer646@gmail.com,Series C,High,Bangalore
+647,Meera Gupta,SaaS,251443,2765567,21,13,meeragupta647@gmail.com,Bootstrapped,Low,Pune
+648,Riya Kapoor,E-Commerce,171223,4789935,10,27,riyakapoor648@gmail.com,Venture Capital,Medium,Pune
+649,Aarav Gupta,EdTech,69419,4896305,41,3,aaravgupta649@gmail.com,Pre-Seed,Medium,Bangalore
+650,Neha Sharma,HealthTech,317386,3462730,36,29,nehasharma650@gmail.com,Series C,Medium,Pune
+651,Neha Reddy,E-Commerce,60257,3130444,11,13,nehareddy651@gmail.com,Bootstrapped,Low,Bangalore
+652,Reyansh Mehta,EdTech,82749,1120216,24,1,reyanshmehta652@gmail.com,Series A,Low,Ahmedabad
+653,Riya Verma,FinTech,367444,4494041,3,22,riyaverma653@gmail.com,Series C,Medium,Kolkata
+654,Arjun Reddy,Agritech,148904,1749154,35,6,arjunreddy654@gmail.com,Venture Capital,Medium,Bangalore
+655,Sai Singh,HealthTech,123621,996788,20,27,saisingh655@gmail.com,Series A,Medium,Ahmedabad
+656,Krishna Kapoor,E-Commerce,266115,3347826,3,30,krishnakapoor656@gmail.com,Pre-Seed,High,Kolkata
+657,Meera Iyer,HealthTech,386609,1129361,8,2,meeraiyer657@gmail.com,Seed,High,Pune
+658,Kavya Iyer,CleanTech,214270,607408,34,12,kavyaiyer658@gmail.com,Series A,Low,Ahmedabad
+659,Aditya Mehta,EdTech,252902,2179618,38,15,adityamehta659@gmail.com,Seed,High,Ahmedabad
+660,Diya Mehta,CleanTech,228893,3817124,26,30,diyamehta660@gmail.com,Pre-Seed,Medium,Pune
+661,Riya Verma,CleanTech,253506,986492,30,13,riyaverma661@gmail.com,Series C,Medium,Mumbai
+662,Krishna Iyer,SaaS,184534,4210258,7,14,krishnaiyer662@gmail.com,Venture Capital,High,Pune
+663,Riya Gupta,FinTech,439429,4466883,14,2,riyagupta663@gmail.com,Series B,High,Delhi
+664,Krishna Sharma,FinTech,131066,3728740,11,21,krishnasharma664@gmail.com,Venture Capital,Medium,Ahmedabad
+665,Pooja Sharma,EdTech,239978,854654,22,30,poojasharma665@gmail.com,Series C,Medium,Bangalore
+666,Ananya Kapoor,AI,395228,4885376,15,3,ananyakapoor666@gmail.com,Bootstrapped,Low,Kolkata
+667,Ishaan Sharma,EdTech,202510,2051482,30,25,ishaansharma667@gmail.com,Seed,High,Ahmedabad
+668,Reyansh Iyer,CleanTech,66248,3744327,35,6,reyanshiyer668@gmail.com,Bootstrapped,High,Mumbai
+669,Sneha Nair,SaaS,108451,3090255,13,4,snehanair669@gmail.com,Venture Capital,Medium,Kolkata
+670,Riya Sharma,FinTech,312383,4145334,19,8,riyasharma670@gmail.com,Series B,Medium,Delhi
+671,Aditya Kapoor,SaaS,122210,4887275,50,5,adityakapoor671@gmail.com,Pre-Seed,Low,Chennai
+672,Pooja Iyer,CleanTech,372663,1932567,15,14,poojaiyer672@gmail.com,Pre-Seed,Medium,Pune
+673,Sai Reddy,FinTech,338445,4161953,8,25,saireddy673@gmail.com,Seed,High,Mumbai
+674,Ishaan Kapoor,FinTech,154703,2622709,17,3,ishaankapoor674@gmail.com,Bootstrapped,Medium,Ahmedabad
+675,Kavya Mehta,CleanTech,426607,4728309,8,11,kavyamehta675@gmail.com,Pre-Seed,Medium,Hyderabad
+676,Aditya Singh,HealthTech,108736,3837572,46,11,adityasingh676@gmail.com,Venture Capital,Medium,Chennai
+677,Priya Singh,CleanTech,113037,3154297,29,25,priyasingh677@gmail.com,Series A,High,Ahmedabad
+678,Sneha Iyer,EdTech,58116,2342441,36,6,snehaiyer678@gmail.com,Series B,Low,Ahmedabad
+679,Reyansh Nair,CleanTech,274585,2959347,49,16,reyanshnair679@gmail.com,Series A,Low,Delhi
+680,Reyansh Singh,AI,278319,1222915,29,4,reyanshsingh680@gmail.com,Series B,Medium,Bangalore
+681,Sai Kapoor,E-Commerce,332696,998873,21,22,saikapoor681@gmail.com,Venture Capital,High,Ahmedabad
+682,Sneha Sharma,FinTech,155605,971474,20,22,snehasharma682@gmail.com,Series A,Low,Hyderabad
+683,Kavya Iyer,EdTech,69663,1559462,37,29,kavyaiyer683@gmail.com,Series A,Low,Delhi
+684,Aisha Mehta,AI,285027,649151,3,11,aishamehta684@gmail.com,Series A,Low,Ahmedabad
+685,Vivaan Singh,AI,134077,4523885,49,7,vivaansingh685@gmail.com,Series C,High,Bangalore
+686,Pooja Sharma,EdTech,201133,1869637,48,28,poojasharma686@gmail.com,Series B,Medium,Hyderabad
+687,Aarav Singh,SaaS,284696,1784098,10,13,aaravsingh687@gmail.com,Series C,Low,Ahmedabad
+688,Aisha Nair,HealthTech,91787,2913605,39,26,aishanair688@gmail.com,Venture Capital,Low,Bangalore
+689,Sai Singh,Agritech,84677,4115830,6,29,saisingh689@gmail.com,Venture Capital,High,Delhi
+690,Vivaan Iyer,CleanTech,231572,2891805,30,4,vivaaniyer690@gmail.com,Venture Capital,Medium,Bangalore
+691,Rohan Singh,Agritech,307355,3898198,46,17,rohansingh691@gmail.com,Pre-Seed,Medium,Chennai
+692,Rohan Sharma,HealthTech,486498,3230767,19,27,rohansharma692@gmail.com,Seed,Low,Hyderabad
+693,Vivaan Reddy,EdTech,482813,3736170,8,11,vivaanreddy693@gmail.com,Series B,High,Delhi
+694,Aisha Nair,AI,492544,685285,39,16,aishanair694@gmail.com,Series B,High,Mumbai
+695,Diya Reddy,SaaS,162620,2836089,31,24,diyareddy695@gmail.com,Series A,High,Delhi
+696,Neha Kapoor,E-Commerce,419357,4335035,15,1,nehakapoor696@gmail.com,Series A,Low,Mumbai
+697,Rohan Sharma,E-Commerce,151825,4460424,18,29,rohansharma697@gmail.com,Series C,Low,Ahmedabad
+698,Ananya Mehta,EdTech,476298,3300473,34,14,ananyamehta698@gmail.com,Seed,Medium,Chennai
+699,Kavya Iyer,E-Commerce,63886,4274382,27,25,kavyaiyer699@gmail.com,Seed,High,Bangalore
+700,Rohan Kapoor,HealthTech,408781,2112196,22,28,rohankapoor700@gmail.com,Venture Capital,High,Delhi
+701,Diya Gupta,CleanTech,387129,1648559,7,26,diyagupta701@gmail.com,Pre-Seed,High,Delhi
+702,Vihaan Patel,SaaS,66258,4218292,7,30,vihaanpatel702@gmail.com,Seed,High,Mumbai
+703,Aditya Verma,SaaS,163850,3499166,23,20,adityaverma703@gmail.com,Series A,Low,Mumbai
+704,Neha Gupta,FinTech,74588,3627949,17,12,nehagupta704@gmail.com,Seed,High,Chennai
+705,Ananya Iyer,FinTech,233683,1903386,44,5,ananyaiyer705@gmail.com,Series B,Medium,Ahmedabad
+706,Priya Nair,Agritech,207073,981992,42,15,priyanair706@gmail.com,Bootstrapped,Medium,Chennai
+707,Diya Nair,HealthTech,288560,4687410,26,13,diyanair707@gmail.com,Venture Capital,Low,Bangalore
+708,Aisha Verma,AI,75324,4802418,44,7,aishaverma708@gmail.com,Bootstrapped,Low,Hyderabad
+709,Reyansh Patel,AI,139945,3837726,14,18,reyanshpatel709@gmail.com,Series C,Medium,Hyderabad
+710,Aisha Kapoor,Agritech,314580,3627431,10,24,aishakapoor710@gmail.com,Series B,Low,Bangalore
+711,Krishna Nair,AI,154038,2693546,49,28,krishnanair711@gmail.com,Bootstrapped,High,Kolkata
+712,Kavya Mehta,Agritech,370367,4585710,36,5,kavyamehta712@gmail.com,Series B,Medium,Bangalore
+713,Priya Verma,EdTech,160339,795915,44,15,priyaverma713@gmail.com,Series B,Medium,Kolkata
+714,Sai Reddy,AI,341666,4131715,3,25,saireddy714@gmail.com,Series B,High,Bangalore
+715,Ananya Patel,E-Commerce,89564,1787257,35,9,ananyapatel715@gmail.com,Series C,Medium,Mumbai
+716,Arjun Patel,AI,114766,2807854,28,20,arjunpatel716@gmail.com,Pre-Seed,Low,Chennai
+717,Arjun Mehta,HealthTech,80856,4318416,23,29,arjunmehta717@gmail.com,Pre-Seed,Medium,Mumbai
+718,Rohan Patel,CleanTech,295775,4757321,24,27,rohanpatel718@gmail.com,Series B,Low,Chennai
+719,Aisha Mehta,HealthTech,281624,1187597,28,1,aishamehta719@gmail.com,Bootstrapped,High,Pune
+720,Diya Nair,EdTech,283046,2558901,23,18,diyanair720@gmail.com,Series B,High,Ahmedabad
+721,Rohan Mehta,E-Commerce,56636,4164480,45,27,rohanmehta721@gmail.com,Series A,Medium,Mumbai
+722,Pooja Sharma,SaaS,132608,3479501,26,29,poojasharma722@gmail.com,Series C,Medium,Bangalore
+723,Aarav Gupta,HealthTech,366373,2686548,17,28,aaravgupta723@gmail.com,Bootstrapped,Low,Chennai
+724,Meera Iyer,EdTech,153226,4337595,24,11,meeraiyer724@gmail.com,Pre-Seed,High,Ahmedabad
+725,Aisha Mehta,HealthTech,227375,3557361,2,4,aishamehta725@gmail.com,Seed,Low,Delhi
+726,Vihaan Verma,Agritech,445907,2290808,44,15,vihaanverma726@gmail.com,Series C,Low,Ahmedabad
+727,Arjun Patel,SaaS,335666,2167883,6,20,arjunpatel727@gmail.com,Venture Capital,Low,Kolkata
+728,Reyansh Singh,SaaS,284672,2308326,18,6,reyanshsingh728@gmail.com,Venture Capital,High,Delhi
+729,Arjun Patel,Agritech,441953,1115629,13,23,arjunpatel729@gmail.com,Bootstrapped,High,Mumbai
+730,Sai Patel,SaaS,305496,2384115,42,16,saipatel730@gmail.com,Venture Capital,Low,Pune
+731,Ananya Kapoor,HealthTech,493982,1944222,5,27,ananyakapoor731@gmail.com,Series C,Medium,Bangalore
+732,Sai Singh,E-Commerce,219021,1562690,3,29,saisingh732@gmail.com,Pre-Seed,High,Delhi
+733,Vivaan Reddy,FinTech,240063,2761954,43,13,vivaanreddy733@gmail.com,Venture Capital,Low,Mumbai
+734,Arjun Mehta,SaaS,443204,4423685,9,18,arjunmehta734@gmail.com,Pre-Seed,High,Ahmedabad
+735,Vivaan Gupta,FinTech,420539,4598718,12,8,vivaangupta735@gmail.com,Seed,High,Ahmedabad
+736,Krishna Verma,SaaS,459721,4210966,49,7,krishnaverma736@gmail.com,Seed,Low,Delhi
+737,Aarav Singh,E-Commerce,441531,917358,48,22,aaravsingh737@gmail.com,Seed,Low,Ahmedabad
+738,Vivaan Mehta,E-Commerce,206793,4613605,39,14,vivaanmehta738@gmail.com,Series B,Medium,Delhi
+739,Aisha Verma,Agritech,484420,3989396,7,13,aishaverma739@gmail.com,Venture Capital,Low,Chennai
+740,Vivaan Iyer,FinTech,433891,1810521,4,29,vivaaniyer740@gmail.com,Series B,Medium,Bangalore
+741,Rohan Patel,E-Commerce,85626,1858664,18,29,rohanpatel741@gmail.com,Series A,High,Mumbai
+742,Krishna Singh,E-Commerce,159346,4072800,40,15,krishnasingh742@gmail.com,Venture Capital,Medium,Chennai
+743,Diya Gupta,FinTech,355261,2605965,16,13,diyagupta743@gmail.com,Bootstrapped,Low,Bangalore
+744,Vihaan Iyer,FinTech,392749,4480388,14,13,vihaaniyer744@gmail.com,Series B,Low,Ahmedabad
+745,Krishna Sharma,Agritech,130261,2057148,14,12,krishnasharma745@gmail.com,Series B,High,Bangalore
+746,Aarav Reddy,EdTech,215814,2379845,43,27,aaravreddy746@gmail.com,Series A,High,Ahmedabad
+747,Krishna Mehta,Agritech,221126,2627583,16,3,krishnamehta747@gmail.com,Series C,Medium,Hyderabad
+748,Aditya Sharma,AI,263475,4722875,49,29,adityasharma748@gmail.com,Seed,High,Delhi
+749,Pooja Sharma,E-Commerce,344870,1904855,13,3,poojasharma749@gmail.com,Series B,Low,Hyderabad
+750,Krishna Reddy,CleanTech,285877,3525626,5,9,krishnareddy750@gmail.com,Pre-Seed,Medium,Kolkata
+751,Krishna Gupta,CleanTech,362213,620793,10,15,krishnagupta751@gmail.com,Series C,High,Delhi
+752,Reyansh Iyer,Agritech,84991,4280221,49,6,reyanshiyer752@gmail.com,Pre-Seed,Medium,Mumbai
+753,Sai Iyer,CleanTech,447954,2999288,4,7,saiiyer753@gmail.com,Series A,Medium,Delhi
+754,Vivaan Verma,CleanTech,492873,3705973,45,17,vivaanverma754@gmail.com,Venture Capital,High,Mumbai
+755,Arjun Kapoor,SaaS,165330,1052013,24,9,arjunkapoor755@gmail.com,Series C,Medium,Mumbai
+756,Reyansh Sharma,AI,326145,1097715,2,24,reyanshsharma756@gmail.com,Bootstrapped,Medium,Pune
+757,Riya Verma,Agritech,334677,4826294,46,4,riyaverma757@gmail.com,Series B,High,Pune
+758,Diya Sharma,AI,389123,1823496,39,29,diyasharma758@gmail.com,Pre-Seed,Low,Hyderabad
+759,Reyansh Sharma,SaaS,69549,1749549,14,6,reyanshsharma759@gmail.com,Bootstrapped,Low,Delhi
+760,Kavya Kapoor,FinTech,244832,4408101,50,13,kavyakapoor760@gmail.com,Venture Capital,High,Bangalore
+761,Aarav Iyer,EdTech,346589,1911386,40,3,aaraviyer761@gmail.com,Series C,Low,Pune
+762,Aditya Gupta,EdTech,75499,1769582,46,4,adityagupta762@gmail.com,Venture Capital,High,Kolkata
+763,Vivaan Mehta,FinTech,326095,2360993,22,12,vivaanmehta763@gmail.com,Seed,High,Ahmedabad
+764,Aarav Gupta,HealthTech,363037,4272340,16,19,aaravgupta764@gmail.com,Series B,High,Ahmedabad
+765,Neha Reddy,FinTech,51515,2890037,15,13,nehareddy765@gmail.com,Bootstrapped,Medium,Mumbai
+766,Aisha Reddy,HealthTech,295232,3432142,14,21,aishareddy766@gmail.com,Seed,Medium,Kolkata
+767,Priya Gupta,Agritech,79534,1336706,19,7,priyagupta767@gmail.com,Seed,Low,Hyderabad
+768,Aarav Singh,HealthTech,326814,1766444,16,20,aaravsingh768@gmail.com,Venture Capital,Low,Chennai
+769,Sai Verma,HealthTech,356772,2132332,39,2,saiverma769@gmail.com,Venture Capital,High,Ahmedabad
+770,Kavya Kapoor,CleanTech,150578,3714239,12,21,kavyakapoor770@gmail.com,Series A,Low,Chennai
+771,Aditya Gupta,Agritech,174278,2551887,44,1,adityagupta771@gmail.com,Series C,Low,Pune
+772,Aditya Sharma,E-Commerce,138312,616847,2,9,adityasharma772@gmail.com,Seed,Medium,Hyderabad
+773,Aisha Iyer,EdTech,102114,2018080,35,6,aishaiyer773@gmail.com,Pre-Seed,Medium,Ahmedabad
+774,Krishna Reddy,FinTech,193387,1724134,26,1,krishnareddy774@gmail.com,Seed,Medium,Kolkata
+775,Aisha Singh,HealthTech,249124,2116529,32,13,aishasingh775@gmail.com,Series C,Low,Bangalore
+776,Vivaan Patel,HealthTech,153729,4966034,47,13,vivaanpatel776@gmail.com,Series B,High,Hyderabad
+777,Arjun Iyer,HealthTech,121697,1049365,21,27,arjuniyer777@gmail.com,Series C,Medium,Delhi
+778,Aditya Reddy,AI,346975,4904537,3,20,adityareddy778@gmail.com,Series C,High,Pune
+779,Ananya Mehta,AI,54514,1567324,24,4,ananyamehta779@gmail.com,Bootstrapped,Medium,Chennai
+780,Aditya Singh,Agritech,52794,3782825,42,18,adityasingh780@gmail.com,Series C,Medium,Mumbai
+781,Aarav Gupta,AI,390863,1925526,23,28,aaravgupta781@gmail.com,Series C,High,Kolkata
+782,Priya Nair,HealthTech,297019,3218997,10,5,priyanair782@gmail.com,Venture Capital,Medium,Ahmedabad
+783,Krishna Verma,AI,279828,3668035,48,18,krishnaverma783@gmail.com,Series A,High,Pune
+784,Pooja Singh,E-Commerce,485032,1832153,11,30,poojasingh784@gmail.com,Bootstrapped,High,Chennai
+785,Ananya Patel,AI,141053,4731561,8,10,ananyapatel785@gmail.com,Bootstrapped,Medium,Delhi
+786,Vihaan Reddy,Agritech,86354,1892104,37,25,vihaanreddy786@gmail.com,Pre-Seed,Low,Ahmedabad
+787,Krishna Nair,E-Commerce,225504,4529899,30,10,krishnanair787@gmail.com,Venture Capital,High,Chennai
+788,Arjun Singh,EdTech,363487,907511,39,19,arjunsingh788@gmail.com,Bootstrapped,Medium,Mumbai
+789,Riya Kapoor,AI,438064,3586051,39,3,riyakapoor789@gmail.com,Seed,Low,Pune
+790,Vivaan Singh,Agritech,200020,2113392,17,6,vivaansingh790@gmail.com,Seed,High,Chennai
+791,Riya Singh,CleanTech,300457,4443779,41,25,riyasingh791@gmail.com,Series C,High,Bangalore
+792,Vihaan Iyer,AI,398618,4560608,27,12,vihaaniyer792@gmail.com,Series A,Medium,Bangalore
+793,Vihaan Patel,FinTech,465927,4522769,45,7,vihaanpatel793@gmail.com,Series A,High,Hyderabad
+794,Pooja Singh,HealthTech,325733,2513632,16,8,poojasingh794@gmail.com,Bootstrapped,Low,Pune
+795,Diya Singh,HealthTech,454065,4289441,40,24,diyasingh795@gmail.com,Bootstrapped,Medium,Mumbai
+796,Riya Verma,HealthTech,284351,2414554,48,2,riyaverma796@gmail.com,Venture Capital,High,Kolkata
+797,Rohan Reddy,AI,153944,879854,12,4,rohanreddy797@gmail.com,Venture Capital,Medium,Mumbai
+798,Neha Gupta,HealthTech,302460,2661225,33,3,nehagupta798@gmail.com,Seed,High,Delhi
+799,Diya Patel,CleanTech,439032,3222887,34,16,diyapatel799@gmail.com,Series A,Medium,Kolkata
+800,Riya Reddy,FinTech,64660,1258090,48,21,riyareddy800@gmail.com,Bootstrapped,High,Delhi
+801,Kavya Sharma,EdTech,431165,3124269,28,8,kavyasharma801@gmail.com,Venture Capital,High,Bangalore
+802,Neha Gupta,SaaS,404554,948229,38,12,nehagupta802@gmail.com,Venture Capital,Low,Hyderabad
+803,Kavya Mehta,EdTech,154512,1310600,9,11,kavyamehta803@gmail.com,Series A,Low,Ahmedabad
+804,Sneha Gupta,EdTech,137175,2659213,24,15,snehagupta804@gmail.com,Series C,Medium,Mumbai
+805,Neha Mehta,SaaS,314629,908912,19,19,nehamehta805@gmail.com,Series A,Medium,Bangalore
+806,Sneha Singh,FinTech,279698,2425084,24,4,snehasingh806@gmail.com,Series A,Medium,Bangalore
+807,Ishaan Gupta,AI,293384,1192121,32,23,ishaangupta807@gmail.com,Venture Capital,Medium,Bangalore
+808,Reyansh Iyer,Agritech,390309,2400220,28,24,reyanshiyer808@gmail.com,Series A,Medium,Mumbai
+809,Krishna Kapoor,Agritech,234758,3570680,23,22,krishnakapoor809@gmail.com,Series A,Medium,Chennai
+810,Reyansh Patel,E-Commerce,68449,2919329,3,21,reyanshpatel810@gmail.com,Pre-Seed,Low,Kolkata
+811,Aditya Reddy,HealthTech,62700,3102067,17,27,adityareddy811@gmail.com,Pre-Seed,Low,Hyderabad
+812,Priya Kapoor,EdTech,386647,3049210,26,17,priyakapoor812@gmail.com,Bootstrapped,Medium,Pune
+813,Krishna Nair,EdTech,452865,4948528,17,1,krishnanair813@gmail.com,Series C,Low,Chennai
+814,Rohan Patel,Agritech,246346,1860624,45,17,rohanpatel814@gmail.com,Pre-Seed,Low,Bangalore
+815,Vivaan Verma,AI,99576,1548060,9,13,vivaanverma815@gmail.com,Seed,Low,Mumbai
+816,Neha Iyer,AI,464833,2894825,6,28,nehaiyer816@gmail.com,Seed,High,Mumbai
+817,Arjun Nair,E-Commerce,180050,983335,15,6,arjunnair817@gmail.com,Seed,Medium,Delhi
+818,Ananya Nair,HealthTech,310086,4585909,42,1,ananyanair818@gmail.com,Series B,Low,Kolkata
+819,Pooja Kapoor,EdTech,148037,4644401,10,27,poojakapoor819@gmail.com,Venture Capital,High,Pune
+820,Vihaan Iyer,EdTech,455681,3713449,45,24,vihaaniyer820@gmail.com,Venture Capital,Medium,Chennai
+821,Priya Kapoor,HealthTech,438269,1610880,8,14,priyakapoor821@gmail.com,Seed,Medium,Bangalore
+822,Pooja Sharma,E-Commerce,435408,4464096,25,9,poojasharma822@gmail.com,Bootstrapped,High,Hyderabad
+823,Riya Kapoor,SaaS,280429,616016,35,22,riyakapoor823@gmail.com,Series A,Medium,Bangalore
+824,Priya Sharma,E-Commerce,189701,4841385,46,6,priyasharma824@gmail.com,Seed,Medium,Pune
+825,Sai Gupta,Agritech,196182,2791377,9,27,saigupta825@gmail.com,Series B,Medium,Pune
+826,Rohan Iyer,CleanTech,444853,1603519,21,20,rohaniyer826@gmail.com,Bootstrapped,High,Chennai
+827,Rohan Gupta,EdTech,69178,2943856,23,6,rohangupta827@gmail.com,Series C,High,Delhi
+828,Priya Mehta,CleanTech,88442,1628470,10,4,priyamehta828@gmail.com,Series B,Low,Hyderabad
+829,Ananya Patel,HealthTech,220844,3488707,17,12,ananyapatel829@gmail.com,Venture Capital,Low,Delhi
+830,Vihaan Singh,AI,305570,2899213,42,15,vihaansingh830@gmail.com,Venture Capital,Medium,Bangalore
+831,Aarav Mehta,AI,451106,2444971,13,30,aaravmehta831@gmail.com,Series B,Low,Ahmedabad
+832,Pooja Mehta,SaaS,276347,3239727,41,6,poojamehta832@gmail.com,Venture Capital,High,Chennai
+833,Krishna Singh,E-Commerce,291403,1249912,15,26,krishnasingh833@gmail.com,Bootstrapped,High,Hyderabad
+834,Vihaan Mehta,Agritech,268307,1450169,20,2,vihaanmehta834@gmail.com,Series C,Medium,Ahmedabad
+835,Pooja Iyer,Agritech,272610,3697969,15,19,poojaiyer835@gmail.com,Series C,Medium,Mumbai
+836,Priya Mehta,AI,220675,4271373,30,3,priyamehta836@gmail.com,Bootstrapped,High,Kolkata
+837,Sai Mehta,Agritech,221832,4312951,33,27,saimehta837@gmail.com,Bootstrapped,Low,Mumbai
+838,Rohan Nair,HealthTech,413167,1520158,46,28,rohannair838@gmail.com,Bootstrapped,Low,Kolkata
+839,Krishna Iyer,HealthTech,256468,2776215,13,14,krishnaiyer839@gmail.com,Series C,Medium,Mumbai
+840,Riya Patel,FinTech,232016,1343937,18,17,riyapatel840@gmail.com,Bootstrapped,High,Pune
+841,Aditya Singh,Agritech,373802,3034715,36,25,adityasingh841@gmail.com,Bootstrapped,Medium,Delhi
+842,Arjun Patel,HealthTech,334828,1123847,48,1,arjunpatel842@gmail.com,Series B,High,Kolkata
+843,Aarav Patel,CleanTech,345056,4234902,28,13,aaravpatel843@gmail.com,Seed,Low,Kolkata
+844,Vivaan Reddy,AI,396510,3703729,19,21,vivaanreddy844@gmail.com,Pre-Seed,Low,Bangalore
+845,Riya Gupta,Agritech,463610,4543751,2,24,riyagupta845@gmail.com,Venture Capital,High,Chennai
+846,Pooja Gupta,EdTech,378901,2274783,13,12,poojagupta846@gmail.com,Series A,High,Bangalore
+847,Riya Reddy,FinTech,376002,3383222,7,30,riyareddy847@gmail.com,Seed,Medium,Pune
+848,Sneha Nair,E-Commerce,459843,2365912,16,6,snehanair848@gmail.com,Seed,Low,Ahmedabad
+849,Priya Sharma,SaaS,304048,3045133,25,30,priyasharma849@gmail.com,Pre-Seed,Low,Kolkata
+850,Reyansh Verma,E-Commerce,481852,2426455,13,4,reyanshverma850@gmail.com,Pre-Seed,Medium,Bangalore
+851,Neha Nair,HealthTech,377989,762129,18,16,nehanair851@gmail.com,Venture Capital,High,Hyderabad
+852,Aarav Mehta,E-Commerce,447662,3860915,26,29,aaravmehta852@gmail.com,Bootstrapped,Medium,Pune
+853,Vivaan Singh,CleanTech,429003,4922838,17,29,vivaansingh853@gmail.com,Bootstrapped,Low,Pune
+854,Vivaan Verma,HealthTech,361592,3558347,40,21,vivaanverma854@gmail.com,Pre-Seed,Medium,Ahmedabad
+855,Krishna Verma,FinTech,243313,2685681,38,10,krishnaverma855@gmail.com,Pre-Seed,Medium,Hyderabad
+856,Meera Mehta,AI,109954,3939579,4,29,meeramehta856@gmail.com,Series C,Medium,Bangalore
+857,Diya Nair,FinTech,297328,2476475,43,17,diyanair857@gmail.com,Seed,Medium,Hyderabad
+858,Aisha Nair,EdTech,342815,3813766,44,10,aishanair858@gmail.com,Pre-Seed,Medium,Mumbai
+859,Kavya Sharma,AI,193932,4344218,18,12,kavyasharma859@gmail.com,Series A,High,Delhi
+860,Vivaan Nair,Agritech,198437,1929916,50,25,vivaannair860@gmail.com,Seed,High,Kolkata
+861,Ananya Reddy,HealthTech,83100,4243758,44,25,ananyareddy861@gmail.com,Venture Capital,Low,Hyderabad
+862,Krishna Kapoor,E-Commerce,180054,3424770,29,4,krishnakapoor862@gmail.com,Pre-Seed,High,Pune
+863,Reyansh Patel,SaaS,271709,3229057,33,16,reyanshpatel863@gmail.com,Pre-Seed,Low,Pune
+864,Reyansh Gupta,AI,178436,2681883,18,19,reyanshgupta864@gmail.com,Series B,Low,Ahmedabad
+865,Ishaan Verma,EdTech,183323,3016943,29,10,ishaanverma865@gmail.com,Series C,Low,Delhi
+866,Aditya Reddy,SaaS,236291,3483203,11,14,adityareddy866@gmail.com,Series C,High,Pune
+867,Rohan Reddy,HealthTech,274301,1229067,39,17,rohanreddy867@gmail.com,Series C,Medium,Chennai
+868,Ishaan Patel,E-Commerce,112788,4919725,31,14,ishaanpatel868@gmail.com,Seed,High,Mumbai
+869,Sneha Verma,SaaS,280259,4220970,31,28,snehaverma869@gmail.com,Bootstrapped,Medium,Ahmedabad
+870,Kavya Verma,CleanTech,279189,3041700,13,29,kavyaverma870@gmail.com,Pre-Seed,High,Hyderabad
+871,Kavya Verma,E-Commerce,190518,666065,34,24,kavyaverma871@gmail.com,Bootstrapped,Low,Delhi
+872,Sai Mehta,HealthTech,346738,4967215,29,14,saimehta872@gmail.com,Series C,Medium,Chennai
+873,Sai Verma,AI,160573,4609501,46,10,saiverma873@gmail.com,Seed,High,Pune
+874,Vihaan Nair,CleanTech,464477,3306112,19,10,vihaannair874@gmail.com,Seed,Low,Delhi
+875,Vivaan Iyer,E-Commerce,393108,4928818,4,26,vivaaniyer875@gmail.com,Venture Capital,Low,Chennai
+876,Vihaan Gupta,EdTech,498954,4512665,41,1,vihaangupta876@gmail.com,Bootstrapped,Medium,Bangalore
+877,Sai Singh,FinTech,131433,2141742,48,2,saisingh877@gmail.com,Venture Capital,Medium,Mumbai
+878,Reyansh Gupta,FinTech,441750,2290591,48,3,reyanshgupta878@gmail.com,Series B,Low,Delhi
+879,Ananya Patel,HealthTech,376728,3027260,13,1,ananyapatel879@gmail.com,Series A,Low,Chennai
+880,Neha Mehta,CleanTech,471561,4361499,44,26,nehamehta880@gmail.com,Pre-Seed,High,Pune
+881,Sai Patel,E-Commerce,306766,3012845,26,4,saipatel881@gmail.com,Series C,High,Kolkata
+882,Ishaan Mehta,E-Commerce,207813,3981776,43,15,ishaanmehta882@gmail.com,Venture Capital,Low,Chennai
+883,Meera Iyer,SaaS,384651,2014497,31,26,meeraiyer883@gmail.com,Venture Capital,Medium,Bangalore
+884,Aditya Kapoor,SaaS,479745,3062495,8,20,adityakapoor884@gmail.com,Bootstrapped,Medium,Chennai
+885,Meera Mehta,AI,58794,2201797,19,17,meeramehta885@gmail.com,Pre-Seed,High,Chennai
+886,Priya Verma,AI,215486,1082642,17,14,priyaverma886@gmail.com,Series A,Low,Mumbai
+887,Priya Iyer,HealthTech,96424,4203875,44,1,priyaiyer887@gmail.com,Seed,Medium,Bangalore
+888,Riya Singh,AI,489386,2600996,13,23,riyasingh888@gmail.com,Venture Capital,Medium,Chennai
+889,Sneha Nair,AI,401895,3318228,18,4,snehanair889@gmail.com,Series B,Low,Chennai
+890,Vivaan Nair,EdTech,346490,3849490,16,11,vivaannair890@gmail.com,Series A,High,Pune
+891,Ananya Iyer,HealthTech,293521,1727759,19,8,ananyaiyer891@gmail.com,Series C,Medium,Bangalore
+892,Aarav Verma,CleanTech,456836,2461649,31,23,aaravverma892@gmail.com,Seed,Medium,Delhi
+893,Neha Reddy,CleanTech,467691,1396556,41,26,nehareddy893@gmail.com,Venture Capital,Medium,Ahmedabad
+894,Rohan Mehta,AI,329531,927457,18,13,rohanmehta894@gmail.com,Bootstrapped,Low,Delhi
+895,Pooja Gupta,Agritech,363018,2086547,2,26,poojagupta895@gmail.com,Series A,High,Mumbai
+896,Krishna Patel,Agritech,120175,735109,14,9,krishnapatel896@gmail.com,Series A,Low,Hyderabad
+897,Priya Patel,E-Commerce,463579,3451928,2,5,priyapatel897@gmail.com,Pre-Seed,Medium,Hyderabad
+898,Aisha Reddy,HealthTech,338400,2093741,8,30,aishareddy898@gmail.com,Series A,High,Chennai
+899,Sai Kapoor,E-Commerce,421855,3509250,25,11,saikapoor899@gmail.com,Venture Capital,Medium,Pune
+900,Riya Mehta,FinTech,295944,1867986,11,22,riyamehta900@gmail.com,Pre-Seed,Low,Mumbai
+901,Rohan Sharma,HealthTech,375484,1300759,11,26,rohansharma901@gmail.com,Series C,Low,Hyderabad
+902,Krishna Sharma,AI,304366,3638239,44,28,krishnasharma902@gmail.com,Pre-Seed,High,Ahmedabad
+903,Vihaan Nair,FinTech,234787,3650634,3,17,vihaannair903@gmail.com,Series A,High,Chennai
+904,Vihaan Patel,E-Commerce,289563,1900733,11,5,vihaanpatel904@gmail.com,Series B,Low,Delhi
+905,Vivaan Verma,E-Commerce,332439,4324305,8,5,vivaanverma905@gmail.com,Venture Capital,High,Delhi
+906,Rohan Kapoor,CleanTech,472350,4763507,4,23,rohankapoor906@gmail.com,Seed,Low,Pune
+907,Riya Verma,E-Commerce,424505,2444844,37,18,riyaverma907@gmail.com,Series C,Low,Hyderabad
+908,Kavya Patel,SaaS,431255,4250591,41,27,kavyapatel908@gmail.com,Venture Capital,Medium,Hyderabad
+909,Arjun Iyer,SaaS,266925,1713995,46,25,arjuniyer909@gmail.com,Series B,High,Chennai
+910,Vihaan Mehta,EdTech,67504,777110,11,24,vihaanmehta910@gmail.com,Pre-Seed,Low,Kolkata
+911,Ananya Patel,Agritech,232457,4519379,7,20,ananyapatel911@gmail.com,Seed,Low,Ahmedabad
+912,Aarav Verma,HealthTech,409686,4852862,7,26,aaravverma912@gmail.com,Series C,Medium,Pune
+913,Reyansh Gupta,SaaS,292520,3845918,10,13,reyanshgupta913@gmail.com,Series C,Medium,Delhi
+914,Pooja Reddy,EdTech,387728,3312230,26,30,poojareddy914@gmail.com,Series C,High,Chennai
+915,Diya Mehta,SaaS,361044,1612795,22,13,diyamehta915@gmail.com,Series B,Medium,Ahmedabad
+916,Krishna Mehta,CleanTech,246987,1841301,42,25,krishnamehta916@gmail.com,Series C,Medium,Delhi
+917,Aisha Reddy,EdTech,320509,1885491,49,17,aishareddy917@gmail.com,Seed,Low,Pune
+918,Meera Singh,Agritech,190217,4106240,26,4,meerasingh918@gmail.com,Series A,High,Mumbai
+919,Rohan Reddy,SaaS,498253,4255834,40,28,rohanreddy919@gmail.com,Series A,Medium,Mumbai
+920,Ananya Patel,CleanTech,94745,3033241,31,4,ananyapatel920@gmail.com,Series A,Low,Hyderabad
+921,Ishaan Kapoor,CleanTech,122468,3563585,39,7,ishaankapoor921@gmail.com,Pre-Seed,Medium,Mumbai
+922,Aditya Nair,SaaS,92397,3085615,11,9,adityanair922@gmail.com,Venture Capital,Medium,Ahmedabad
+923,Rohan Iyer,FinTech,155267,1779956,27,19,rohaniyer923@gmail.com,Pre-Seed,Low,Delhi
+924,Reyansh Mehta,AI,162793,788510,48,27,reyanshmehta924@gmail.com,Bootstrapped,Low,Mumbai
+925,Neha Patel,CleanTech,441068,2648393,13,12,nehapatel925@gmail.com,Pre-Seed,Medium,Bangalore
+926,Sai Iyer,EdTech,433092,2965257,30,8,saiiyer926@gmail.com,Series C,High,Delhi
+927,Kavya Patel,AI,253084,1939866,12,6,kavyapatel927@gmail.com,Series A,High,Pune
+928,Aisha Mehta,HealthTech,452650,1475531,48,11,aishamehta928@gmail.com,Bootstrapped,Low,Kolkata
+929,Krishna Kapoor,FinTech,177378,1290289,15,1,krishnakapoor929@gmail.com,Series B,Medium,Ahmedabad
+930,Pooja Nair,FinTech,386445,2391943,45,25,poojanair930@gmail.com,Pre-Seed,Low,Kolkata
+931,Vihaan Verma,EdTech,364072,4873580,19,10,vihaanverma931@gmail.com,Series A,Medium,Hyderabad
+932,Pooja Singh,CleanTech,108377,4095858,5,26,poojasingh932@gmail.com,Pre-Seed,Medium,Ahmedabad
+933,Krishna Sharma,Agritech,115036,2060025,7,20,krishnasharma933@gmail.com,Bootstrapped,Low,Mumbai
+934,Kavya Verma,EdTech,100768,4903012,38,14,kavyaverma934@gmail.com,Series A,Low,Pune
+935,Priya Sharma,Agritech,323772,1285365,40,16,priyasharma935@gmail.com,Bootstrapped,Medium,Mumbai
+936,Neha Sharma,AI,454491,4562830,46,13,nehasharma936@gmail.com,Series B,Low,Mumbai
+937,Reyansh Singh,SaaS,130830,4555184,47,16,reyanshsingh937@gmail.com,Venture Capital,High,Bangalore
+938,Aarav Gupta,FinTech,300261,4297774,3,29,aaravgupta938@gmail.com,Seed,Medium,Kolkata
+939,Riya Singh,E-Commerce,158410,4222469,3,30,riyasingh939@gmail.com,Seed,Low,Mumbai
+940,Kavya Iyer,E-Commerce,166255,4006381,3,4,kavyaiyer940@gmail.com,Bootstrapped,High,Pune
+941,Neha Patel,HealthTech,297507,4233709,15,19,nehapatel941@gmail.com,Pre-Seed,Medium,Hyderabad
+942,Riya Sharma,FinTech,195622,4394357,41,1,riyasharma942@gmail.com,Series C,Low,Delhi
+943,Reyansh Verma,HealthTech,175983,2717244,45,18,reyanshverma943@gmail.com,Bootstrapped,Low,Ahmedabad
+944,Diya Reddy,E-Commerce,133113,4392735,45,20,diyareddy944@gmail.com,Bootstrapped,High,Bangalore
+945,Riya Reddy,E-Commerce,488966,3557322,30,18,riyareddy945@gmail.com,Seed,Medium,Kolkata
+946,Reyansh Reddy,CleanTech,225422,4016315,7,15,reyanshreddy946@gmail.com,Series C,Medium,Delhi
+947,Aarav Singh,FinTech,402412,1617420,13,30,aaravsingh947@gmail.com,Venture Capital,High,Kolkata
+948,Krishna Sharma,CleanTech,301619,3855609,18,20,krishnasharma948@gmail.com,Series A,Low,Kolkata
+949,Reyansh Gupta,HealthTech,376615,3475892,45,6,reyanshgupta949@gmail.com,Series B,Low,Mumbai
+950,Ishaan Patel,FinTech,134672,4377308,19,21,ishaanpatel950@gmail.com,Bootstrapped,High,Bangalore
+951,Arjun Iyer,SaaS,319206,3250638,14,19,arjuniyer951@gmail.com,Series B,Medium,Chennai
+952,Meera Nair,AI,490204,3143992,23,9,meeranair952@gmail.com,Pre-Seed,Medium,Bangalore
+953,Sneha Kapoor,SaaS,84740,4218283,15,12,snehakapoor953@gmail.com,Series B,High,Ahmedabad
+954,Priya Kapoor,EdTech,476562,1147713,36,3,priyakapoor954@gmail.com,Seed,High,Pune
+955,Priya Verma,SaaS,405877,1401351,29,21,priyaverma955@gmail.com,Series B,Low,Pune
+956,Pooja Iyer,FinTech,52450,3777978,23,29,poojaiyer956@gmail.com,Seed,High,Hyderabad
+957,Vihaan Iyer,CleanTech,288201,3344937,3,12,vihaaniyer957@gmail.com,Series B,Low,Chennai
+958,Meera Mehta,CleanTech,85615,4490318,12,17,meeramehta958@gmail.com,Bootstrapped,Low,Chennai
+959,Meera Mehta,AI,482037,1279105,39,30,meeramehta959@gmail.com,Series C,Low,Bangalore
+960,Diya Singh,AI,406410,2211682,20,13,diyasingh960@gmail.com,Series B,Low,Delhi
+961,Arjun Kapoor,CleanTech,207804,3168953,42,5,arjunkapoor961@gmail.com,Series B,High,Delhi
+962,Arjun Singh,SaaS,421096,1407728,31,25,arjunsingh962@gmail.com,Pre-Seed,Medium,Mumbai
+963,Aisha Singh,SaaS,157475,2416204,22,27,aishasingh963@gmail.com,Venture Capital,High,Delhi
+964,Aisha Nair,SaaS,435453,3592862,10,11,aishanair964@gmail.com,Venture Capital,High,Delhi
+965,Diya Iyer,Agritech,256120,2680693,16,1,diyaiyer965@gmail.com,Series A,High,Delhi
+966,Ishaan Nair,E-Commerce,336200,3172513,48,9,ishaannair966@gmail.com,Bootstrapped,Low,Delhi
+967,Diya Patel,HealthTech,129426,2835977,28,28,diyapatel967@gmail.com,Pre-Seed,Medium,Mumbai
+968,Riya Patel,AI,254087,2675096,11,1,riyapatel968@gmail.com,Pre-Seed,Low,Chennai
+969,Vihaan Gupta,Agritech,378114,4521883,47,5,vihaangupta969@gmail.com,Venture Capital,Medium,Kolkata
+970,Aditya Sharma,CleanTech,158685,3884982,49,25,adityasharma970@gmail.com,Pre-Seed,Medium,Mumbai
+971,Sai Patel,AI,363019,2881344,31,2,saipatel971@gmail.com,Series B,Medium,Mumbai
+972,Neha Patel,Agritech,445849,3281482,23,4,nehapatel972@gmail.com,Series A,Low,Pune
+973,Rohan Patel,EdTech,206934,1632482,22,27,rohanpatel973@gmail.com,Pre-Seed,Medium,Ahmedabad
+974,Ananya Kapoor,SaaS,140417,2293108,32,14,ananyakapoor974@gmail.com,Seed,Low,Bangalore
+975,Sneha Sharma,AI,188575,4456748,50,25,snehasharma975@gmail.com,Bootstrapped,Low,Kolkata
+976,Riya Singh,Agritech,457619,2754183,2,18,riyasingh976@gmail.com,Bootstrapped,Medium,Mumbai
+977,Vihaan Verma,Agritech,342446,4150285,21,5,vihaanverma977@gmail.com,Seed,High,Pune
+978,Rohan Singh,E-Commerce,403641,4391424,25,10,rohansingh978@gmail.com,Venture Capital,Low,Bangalore
+979,Vihaan Mehta,HealthTech,229009,2201652,29,19,vihaanmehta979@gmail.com,Seed,Medium,Delhi
+980,Aarav Mehta,FinTech,423538,814624,33,8,aaravmehta980@gmail.com,Bootstrapped,Low,Hyderabad
+981,Vihaan Gupta,FinTech,238861,1061668,18,1,vihaangupta981@gmail.com,Series C,Low,Chennai
+982,Neha Mehta,FinTech,61117,1845768,41,12,nehamehta982@gmail.com,Series A,Medium,Mumbai
+983,Ananya Singh,HealthTech,330119,1861950,46,29,ananyasingh983@gmail.com,Pre-Seed,Low,Kolkata
+984,Aarav Gupta,Agritech,499419,624833,15,12,aaravgupta984@gmail.com,Series A,Medium,Ahmedabad
+985,Aarav Iyer,Agritech,458649,3425962,18,21,aaraviyer985@gmail.com,Series B,Medium,Bangalore
+986,Sai Kapoor,E-Commerce,198449,1536435,35,20,saikapoor986@gmail.com,Series C,Medium,Hyderabad
+987,Diya Mehta,FinTech,420238,1220232,23,20,diyamehta987@gmail.com,Series A,High,Bangalore
+988,Pooja Mehta,AI,443293,2261450,36,6,poojamehta988@gmail.com,Seed,Medium,Delhi
+989,Arjun Nair,HealthTech,334414,1612687,6,6,arjunnair989@gmail.com,Pre-Seed,High,Mumbai
+990,Aarav Patel,Agritech,276482,1351329,36,29,aaravpatel990@gmail.com,Series C,Low,Bangalore
+991,Meera Sharma,Agritech,124337,3913682,50,29,meerasharma991@gmail.com,Seed,Medium,Pune
+992,Aarav Verma,AI,160972,1502667,20,24,aaravverma992@gmail.com,Venture Capital,Medium,Kolkata
+993,Sneha Nair,SaaS,358510,4090605,38,8,snehanair993@gmail.com,Seed,High,Delhi
+994,Diya Mehta,SaaS,133536,1551296,6,28,diyamehta994@gmail.com,Series C,Medium,Hyderabad
+995,Vihaan Reddy,CleanTech,172495,884024,42,18,vihaanreddy995@gmail.com,Bootstrapped,Low,Hyderabad
+996,Arjun Iyer,FinTech,151371,3528953,32,23,arjuniyer996@gmail.com,Pre-Seed,Low,Ahmedabad
+997,Sai Singh,FinTech,211435,2136503,27,6,saisingh997@gmail.com,Pre-Seed,Medium,Mumbai
+998,Ishaan Sharma,Agritech,308619,1422935,47,14,ishaansharma998@gmail.com,Series B,High,Hyderabad
+999,Rohan Reddy,HealthTech,281005,2238884,34,2,rohanreddy999@gmail.com,Seed,Medium,Ahmedabad
+1000,Neha Verma,SaaS,244255,1475468,46,8,nehaverma1000@gmail.com,Seed,Medium,Delhi
+1001,Diya Mehta,E-Commerce,274679,1067168,3,25,diyamehta1001@gmail.com,Venture Capital,High,Mumbai
+1002,Arjun Verma,Agritech,271274,1755509,5,29,arjunverma1002@gmail.com,Series A,Low,Mumbai
+1003,Sneha Patel,HealthTech,412790,4992681,47,30,snehapatel1003@gmail.com,Series B,Medium,Ahmedabad
+1004,Ishaan Reddy,FinTech,286871,1128144,45,14,ishaanreddy1004@gmail.com,Bootstrapped,High,Delhi
+1005,Rohan Sharma,EdTech,170478,4604013,12,6,rohansharma1005@gmail.com,Seed,Medium,Hyderabad
+1006,Reyansh Nair,CleanTech,294448,855688,20,19,reyanshnair1006@gmail.com,Pre-Seed,Medium,Kolkata
+1007,Aisha Mehta,HealthTech,339938,3023529,6,19,aishamehta1007@gmail.com,Series B,High,Ahmedabad
+1008,Vihaan Verma,SaaS,241972,3665501,3,27,vihaanverma1008@gmail.com,Venture Capital,High,Chennai
+1009,Vivaan Patel,E-Commerce,53877,3543608,49,22,vivaanpatel1009@gmail.com,Seed,High,Delhi
+1010,Pooja Kapoor,Agritech,282791,4892066,22,22,poojakapoor1010@gmail.com,Seed,Low,Chennai
+1011,Diya Sharma,CleanTech,207042,4717396,16,1,diyasharma1011@gmail.com,Series C,Low,Kolkata
+1012,Reyansh Patel,HealthTech,437533,808203,22,11,reyanshpatel1012@gmail.com,Series C,Medium,Mumbai
+1013,Priya Nair,E-Commerce,431536,3871194,40,14,priyanair1013@gmail.com,Pre-Seed,Low,Ahmedabad
+1014,Reyansh Mehta,SaaS,293195,4352734,38,17,reyanshmehta1014@gmail.com,Series A,Low,Hyderabad
+1015,Diya Singh,FinTech,61118,2178371,8,4,diyasingh1015@gmail.com,Seed,Medium,Hyderabad
+1016,Kavya Kapoor,SaaS,400079,1090219,21,16,kavyakapoor1016@gmail.com,Pre-Seed,Medium,Delhi
+1017,Ananya Verma,E-Commerce,444422,3539626,50,10,ananyaverma1017@gmail.com,Series C,Low,Mumbai
+1018,Vihaan Mehta,CleanTech,120995,2475133,5,16,vihaanmehta1018@gmail.com,Series B,Medium,Chennai
+1019,Ananya Singh,E-Commerce,161370,2909775,8,15,ananyasingh1019@gmail.com,Seed,Low,Ahmedabad
+1020,Vihaan Reddy,HealthTech,80091,1257354,39,28,vihaanreddy1020@gmail.com,Series B,Medium,Pune
+1021,Riya Iyer,HealthTech,408672,2926066,14,8,riyaiyer1021@gmail.com,Series A,Medium,Delhi
+1022,Pooja Singh,AI,220002,4382295,42,11,poojasingh1022@gmail.com,Venture Capital,High,Chennai
+1023,Kavya Iyer,FinTech,243260,4195810,24,1,kavyaiyer1023@gmail.com,Seed,High,Bangalore
+1024,Sai Kapoor,HealthTech,103487,3532073,16,11,saikapoor1024@gmail.com,Seed,Medium,Mumbai
+1025,Vihaan Kapoor,CleanTech,177659,3993786,24,19,vihaankapoor1025@gmail.com,Series C,High,Ahmedabad
+1026,Aditya Nair,SaaS,177512,1521932,39,2,adityanair1026@gmail.com,Series A,Medium,Delhi
+1027,Meera Verma,SaaS,325550,2531245,46,1,meeraverma1027@gmail.com,Series C,Medium,Delhi
+1028,Vivaan Gupta,CleanTech,92057,2697835,21,21,vivaangupta1028@gmail.com,Venture Capital,Low,Kolkata
+1029,Priya Kapoor,EdTech,83262,1246065,10,6,priyakapoor1029@gmail.com,Series A,Low,Kolkata
+1030,Aarav Singh,SaaS,440819,4453982,41,19,aaravsingh1030@gmail.com,Series C,Low,Chennai
+1031,Aditya Patel,EdTech,75641,4157462,12,12,adityapatel1031@gmail.com,Series A,Low,Delhi
+1032,Kavya Gupta,EdTech,91275,3667800,41,6,kavyagupta1032@gmail.com,Series B,High,Pune
+1033,Diya Patel,E-Commerce,439337,2299814,15,19,diyapatel1033@gmail.com,Venture Capital,High,Mumbai
+1034,Diya Iyer,E-Commerce,461537,4491630,32,10,diyaiyer1034@gmail.com,Series A,High,Chennai
+1035,Arjun Verma,AI,64393,2894835,27,7,arjunverma1035@gmail.com,Series A,Low,Pune
+1036,Vihaan Sharma,Agritech,70142,3497034,22,19,vihaansharma1036@gmail.com,Series A,Low,Mumbai
+1037,Vivaan Nair,SaaS,214093,4937151,6,17,vivaannair1037@gmail.com,Series B,High,Chennai
+1038,Aisha Iyer,E-Commerce,446156,3160691,7,15,aishaiyer1038@gmail.com,Series B,High,Bangalore
+1039,Vihaan Reddy,FinTech,165181,4609242,20,15,vihaanreddy1039@gmail.com,Series B,High,Delhi
+1040,Riya Singh,Agritech,490564,4254053,21,11,riyasingh1040@gmail.com,Seed,Medium,Kolkata
+1041,Priya Nair,EdTech,94279,4073752,29,8,priyanair1041@gmail.com,Series B,Low,Delhi
+1042,Priya Mehta,SaaS,75538,2879666,21,17,priyamehta1042@gmail.com,Bootstrapped,High,Pune
+1043,Krishna Kapoor,FinTech,437540,4391493,43,10,krishnakapoor1043@gmail.com,Series A,High,Mumbai
+1044,Arjun Mehta,Agritech,169266,3478032,43,8,arjunmehta1044@gmail.com,Pre-Seed,Low,Bangalore
+1045,Riya Singh,HealthTech,87817,3585160,33,17,riyasingh1045@gmail.com,Series C,Medium,Kolkata
+1046,Krishna Singh,Agritech,247463,1164877,28,27,krishnasingh1046@gmail.com,Venture Capital,Low,Kolkata
+1047,Priya Verma,SaaS,209852,2928827,30,1,priyaverma1047@gmail.com,Series C,High,Chennai
+1048,Rohan Singh,CleanTech,454626,1748339,21,30,rohansingh1048@gmail.com,Series C,Low,Ahmedabad
+1049,Meera Reddy,AI,66480,3372715,19,26,meerareddy1049@gmail.com,Pre-Seed,Medium,Ahmedabad
+1050,Meera Iyer,E-Commerce,239558,1211261,47,21,meeraiyer1050@gmail.com,Bootstrapped,High,Kolkata
+1051,Diya Singh,AI,449457,929902,44,7,diyasingh1051@gmail.com,Venture Capital,Low,Ahmedabad
+1052,Kavya Nair,EdTech,404403,2880362,17,24,kavyanair1052@gmail.com,Series B,Low,Ahmedabad
+1053,Kavya Iyer,FinTech,173873,2251790,18,11,kavyaiyer1053@gmail.com,Series B,Medium,Bangalore
+1054,Priya Patel,E-Commerce,480333,1872488,47,30,priyapatel1054@gmail.com,Series B,Medium,Hyderabad
+1055,Meera Verma,AI,363206,699361,25,20,meeraverma1055@gmail.com,Pre-Seed,High,Hyderabad
+1056,Ananya Mehta,Agritech,301452,4694470,29,13,ananyamehta1056@gmail.com,Bootstrapped,Medium,Ahmedabad
+1057,Aisha Reddy,Agritech,152739,1031298,20,20,aishareddy1057@gmail.com,Venture Capital,Medium,Delhi
+1058,Sneha Singh,CleanTech,188275,1502519,40,6,snehasingh1058@gmail.com,Venture Capital,Low,Ahmedabad
+1059,Pooja Patel,SaaS,319496,4622189,36,7,poojapatel1059@gmail.com,Series B,High,Chennai
+1060,Rohan Nair,AI,182072,3684038,5,8,rohannair1060@gmail.com,Series B,High,Ahmedabad
+1061,Sneha Nair,CleanTech,140210,4867364,48,19,snehanair1061@gmail.com,Series A,Medium,Kolkata
+1062,Vivaan Gupta,HealthTech,325115,1446701,37,6,vivaangupta1062@gmail.com,Seed,Low,Ahmedabad
+1063,Neha Iyer,FinTech,145798,920317,42,9,nehaiyer1063@gmail.com,Series C,High,Ahmedabad
+1064,Arjun Sharma,HealthTech,432993,3756635,40,21,arjunsharma1064@gmail.com,Bootstrapped,High,Ahmedabad
+1065,Sneha Patel,SaaS,83724,2830852,33,1,snehapatel1065@gmail.com,Series B,Low,Mumbai
+1066,Priya Patel,HealthTech,126066,3728391,21,24,priyapatel1066@gmail.com,Seed,High,Ahmedabad
+1067,Arjun Patel,SaaS,463539,4941592,37,25,arjunpatel1067@gmail.com,Series B,Medium,Mumbai
+1068,Priya Mehta,AI,273613,2842230,20,7,priyamehta1068@gmail.com,Bootstrapped,Low,Hyderabad
+1069,Diya Iyer,SaaS,166220,4247581,3,24,diyaiyer1069@gmail.com,Bootstrapped,Low,Chennai
+1070,Vivaan Singh,Agritech,128120,3751576,49,23,vivaansingh1070@gmail.com,Series B,Low,Hyderabad
+1071,Neha Sharma,FinTech,101345,4052670,32,2,nehasharma1071@gmail.com,Bootstrapped,Low,Delhi
+1072,Arjun Nair,FinTech,53431,670257,27,6,arjunnair1072@gmail.com,Pre-Seed,Low,Hyderabad
+1073,Priya Gupta,SaaS,75865,2097081,45,3,priyagupta1073@gmail.com,Series B,Low,Delhi
+1074,Sai Mehta,HealthTech,199600,4009901,23,28,saimehta1074@gmail.com,Venture Capital,High,Delhi
+1075,Pooja Sharma,AI,313004,1938392,48,21,poojasharma1075@gmail.com,Series B,Low,Mumbai
+1076,Vihaan Singh,AI,86264,1919023,4,16,vihaansingh1076@gmail.com,Seed,Low,Mumbai
+1077,Aarav Verma,E-Commerce,230969,4602606,29,28,aaravverma1077@gmail.com,Seed,Low,Ahmedabad
+1078,Vivaan Singh,SaaS,76835,2573901,29,25,vivaansingh1078@gmail.com,Bootstrapped,Medium,Pune
+1079,Sneha Nair,AI,150609,2351214,34,3,snehanair1079@gmail.com,Venture Capital,High,Mumbai
+1080,Ananya Mehta,AI,90501,4574381,19,10,ananyamehta1080@gmail.com,Series C,Medium,Delhi
+1081,Sai Singh,CleanTech,261359,1789413,19,20,saisingh1081@gmail.com,Series C,High,Pune
+1082,Ishaan Mehta,AI,437091,1300637,34,15,ishaanmehta1082@gmail.com,Pre-Seed,Medium,Mumbai
+1083,Kavya Nair,CleanTech,183951,3474739,29,4,kavyanair1083@gmail.com,Series B,Medium,Bangalore
+1084,Arjun Mehta,FinTech,97878,734049,36,2,arjunmehta1084@gmail.com,Series A,Medium,Delhi
+1085,Aarav Verma,E-Commerce,245256,4849535,23,3,aaravverma1085@gmail.com,Series C,Medium,Kolkata
+1086,Sneha Kapoor,SaaS,61029,3468403,37,2,snehakapoor1086@gmail.com,Series A,High,Chennai
+1087,Vivaan Kapoor,FinTech,138729,2794776,50,1,vivaankapoor1087@gmail.com,Pre-Seed,Medium,Delhi
+1088,Reyansh Gupta,CleanTech,253821,815468,8,1,reyanshgupta1088@gmail.com,Pre-Seed,Medium,Pune
+1089,Priya Sharma,SaaS,210248,4841580,24,25,priyasharma1089@gmail.com,Series C,Medium,Ahmedabad
+1090,Diya Patel,HealthTech,470188,3175199,28,10,diyapatel1090@gmail.com,Series C,Low,Delhi
+1091,Vihaan Gupta,SaaS,240202,2031788,20,18,vihaangupta1091@gmail.com,Pre-Seed,Medium,Ahmedabad
+1092,Sneha Gupta,E-Commerce,389563,619669,35,12,snehagupta1092@gmail.com,Series A,Medium,Ahmedabad
+1093,Aarav Iyer,HealthTech,207227,4199563,46,27,aaraviyer1093@gmail.com,Bootstrapped,Low,Bangalore
+1094,Sneha Nair,E-Commerce,241399,1215588,37,9,snehanair1094@gmail.com,Bootstrapped,High,Mumbai
+1095,Aisha Nair,HealthTech,400592,1065727,36,27,aishanair1095@gmail.com,Bootstrapped,Medium,Chennai
+1096,Reyansh Kapoor,FinTech,106952,2091842,50,10,reyanshkapoor1096@gmail.com,Series C,High,Delhi
+1097,Diya Patel,AI,457757,4762103,49,30,diyapatel1097@gmail.com,Pre-Seed,High,Delhi
+1098,Diya Verma,SaaS,183257,1250324,44,2,diyaverma1098@gmail.com,Series B,Medium,Mumbai
+1099,Riya Iyer,CleanTech,93597,4483345,12,17,riyaiyer1099@gmail.com,Bootstrapped,Low,Mumbai
+1100,Priya Iyer,SaaS,231830,4488656,6,20,priyaiyer1100@gmail.com,Seed,Low,Chennai
+1101,Sneha Mehta,HealthTech,97682,1098372,43,5,snehamehta1101@gmail.com,Series A,Low,Kolkata
+1102,Aarav Patel,FinTech,216662,1203202,19,13,aaravpatel1102@gmail.com,Pre-Seed,High,Chennai
+1103,Arjun Sharma,E-Commerce,88150,3342462,4,24,arjunsharma1103@gmail.com,Venture Capital,Medium,Kolkata
+1104,Arjun Iyer,Agritech,131846,2603366,37,20,arjuniyer1104@gmail.com,Series B,Medium,Ahmedabad
+1105,Pooja Gupta,CleanTech,453622,3231070,14,23,poojagupta1105@gmail.com,Series B,High,Chennai
+1106,Aditya Reddy,AI,74367,1844536,7,24,adityareddy1106@gmail.com,Bootstrapped,Medium,Ahmedabad
+1107,Aarav Verma,HealthTech,215266,4521975,8,2,aaravverma1107@gmail.com,Bootstrapped,Medium,Hyderabad
+1108,Rohan Sharma,SaaS,436190,2764913,7,22,rohansharma1108@gmail.com,Venture Capital,High,Ahmedabad
+1109,Kavya Patel,Agritech,93568,3481683,7,7,kavyapatel1109@gmail.com,Bootstrapped,Low,Pune
+1110,Neha Mehta,HealthTech,414777,3523017,13,8,nehamehta1110@gmail.com,Seed,High,Hyderabad
+1111,Kavya Reddy,E-Commerce,413891,1435073,15,8,kavyareddy1111@gmail.com,Series A,Medium,Pune
+1112,Riya Kapoor,CleanTech,425738,4768862,2,4,riyakapoor1112@gmail.com,Series B,Medium,Mumbai
+1113,Sai Mehta,FinTech,232356,2430085,47,18,saimehta1113@gmail.com,Bootstrapped,Medium,Pune
+1114,Riya Singh,Agritech,54284,4962091,8,21,riyasingh1114@gmail.com,Series A,High,Bangalore
+1115,Riya Nair,SaaS,448562,687446,15,22,riyanair1115@gmail.com,Pre-Seed,Low,Mumbai
+1116,Aditya Gupta,SaaS,449342,3977392,44,25,adityagupta1116@gmail.com,Pre-Seed,Medium,Hyderabad
+1117,Priya Verma,AI,254161,4901113,34,23,priyaverma1117@gmail.com,Venture Capital,Medium,Delhi
+1118,Kavya Kapoor,SaaS,133972,1700575,12,21,kavyakapoor1118@gmail.com,Series C,Medium,Delhi
+1119,Vihaan Nair,Agritech,356853,4615914,18,22,vihaannair1119@gmail.com,Seed,Low,Ahmedabad
+1120,Sai Mehta,EdTech,313866,2292123,49,18,saimehta1120@gmail.com,Venture Capital,High,Chennai
+1121,Aisha Iyer,CleanTech,294028,2289367,24,3,aishaiyer1121@gmail.com,Bootstrapped,High,Pune
+1122,Pooja Verma,SaaS,196885,2717697,39,6,poojaverma1122@gmail.com,Seed,Medium,Ahmedabad
+1123,Meera Patel,HealthTech,450146,4897318,16,30,meerapatel1123@gmail.com,Series C,Low,Pune
+1124,Sai Iyer,Agritech,98630,3557067,35,23,saiiyer1124@gmail.com,Seed,Low,Kolkata
+1125,Vihaan Patel,AI,150795,3403770,20,2,vihaanpatel1125@gmail.com,Pre-Seed,Low,Kolkata
+1126,Aisha Iyer,SaaS,436379,1162638,19,28,aishaiyer1126@gmail.com,Venture Capital,Medium,Ahmedabad
+1127,Pooja Singh,CleanTech,460974,643386,14,10,poojasingh1127@gmail.com,Seed,Low,Chennai
+1128,Aarav Nair,SaaS,129813,1865293,25,19,aaravnair1128@gmail.com,Venture Capital,Low,Chennai
+1129,Meera Mehta,HealthTech,258931,3496156,22,15,meeramehta1129@gmail.com,Series C,Medium,Kolkata
+1130,Sai Patel,AI,243534,1241999,37,9,saipatel1130@gmail.com,Series B,High,Ahmedabad
+1131,Sai Gupta,Agritech,106322,779172,44,19,saigupta1131@gmail.com,Venture Capital,High,Kolkata
+1132,Riya Iyer,HealthTech,162675,3108044,33,4,riyaiyer1132@gmail.com,Seed,Low,Mumbai
+1133,Meera Mehta,CleanTech,434554,3712596,23,8,meeramehta1133@gmail.com,Seed,High,Bangalore
+1134,Vivaan Singh,Agritech,170517,2413877,14,7,vivaansingh1134@gmail.com,Series C,Medium,Kolkata
+1135,Aisha Singh,FinTech,121644,2435631,10,27,aishasingh1135@gmail.com,Seed,Low,Kolkata
+1136,Arjun Iyer,Agritech,347161,1756570,25,7,arjuniyer1136@gmail.com,Venture Capital,Medium,Mumbai
+1137,Rohan Kapoor,FinTech,441862,2200089,13,22,rohankapoor1137@gmail.com,Seed,Medium,Bangalore
+1138,Pooja Gupta,FinTech,273457,2273313,47,14,poojagupta1138@gmail.com,Bootstrapped,Low,Kolkata
+1139,Ishaan Kapoor,Agritech,82229,2292850,37,28,ishaankapoor1139@gmail.com,Venture Capital,High,Hyderabad
+1140,Sneha Singh,SaaS,308034,2696919,43,19,snehasingh1140@gmail.com,Series C,Medium,Bangalore
+1141,Riya Sharma,FinTech,148474,2036866,17,19,riyasharma1141@gmail.com,Series A,High,Pune
+1142,Rohan Patel,AI,424671,3850462,8,11,rohanpatel1142@gmail.com,Pre-Seed,Medium,Mumbai
+1143,Vivaan Kapoor,SaaS,362426,1148274,13,23,vivaankapoor1143@gmail.com,Pre-Seed,High,Ahmedabad
+1144,Kavya Patel,E-Commerce,412377,1813688,38,29,kavyapatel1144@gmail.com,Venture Capital,Low,Kolkata
+1145,Meera Nair,AI,137892,879357,20,27,meeranair1145@gmail.com,Series A,Low,Bangalore
+1146,Neha Iyer,AI,484937,1683348,26,12,nehaiyer1146@gmail.com,Series A,High,Delhi
+1147,Aarav Mehta,E-Commerce,222109,4709504,3,29,aaravmehta1147@gmail.com,Series B,Medium,Kolkata
+1148,Diya Iyer,HealthTech,409628,1208226,35,28,diyaiyer1148@gmail.com,Series C,High,Hyderabad
+1149,Aisha Mehta,SaaS,57191,2519884,23,6,aishamehta1149@gmail.com,Seed,High,Bangalore
+1150,Priya Iyer,HealthTech,339205,1404095,26,30,priyaiyer1150@gmail.com,Pre-Seed,Low,Hyderabad
+1151,Aarav Patel,E-Commerce,115576,3216836,4,16,aaravpatel1151@gmail.com,Seed,Low,Kolkata
+1152,Sai Verma,HealthTech,342997,2383922,32,30,saiverma1152@gmail.com,Seed,High,Mumbai
+1153,Pooja Iyer,HealthTech,152843,843791,7,26,poojaiyer1153@gmail.com,Venture Capital,Medium,Pune
+1154,Aisha Verma,EdTech,54654,3470863,38,10,aishaverma1154@gmail.com,Seed,Medium,Pune
+1155,Pooja Singh,FinTech,254327,2511363,15,15,poojasingh1155@gmail.com,Series B,High,Hyderabad
+1156,Sai Iyer,E-Commerce,253194,926138,42,11,saiiyer1156@gmail.com,Bootstrapped,Low,Mumbai
+1157,Sai Nair,FinTech,278312,1202506,45,11,sainair1157@gmail.com,Bootstrapped,High,Hyderabad
+1158,Sai Gupta,Agritech,401205,3339598,48,14,saigupta1158@gmail.com,Venture Capital,Medium,Bangalore
+1159,Arjun Mehta,CleanTech,483742,2021999,26,1,arjunmehta1159@gmail.com,Pre-Seed,High,Kolkata
+1160,Reyansh Verma,AI,101862,2760257,44,15,reyanshverma1160@gmail.com,Seed,High,Hyderabad
+1161,Neha Nair,Agritech,157232,2445326,31,30,nehanair1161@gmail.com,Pre-Seed,Low,Mumbai
+1162,Aisha Kapoor,EdTech,437781,3541417,50,13,aishakapoor1162@gmail.com,Pre-Seed,Medium,Kolkata
+1163,Aisha Kapoor,AI,249050,2754097,24,14,aishakapoor1163@gmail.com,Seed,High,Ahmedabad
+1164,Sai Sharma,SaaS,335963,3666859,9,20,saisharma1164@gmail.com,Seed,Medium,Delhi
+1165,Vihaan Kapoor,EdTech,254642,1888705,36,27,vihaankapoor1165@gmail.com,Series A,High,Kolkata
+1166,Arjun Patel,Agritech,163910,823152,9,19,arjunpatel1166@gmail.com,Bootstrapped,High,Hyderabad
+1167,Aarav Reddy,CleanTech,433999,3568869,46,3,aaravreddy1167@gmail.com,Series C,High,Hyderabad
+1168,Sneha Gupta,Agritech,430958,3863939,27,10,snehagupta1168@gmail.com,Seed,Medium,Hyderabad
+1169,Meera Sharma,EdTech,340045,4793995,4,19,meerasharma1169@gmail.com,Bootstrapped,Low,Chennai
+1170,Pooja Iyer,SaaS,342092,3060919,33,19,poojaiyer1170@gmail.com,Series C,Medium,Hyderabad
+1171,Vihaan Singh,SaaS,347912,1510774,18,15,vihaansingh1171@gmail.com,Seed,High,Kolkata
+1172,Rohan Iyer,FinTech,213889,1639723,34,26,rohaniyer1172@gmail.com,Series B,Medium,Ahmedabad
+1173,Aisha Gupta,CleanTech,118525,1023708,49,5,aishagupta1173@gmail.com,Pre-Seed,High,Pune
+1174,Krishna Mehta,SaaS,398330,3141285,21,7,krishnamehta1174@gmail.com,Venture Capital,Medium,Kolkata
+1175,Kavya Patel,FinTech,74716,2320938,4,5,kavyapatel1175@gmail.com,Seed,Medium,Kolkata
+1176,Krishna Verma,AI,141422,3441803,44,13,krishnaverma1176@gmail.com,Venture Capital,Low,Chennai
+1177,Rohan Patel,SaaS,146734,3545791,23,26,rohanpatel1177@gmail.com,Venture Capital,Medium,Delhi
+1178,Ishaan Gupta,SaaS,395595,3304367,19,4,ishaangupta1178@gmail.com,Bootstrapped,Low,Hyderabad
+1179,Ishaan Kapoor,Agritech,332114,2862862,14,26,ishaankapoor1179@gmail.com,Series C,Low,Pune
+1180,Ananya Sharma,SaaS,432136,4627026,5,24,ananyasharma1180@gmail.com,Pre-Seed,High,Kolkata
+1181,Krishna Reddy,CleanTech,360864,1429902,40,26,krishnareddy1181@gmail.com,Pre-Seed,Medium,Hyderabad
+1182,Riya Verma,EdTech,59650,1567026,45,5,riyaverma1182@gmail.com,Venture Capital,Low,Delhi
+1183,Diya Iyer,EdTech,171095,1920044,28,2,diyaiyer1183@gmail.com,Series C,High,Mumbai
+1184,Priya Kapoor,Agritech,451445,4344155,45,14,priyakapoor1184@gmail.com,Pre-Seed,Medium,Pune
+1185,Vihaan Patel,AI,394205,4539747,48,8,vihaanpatel1185@gmail.com,Series C,High,Mumbai
+1186,Diya Singh,Agritech,362540,4028516,8,20,diyasingh1186@gmail.com,Pre-Seed,High,Pune
+1187,Ananya Sharma,HealthTech,301214,2721375,22,14,ananyasharma1187@gmail.com,Series C,Medium,Pune
+1188,Diya Nair,AI,129840,2357532,18,29,diyanair1188@gmail.com,Venture Capital,Medium,Bangalore
+1189,Vivaan Mehta,FinTech,129034,1892619,45,16,vivaanmehta1189@gmail.com,Series A,Medium,Pune
+1190,Riya Reddy,EdTech,482109,4222293,11,18,riyareddy1190@gmail.com,Seed,High,Pune
+1191,Reyansh Reddy,Agritech,89384,3614524,26,21,reyanshreddy1191@gmail.com,Series B,Low,Bangalore
+1192,Diya Nair,Agritech,481849,1328334,28,14,diyanair1192@gmail.com,Venture Capital,High,Chennai
+1193,Ananya Sharma,AI,85637,3749667,37,2,ananyasharma1193@gmail.com,Bootstrapped,Low,Mumbai
+1194,Neha Patel,SaaS,251062,1384198,22,15,nehapatel1194@gmail.com,Bootstrapped,Medium,Pune
+1195,Sneha Singh,EdTech,219183,3818900,11,14,snehasingh1195@gmail.com,Series B,High,Delhi
+1196,Meera Iyer,EdTech,436421,3577113,40,30,meeraiyer1196@gmail.com,Bootstrapped,Low,Pune
+1197,Meera Verma,FinTech,327554,1196584,2,14,meeraverma1197@gmail.com,Seed,High,Chennai
+1198,Arjun Iyer,E-Commerce,67914,2825386,31,29,arjuniyer1198@gmail.com,Series C,Medium,Bangalore
+1199,Aarav Gupta,HealthTech,124629,3114499,9,8,aaravgupta1199@gmail.com,Seed,Low,Kolkata
+1200,Sai Reddy,EdTech,151481,4803244,2,4,saireddy1200@gmail.com,Bootstrapped,High,Delhi
+1201,Diya Singh,CleanTech,205496,3554344,2,26,diyasingh1201@gmail.com,Venture Capital,Low,Chennai
+1202,Rohan Mehta,EdTech,156044,3030627,31,26,rohanmehta1202@gmail.com,Series B,Low,Hyderabad
+1203,Priya Singh,FinTech,88186,1637159,50,27,priyasingh1203@gmail.com,Venture Capital,Medium,Bangalore
+1204,Aditya Mehta,E-Commerce,193172,4479067,43,10,adityamehta1204@gmail.com,Venture Capital,High,Hyderabad
+1205,Aisha Gupta,FinTech,390596,4844205,4,12,aishagupta1205@gmail.com,Pre-Seed,Low,Kolkata
+1206,Reyansh Gupta,E-Commerce,365457,4834163,34,2,reyanshgupta1206@gmail.com,Series C,Medium,Hyderabad
+1207,Reyansh Iyer,SaaS,329958,4246197,42,15,reyanshiyer1207@gmail.com,Seed,High,Chennai
+1208,Neha Sharma,EdTech,103326,4891508,28,10,nehasharma1208@gmail.com,Bootstrapped,Low,Kolkata
+1209,Ananya Kapoor,EdTech,297697,4988135,25,9,ananyakapoor1209@gmail.com,Series B,Medium,Bangalore
+1210,Aisha Sharma,Agritech,111646,4523639,3,29,aishasharma1210@gmail.com,Series C,Low,Pune
+1211,Riya Kapoor,HealthTech,373638,2476199,24,19,riyakapoor1211@gmail.com,Pre-Seed,High,Hyderabad
+1212,Ishaan Sharma,SaaS,82999,1255633,33,22,ishaansharma1212@gmail.com,Series A,Medium,Delhi
+1213,Meera Verma,Agritech,226708,4530814,21,1,meeraverma1213@gmail.com,Venture Capital,Low,Mumbai
+1214,Rohan Sharma,E-Commerce,235721,1927464,49,17,rohansharma1214@gmail.com,Series B,High,Bangalore
+1215,Pooja Nair,CleanTech,171646,2650559,24,26,poojanair1215@gmail.com,Bootstrapped,High,Hyderabad
+1216,Diya Verma,EdTech,391147,3717376,47,14,diyaverma1216@gmail.com,Series A,Low,Delhi
+1217,Vivaan Gupta,SaaS,494866,1396592,6,21,vivaangupta1217@gmail.com,Bootstrapped,Low,Pune
+1218,Priya Patel,HealthTech,460548,3157735,3,23,priyapatel1218@gmail.com,Venture Capital,High,Delhi
+1219,Diya Kapoor,HealthTech,423561,4763446,7,1,diyakapoor1219@gmail.com,Pre-Seed,Medium,Hyderabad
+1220,Priya Kapoor,FinTech,74810,4387201,32,11,priyakapoor1220@gmail.com,Series C,Medium,Hyderabad
+1221,Pooja Iyer,Agritech,210332,4647145,33,21,poojaiyer1221@gmail.com,Venture Capital,Low,Kolkata
+1222,Diya Reddy,FinTech,252656,3234121,7,4,diyareddy1222@gmail.com,Bootstrapped,Medium,Pune
+1223,Ananya Singh,HealthTech,473255,2372680,2,8,ananyasingh1223@gmail.com,Pre-Seed,Medium,Pune
+1224,Sneha Sharma,CleanTech,94815,1505716,8,1,snehasharma1224@gmail.com,Venture Capital,Medium,Mumbai
+1225,Pooja Verma,CleanTech,110125,2958302,28,20,poojaverma1225@gmail.com,Venture Capital,High,Delhi
+1226,Riya Reddy,E-Commerce,397565,1270202,30,26,riyareddy1226@gmail.com,Pre-Seed,Low,Pune
+1227,Riya Nair,CleanTech,129140,2554801,11,16,riyanair1227@gmail.com,Series C,High,Ahmedabad
+1228,Krishna Reddy,SaaS,184794,1831155,22,3,krishnareddy1228@gmail.com,Seed,Medium,Bangalore
+1229,Ishaan Gupta,HealthTech,94407,3801350,3,21,ishaangupta1229@gmail.com,Bootstrapped,Medium,Mumbai
+1230,Sai Mehta,EdTech,215467,3338926,38,27,saimehta1230@gmail.com,Seed,Medium,Kolkata
+1231,Krishna Nair,HealthTech,459296,1750401,35,18,krishnanair1231@gmail.com,Venture Capital,Medium,Mumbai
+1232,Krishna Verma,HealthTech,383024,754020,43,19,krishnaverma1232@gmail.com,Series A,Low,Kolkata
+1233,Diya Mehta,CleanTech,266255,4606155,8,14,diyamehta1233@gmail.com,Series A,Low,Ahmedabad
+1234,Sai Gupta,AI,458277,3134473,49,18,saigupta1234@gmail.com,Venture Capital,Low,Bangalore
+1235,Sai Nair,CleanTech,159314,1115263,23,1,sainair1235@gmail.com,Series C,Low,Pune
+1236,Ishaan Gupta,HealthTech,344806,2896001,27,26,ishaangupta1236@gmail.com,Series A,Low,Delhi
+1237,Pooja Kapoor,EdTech,104851,2786589,29,10,poojakapoor1237@gmail.com,Series A,Low,Kolkata
+1238,Neha Reddy,SaaS,357949,4237264,36,26,nehareddy1238@gmail.com,Bootstrapped,Low,Delhi
+1239,Aarav Kapoor,FinTech,153199,2330618,28,30,aaravkapoor1239@gmail.com,Seed,Medium,Chennai
+1240,Reyansh Patel,EdTech,296307,3838929,46,6,reyanshpatel1240@gmail.com,Series B,High,Ahmedabad
+1241,Vivaan Patel,EdTech,333293,2412910,7,23,vivaanpatel1241@gmail.com,Series C,High,Hyderabad
+1242,Rohan Patel,EdTech,481509,2081036,21,20,rohanpatel1242@gmail.com,Series B,Low,Ahmedabad
+1243,Rohan Reddy,E-Commerce,259139,1282297,15,20,rohanreddy1243@gmail.com,Pre-Seed,Low,Bangalore
+1244,Vivaan Verma,CleanTech,408036,2379308,13,10,vivaanverma1244@gmail.com,Series B,Medium,Hyderabad
+1245,Vihaan Verma,FinTech,256021,2696395,36,19,vihaanverma1245@gmail.com,Bootstrapped,Medium,Kolkata
+1246,Vihaan Iyer,CleanTech,328182,1729501,23,22,vihaaniyer1246@gmail.com,Series B,Medium,Mumbai
+1247,Meera Iyer,SaaS,467207,2847686,24,28,meeraiyer1247@gmail.com,Pre-Seed,Low,Delhi
+1248,Diya Gupta,EdTech,420828,860925,32,26,diyagupta1248@gmail.com,Pre-Seed,High,Delhi
+1249,Vivaan Kapoor,SaaS,438146,2419883,15,6,vivaankapoor1249@gmail.com,Venture Capital,Medium,Delhi
+1250,Neha Patel,FinTech,203466,4991309,42,12,nehapatel1250@gmail.com,Seed,High,Pune
+1251,Priya Gupta,EdTech,482715,2737770,22,4,priyagupta1251@gmail.com,Venture Capital,Low,Bangalore
+1252,Aarav Gupta,SaaS,74872,4813808,28,11,aaravgupta1252@gmail.com,Venture Capital,Low,Mumbai
+1253,Riya Iyer,SaaS,282214,3499634,18,30,riyaiyer1253@gmail.com,Pre-Seed,High,Ahmedabad
+1254,Riya Nair,FinTech,319073,1211823,26,17,riyanair1254@gmail.com,Seed,High,Chennai
+1255,Rohan Iyer,HealthTech,437956,4880993,2,6,rohaniyer1255@gmail.com,Series B,Medium,Hyderabad
+1256,Vihaan Sharma,E-Commerce,488690,1843910,38,5,vihaansharma1256@gmail.com,Series C,Medium,Hyderabad
+1257,Kavya Nair,EdTech,183749,612627,36,25,kavyanair1257@gmail.com,Venture Capital,High,Pune
+1258,Meera Sharma,E-Commerce,251153,2610958,3,23,meerasharma1258@gmail.com,Series A,High,Pune
+1259,Arjun Reddy,SaaS,328639,1476345,29,13,arjunreddy1259@gmail.com,Bootstrapped,Medium,Mumbai
+1260,Pooja Iyer,AI,92755,1516170,41,2,poojaiyer1260@gmail.com,Venture Capital,Medium,Hyderabad
+1261,Vihaan Singh,SaaS,82893,1229676,8,10,vihaansingh1261@gmail.com,Series B,Low,Mumbai
+1262,Meera Patel,CleanTech,95469,832353,11,30,meerapatel1262@gmail.com,Seed,Medium,Pune
+1263,Vivaan Patel,EdTech,54880,2312678,13,20,vivaanpatel1263@gmail.com,Series C,Low,Kolkata
+1264,Neha Verma,CleanTech,201085,2014989,37,17,nehaverma1264@gmail.com,Bootstrapped,High,Ahmedabad
+1265,Ananya Mehta,SaaS,318692,3713688,26,11,ananyamehta1265@gmail.com,Series B,Low,Bangalore
+1266,Kavya Sharma,Agritech,427823,1088295,42,14,kavyasharma1266@gmail.com,Venture Capital,Medium,Chennai
+1267,Pooja Gupta,FinTech,478368,3416554,50,29,poojagupta1267@gmail.com,Series B,Low,Kolkata
+1268,Rohan Patel,AI,224719,2241042,13,19,rohanpatel1268@gmail.com,Venture Capital,Low,Bangalore
+1269,Vivaan Verma,CleanTech,343123,3407266,18,8,vivaanverma1269@gmail.com,Series B,Medium,Pune
+1270,Ishaan Iyer,E-Commerce,213610,3507970,41,18,ishaaniyer1270@gmail.com,Venture Capital,Medium,Delhi
+1271,Aarav Verma,E-Commerce,192902,3379413,15,8,aaravverma1271@gmail.com,Series C,High,Kolkata
+1272,Reyansh Reddy,CleanTech,439763,1706586,18,23,reyanshreddy1272@gmail.com,Series A,High,Hyderabad
+1273,Krishna Nair,Agritech,315996,1267910,21,6,krishnanair1273@gmail.com,Seed,Low,Hyderabad
+1274,Arjun Sharma,SaaS,243150,890253,4,5,arjunsharma1274@gmail.com,Bootstrapped,High,Bangalore
+1275,Pooja Mehta,HealthTech,467948,1845186,36,1,poojamehta1275@gmail.com,Pre-Seed,Medium,Delhi
+1276,Vihaan Reddy,Agritech,69865,2595340,18,13,vihaanreddy1276@gmail.com,Seed,Low,Kolkata
+1277,Sai Mehta,AI,163627,4172194,17,3,saimehta1277@gmail.com,Series A,Medium,Mumbai
+1278,Arjun Gupta,CleanTech,471828,851772,31,28,arjungupta1278@gmail.com,Bootstrapped,Low,Kolkata
+1279,Krishna Patel,SaaS,395596,2877836,26,6,krishnapatel1279@gmail.com,Venture Capital,Low,Hyderabad
+1280,Priya Reddy,CleanTech,412924,4354336,48,7,priyareddy1280@gmail.com,Seed,High,Chennai
+1281,Riya Singh,HealthTech,407551,2737776,17,3,riyasingh1281@gmail.com,Pre-Seed,Low,Hyderabad
+1282,Vivaan Patel,CleanTech,162036,1727559,15,2,vivaanpatel1282@gmail.com,Bootstrapped,Medium,Ahmedabad
+1283,Neha Verma,CleanTech,165156,4081009,25,25,nehaverma1283@gmail.com,Series B,Medium,Bangalore
+1284,Neha Gupta,Agritech,285009,2626317,29,9,nehagupta1284@gmail.com,Seed,High,Mumbai
+1285,Aditya Reddy,E-Commerce,443304,1056590,31,10,adityareddy1285@gmail.com,Venture Capital,Low,Mumbai
+1286,Aditya Gupta,E-Commerce,187779,833452,29,26,adityagupta1286@gmail.com,Seed,Low,Ahmedabad
+1287,Priya Mehta,HealthTech,300196,2947102,10,21,priyamehta1287@gmail.com,Series C,Low,Ahmedabad
+1288,Sneha Mehta,FinTech,493756,1407236,24,8,snehamehta1288@gmail.com,Series B,Low,Pune
+1289,Arjun Nair,Agritech,220396,837183,12,16,arjunnair1289@gmail.com,Series B,High,Ahmedabad
+1290,Priya Nair,FinTech,143712,2837294,38,3,priyanair1290@gmail.com,Seed,Low,Bangalore
+1291,Sneha Mehta,CleanTech,478837,4183185,20,29,snehamehta1291@gmail.com,Pre-Seed,High,Bangalore
+1292,Ishaan Sharma,SaaS,342635,929378,5,24,ishaansharma1292@gmail.com,Seed,High,Delhi
+1293,Arjun Kapoor,FinTech,196943,855919,39,2,arjunkapoor1293@gmail.com,Series A,High,Kolkata
+1294,Sai Gupta,E-Commerce,147021,2748243,15,6,saigupta1294@gmail.com,Series A,Medium,Mumbai
+1295,Meera Patel,HealthTech,448801,769107,6,30,meerapatel1295@gmail.com,Bootstrapped,High,Mumbai
+1296,Krishna Mehta,AI,288653,3829640,15,7,krishnamehta1296@gmail.com,Pre-Seed,High,Bangalore
+1297,Sneha Reddy,FinTech,87596,3386476,27,2,snehareddy1297@gmail.com,Series C,High,Mumbai
+1298,Ishaan Sharma,AI,451503,3918054,47,16,ishaansharma1298@gmail.com,Venture Capital,High,Bangalore
+1299,Aisha Patel,SaaS,83262,3003438,31,6,aishapatel1299@gmail.com,Seed,Medium,Ahmedabad
+1300,Diya Patel,EdTech,478663,2749393,3,26,diyapatel1300@gmail.com,Seed,Medium,Ahmedabad
+1301,Sai Singh,EdTech,76977,3859708,7,12,saisingh1301@gmail.com,Series B,High,Hyderabad
+1302,Neha Singh,HealthTech,282970,2183882,25,6,nehasingh1302@gmail.com,Seed,High,Pune
+1303,Ishaan Iyer,E-Commerce,247622,4884606,20,24,ishaaniyer1303@gmail.com,Seed,High,Chennai
+1304,Rohan Kapoor,SaaS,273214,2123190,32,9,rohankapoor1304@gmail.com,Seed,Medium,Pune
+1305,Kavya Kapoor,Agritech,85418,3015549,42,16,kavyakapoor1305@gmail.com,Venture Capital,Medium,Ahmedabad
+1306,Krishna Singh,AI,200937,2339262,26,30,krishnasingh1306@gmail.com,Seed,Medium,Mumbai
+1307,Sneha Mehta,AI,461166,2239389,20,5,snehamehta1307@gmail.com,Series C,Medium,Hyderabad
+1308,Arjun Sharma,CleanTech,377566,4541448,7,10,arjunsharma1308@gmail.com,Pre-Seed,Medium,Ahmedabad
+1309,Ananya Singh,EdTech,206453,612454,38,11,ananyasingh1309@gmail.com,Series A,High,Ahmedabad
+1310,Diya Reddy,CleanTech,143850,3397376,17,9,diyareddy1310@gmail.com,Seed,Medium,Hyderabad
+1311,Pooja Kapoor,SaaS,356519,3364464,35,11,poojakapoor1311@gmail.com,Series C,Low,Chennai
+1312,Aarav Patel,EdTech,436386,3108792,48,26,aaravpatel1312@gmail.com,Series A,Low,Ahmedabad
+1313,Kavya Singh,HealthTech,467099,2860884,33,12,kavyasingh1313@gmail.com,Seed,Medium,Pune
+1314,Diya Reddy,SaaS,364970,1420173,6,19,diyareddy1314@gmail.com,Series C,Medium,Chennai
+1315,Neha Reddy,CleanTech,151370,4376853,23,16,nehareddy1315@gmail.com,Venture Capital,Low,Kolkata
+1316,Sneha Iyer,SaaS,231193,2132141,40,15,snehaiyer1316@gmail.com,Pre-Seed,Medium,Chennai
+1317,Aditya Gupta,SaaS,249424,1130069,33,16,adityagupta1317@gmail.com,Bootstrapped,High,Delhi
+1318,Aditya Iyer,SaaS,109257,1194168,35,4,adityaiyer1318@gmail.com,Series B,High,Mumbai
+1319,Sai Reddy,E-Commerce,488655,4467332,39,4,saireddy1319@gmail.com,Venture Capital,Medium,Delhi
+1320,Sai Reddy,HealthTech,90018,4815528,4,11,saireddy1320@gmail.com,Bootstrapped,Low,Hyderabad
+1321,Vihaan Iyer,CleanTech,468091,625316,19,17,vihaaniyer1321@gmail.com,Series A,High,Bangalore
+1322,Vivaan Gupta,FinTech,99135,4303977,9,4,vivaangupta1322@gmail.com,Seed,High,Mumbai
+1323,Meera Nair,E-Commerce,222897,4033143,31,13,meeranair1323@gmail.com,Series A,High,Chennai
+1324,Reyansh Kapoor,CleanTech,283393,2583500,27,22,reyanshkapoor1324@gmail.com,Series A,High,Pune
+1325,Diya Iyer,Agritech,325864,2066701,31,10,diyaiyer1325@gmail.com,Pre-Seed,High,Pune
+1326,Diya Mehta,E-Commerce,300242,4407211,47,18,diyamehta1326@gmail.com,Seed,High,Mumbai
+1327,Aisha Iyer,CleanTech,381744,2772097,11,21,aishaiyer1327@gmail.com,Seed,Low,Pune
+1328,Vihaan Kapoor,CleanTech,234822,1257325,6,10,vihaankapoor1328@gmail.com,Pre-Seed,Medium,Pune
+1329,Ananya Patel,AI,484670,2182919,47,12,ananyapatel1329@gmail.com,Seed,Medium,Kolkata
+1330,Meera Gupta,EdTech,447366,1573612,29,4,meeragupta1330@gmail.com,Series C,High,Ahmedabad
+1331,Ananya Nair,E-Commerce,370482,4031178,19,11,ananyanair1331@gmail.com,Venture Capital,Medium,Mumbai
+1332,Aisha Nair,EdTech,400355,1540097,20,30,aishanair1332@gmail.com,Series A,High,Chennai
+1333,Ishaan Mehta,E-Commerce,133050,3138991,7,25,ishaanmehta1333@gmail.com,Bootstrapped,Low,Pune
+1334,Priya Sharma,AI,465420,1448843,39,18,priyasharma1334@gmail.com,Seed,Medium,Ahmedabad
+1335,Vihaan Mehta,FinTech,393923,1992417,49,5,vihaanmehta1335@gmail.com,Series B,Low,Chennai
+1336,Vivaan Singh,EdTech,73689,2190758,47,2,vivaansingh1336@gmail.com,Series A,High,Chennai
+1337,Kavya Verma,SaaS,241346,2403432,3,28,kavyaverma1337@gmail.com,Pre-Seed,Low,Pune
+1338,Sai Iyer,Agritech,294923,2971845,16,18,saiiyer1338@gmail.com,Pre-Seed,High,Delhi
+1339,Krishna Sharma,HealthTech,132002,750201,47,12,krishnasharma1339@gmail.com,Seed,Medium,Bangalore
+1340,Sai Iyer,EdTech,221535,4158565,41,8,saiiyer1340@gmail.com,Bootstrapped,Medium,Delhi
+1341,Riya Sharma,EdTech,303115,1855564,33,13,riyasharma1341@gmail.com,Venture Capital,Low,Bangalore
+1342,Sneha Mehta,EdTech,495661,4865803,50,3,snehamehta1342@gmail.com,Bootstrapped,Low,Bangalore
+1343,Diya Iyer,AI,81668,3933352,49,19,diyaiyer1343@gmail.com,Pre-Seed,High,Chennai
+1344,Pooja Reddy,SaaS,442221,4985513,14,7,poojareddy1344@gmail.com,Bootstrapped,Low,Hyderabad
+1345,Riya Patel,CleanTech,434399,2721563,28,10,riyapatel1345@gmail.com,Series B,Medium,Hyderabad
+1346,Arjun Nair,E-Commerce,189376,840409,48,15,arjunnair1346@gmail.com,Bootstrapped,Medium,Mumbai
+1347,Ishaan Gupta,E-Commerce,172490,848564,8,23,ishaangupta1347@gmail.com,Series C,Low,Chennai
+1348,Pooja Patel,CleanTech,381489,3349264,27,28,poojapatel1348@gmail.com,Pre-Seed,Medium,Hyderabad
+1349,Krishna Reddy,HealthTech,415442,4048423,13,30,krishnareddy1349@gmail.com,Venture Capital,Low,Bangalore
+1350,Arjun Kapoor,SaaS,239228,4354987,35,10,arjunkapoor1350@gmail.com,Pre-Seed,Medium,Bangalore
+1351,Meera Sharma,EdTech,79196,857835,23,20,meerasharma1351@gmail.com,Bootstrapped,Medium,Chennai
+1352,Reyansh Gupta,E-Commerce,335171,836296,29,27,reyanshgupta1352@gmail.com,Series B,High,Hyderabad
+1353,Aditya Sharma,FinTech,449723,2774626,4,22,adityasharma1353@gmail.com,Bootstrapped,Medium,Chennai
+1354,Aisha Sharma,EdTech,406088,3488433,2,29,aishasharma1354@gmail.com,Series A,High,Bangalore
+1355,Aisha Singh,HealthTech,259849,808510,45,10,aishasingh1355@gmail.com,Series B,Low,Chennai
+1356,Rohan Verma,E-Commerce,469398,913003,33,10,rohanverma1356@gmail.com,Seed,Medium,Chennai
+1357,Riya Kapoor,HealthTech,232479,4386429,4,5,riyakapoor1357@gmail.com,Series B,High,Chennai
+1358,Reyansh Iyer,SaaS,68317,3393336,19,23,reyanshiyer1358@gmail.com,Seed,Low,Mumbai
+1359,Aditya Verma,EdTech,132486,787141,6,7,adityaverma1359@gmail.com,Series B,Low,Bangalore
+1360,Kavya Gupta,HealthTech,239976,1366086,6,25,kavyagupta1360@gmail.com,Series B,Low,Delhi
+1361,Ananya Verma,CleanTech,357901,4650165,13,9,ananyaverma1361@gmail.com,Seed,Medium,Delhi
+1362,Aarav Sharma,HealthTech,360501,1552136,26,9,aaravsharma1362@gmail.com,Bootstrapped,Medium,Hyderabad
+1363,Priya Reddy,AI,98510,826077,35,22,priyareddy1363@gmail.com,Pre-Seed,Medium,Delhi
+1364,Aditya Mehta,E-Commerce,386126,4457035,41,3,adityamehta1364@gmail.com,Pre-Seed,Low,Mumbai
+1365,Pooja Reddy,HealthTech,452324,2740220,7,11,poojareddy1365@gmail.com,Venture Capital,High,Pune
+1366,Aditya Nair,Agritech,393705,1339570,42,12,adityanair1366@gmail.com,Bootstrapped,Low,Kolkata
+1367,Priya Reddy,SaaS,320524,2150999,23,21,priyareddy1367@gmail.com,Pre-Seed,Low,Kolkata
+1368,Reyansh Sharma,HealthTech,182034,2466031,4,22,reyanshsharma1368@gmail.com,Seed,High,Pune
+1369,Riya Nair,FinTech,207481,3300363,16,2,riyanair1369@gmail.com,Seed,High,Kolkata
+1370,Reyansh Patel,HealthTech,168139,2022580,30,9,reyanshpatel1370@gmail.com,Series B,Low,Delhi
+1371,Arjun Patel,SaaS,70738,4093043,37,18,arjunpatel1371@gmail.com,Venture Capital,Low,Chennai
+1372,Aarav Verma,E-Commerce,137585,1300237,39,15,aaravverma1372@gmail.com,Series C,Low,Pune
+1373,Priya Nair,Agritech,75867,922426,28,24,priyanair1373@gmail.com,Series B,Low,Chennai
+1374,Meera Sharma,AI,482683,3994207,7,4,meerasharma1374@gmail.com,Pre-Seed,Medium,Delhi
+1375,Krishna Gupta,SaaS,244000,2761437,40,3,krishnagupta1375@gmail.com,Series C,High,Ahmedabad
+1376,Sai Verma,HealthTech,382062,1290630,31,12,saiverma1376@gmail.com,Series C,Medium,Chennai
+1377,Rohan Gupta,CleanTech,79534,2777037,49,25,rohangupta1377@gmail.com,Pre-Seed,High,Hyderabad
+1378,Diya Singh,SaaS,376609,2670518,50,25,diyasingh1378@gmail.com,Venture Capital,Medium,Mumbai
+1379,Ishaan Verma,E-Commerce,392004,829597,7,29,ishaanverma1379@gmail.com,Pre-Seed,Low,Hyderabad
+1380,Ananya Verma,HealthTech,443584,2492996,30,16,ananyaverma1380@gmail.com,Seed,High,Mumbai
+1381,Ishaan Singh,E-Commerce,373015,4215616,23,27,ishaansingh1381@gmail.com,Series C,Low,Hyderabad
+1382,Priya Verma,SaaS,325516,2290184,26,18,priyaverma1382@gmail.com,Series C,Low,Bangalore
+1383,Diya Iyer,FinTech,357526,4576260,27,7,diyaiyer1383@gmail.com,Series C,Medium,Delhi
+1384,Arjun Kapoor,SaaS,226500,2933694,44,12,arjunkapoor1384@gmail.com,Series B,Medium,Chennai
+1385,Sneha Patel,HealthTech,277342,4612023,33,10,snehapatel1385@gmail.com,Series C,Medium,Pune
+1386,Kavya Kapoor,SaaS,342466,1673250,17,14,kavyakapoor1386@gmail.com,Pre-Seed,Low,Hyderabad
+1387,Krishna Nair,Agritech,305690,4627943,36,10,krishnanair1387@gmail.com,Series A,High,Ahmedabad
+1388,Sai Nair,CleanTech,456830,647784,31,21,sainair1388@gmail.com,Bootstrapped,High,Mumbai
+1389,Aisha Patel,FinTech,339581,3141001,19,27,aishapatel1389@gmail.com,Series A,Medium,Pune
+1390,Diya Gupta,EdTech,266876,1420950,19,5,diyagupta1390@gmail.com,Pre-Seed,Low,Pune
+1391,Ishaan Verma,CleanTech,401974,1647711,3,12,ishaanverma1391@gmail.com,Seed,Low,Bangalore
+1392,Krishna Iyer,AI,333090,2046673,22,28,krishnaiyer1392@gmail.com,Series C,High,Mumbai
+1393,Kavya Reddy,EdTech,301638,3723483,37,3,kavyareddy1393@gmail.com,Seed,Low,Kolkata
+1394,Sai Nair,HealthTech,353777,1194475,50,13,sainair1394@gmail.com,Series B,Medium,Delhi
+1395,Diya Verma,FinTech,110557,4359729,36,23,diyaverma1395@gmail.com,Venture Capital,Medium,Chennai
+1396,Ishaan Gupta,Agritech,59133,4800946,50,15,ishaangupta1396@gmail.com,Bootstrapped,Medium,Delhi
+1397,Kavya Sharma,EdTech,462894,4993961,9,24,kavyasharma1397@gmail.com,Series A,Medium,Mumbai
+1398,Rohan Patel,FinTech,101808,3187943,49,30,rohanpatel1398@gmail.com,Series B,Medium,Delhi
+1399,Reyansh Gupta,EdTech,199272,982920,33,1,reyanshgupta1399@gmail.com,Bootstrapped,Low,Pune
+1400,Kavya Patel,CleanTech,93442,3799853,8,20,kavyapatel1400@gmail.com,Bootstrapped,Low,Pune
+1401,Sai Kapoor,EdTech,177378,3590467,9,22,saikapoor1401@gmail.com,Pre-Seed,Low,Ahmedabad
+1402,Ananya Sharma,EdTech,377985,1100358,17,2,ananyasharma1402@gmail.com,Seed,Medium,Kolkata
+1403,Arjun Mehta,E-Commerce,300503,1649018,9,27,arjunmehta1403@gmail.com,Series C,High,Kolkata
+1404,Aisha Iyer,SaaS,54719,4592044,49,28,aishaiyer1404@gmail.com,Series B,Low,Hyderabad
+1405,Neha Patel,SaaS,97418,2482527,22,10,nehapatel1405@gmail.com,Series C,Medium,Delhi
+1406,Aisha Nair,HealthTech,171515,1564698,7,24,aishanair1406@gmail.com,Series C,Medium,Bangalore
+1407,Arjun Singh,AI,69291,3862252,27,30,arjunsingh1407@gmail.com,Series B,Medium,Ahmedabad
+1408,Ishaan Verma,AI,113005,4882523,8,10,ishaanverma1408@gmail.com,Venture Capital,Medium,Kolkata
+1409,Krishna Patel,AI,262506,2137860,31,7,krishnapatel1409@gmail.com,Venture Capital,High,Delhi
+1410,Diya Mehta,EdTech,351108,2421876,45,25,diyamehta1410@gmail.com,Pre-Seed,High,Chennai
+1411,Aisha Kapoor,AI,232670,2867130,7,16,aishakapoor1411@gmail.com,Series B,Low,Chennai
+1412,Aditya Nair,HealthTech,433566,1518625,49,23,adityanair1412@gmail.com,Series C,High,Kolkata
+1413,Aisha Nair,CleanTech,128301,3281922,28,11,aishanair1413@gmail.com,Series B,Low,Pune
+1414,Aarav Kapoor,HealthTech,328570,1218720,48,26,aaravkapoor1414@gmail.com,Bootstrapped,High,Mumbai
+1415,Vihaan Kapoor,Agritech,158495,2170412,13,30,vihaankapoor1415@gmail.com,Series A,High,Pune
+1416,Diya Verma,SaaS,306623,727403,4,7,diyaverma1416@gmail.com,Venture Capital,Low,Mumbai
+1417,Neha Iyer,EdTech,402482,4206637,32,23,nehaiyer1417@gmail.com,Pre-Seed,High,Mumbai
+1418,Rohan Iyer,E-Commerce,100358,1761667,50,27,rohaniyer1418@gmail.com,Series A,High,Kolkata
+1419,Arjun Reddy,EdTech,254414,3153018,45,28,arjunreddy1419@gmail.com,Series A,Medium,Kolkata
+1420,Reyansh Singh,HealthTech,227969,4094340,10,23,reyanshsingh1420@gmail.com,Series A,Medium,Hyderabad
+1421,Sneha Nair,EdTech,165810,2636965,44,16,snehanair1421@gmail.com,Series C,Low,Hyderabad
+1422,Aditya Nair,FinTech,451562,1188294,7,3,adityanair1422@gmail.com,Seed,Medium,Bangalore
+1423,Priya Kapoor,AI,117840,819465,36,7,priyakapoor1423@gmail.com,Series C,Medium,Delhi
+1424,Aisha Iyer,HealthTech,412405,4004694,41,19,aishaiyer1424@gmail.com,Bootstrapped,Medium,Pune
+1425,Aditya Kapoor,EdTech,232335,3693825,47,16,adityakapoor1425@gmail.com,Pre-Seed,Low,Pune
+1426,Priya Mehta,E-Commerce,480890,658442,44,12,priyamehta1426@gmail.com,Bootstrapped,High,Pune
+1427,Ananya Sharma,CleanTech,477612,2399187,39,28,ananyasharma1427@gmail.com,Bootstrapped,Low,Delhi
+1428,Kavya Verma,CleanTech,186659,1732354,6,8,kavyaverma1428@gmail.com,Seed,Low,Ahmedabad
+1429,Neha Sharma,EdTech,390803,2846817,49,23,nehasharma1429@gmail.com,Venture Capital,High,Kolkata
+1430,Sneha Singh,FinTech,332893,3284764,43,8,snehasingh1430@gmail.com,Seed,Low,Chennai
+1431,Ishaan Mehta,E-Commerce,148421,3580987,43,22,ishaanmehta1431@gmail.com,Series C,Medium,Kolkata
+1432,Aditya Iyer,HealthTech,323408,1725816,37,21,adityaiyer1432@gmail.com,Venture Capital,Medium,Hyderabad
+1433,Diya Gupta,SaaS,156941,2199529,30,28,diyagupta1433@gmail.com,Bootstrapped,High,Delhi
+1434,Vivaan Gupta,CleanTech,400522,4372895,21,1,vivaangupta1434@gmail.com,Series B,Medium,Mumbai
+1435,Aarav Kapoor,AI,224737,4699945,44,22,aaravkapoor1435@gmail.com,Pre-Seed,Medium,Hyderabad
+1436,Meera Mehta,CleanTech,129807,944391,49,10,meeramehta1436@gmail.com,Bootstrapped,Low,Ahmedabad
+1437,Rohan Kapoor,CleanTech,117289,1860272,34,22,rohankapoor1437@gmail.com,Venture Capital,High,Mumbai
+1438,Kavya Mehta,AI,393599,4114717,36,29,kavyamehta1438@gmail.com,Series A,Low,Chennai
+1439,Kavya Gupta,Agritech,72916,1316373,11,4,kavyagupta1439@gmail.com,Seed,High,Hyderabad
+1440,Ishaan Reddy,SaaS,434470,4986434,14,30,ishaanreddy1440@gmail.com,Series B,Low,Bangalore
+1441,Neha Patel,SaaS,392836,1095640,21,21,nehapatel1441@gmail.com,Series B,High,Hyderabad
+1442,Aditya Iyer,EdTech,218900,3831194,48,19,adityaiyer1442@gmail.com,Series A,High,Mumbai
+1443,Rohan Iyer,AI,452033,1445997,38,25,rohaniyer1443@gmail.com,Venture Capital,Low,Ahmedabad
+1444,Aisha Singh,FinTech,106305,2485199,39,16,aishasingh1444@gmail.com,Venture Capital,Medium,Chennai
+1445,Neha Sharma,CleanTech,486109,4062232,32,25,nehasharma1445@gmail.com,Bootstrapped,Medium,Mumbai
+1446,Krishna Patel,EdTech,225773,2881826,39,11,krishnapatel1446@gmail.com,Series B,High,Mumbai
+1447,Vivaan Gupta,EdTech,257616,4419360,22,25,vivaangupta1447@gmail.com,Seed,High,Delhi
+1448,Vivaan Gupta,HealthTech,219234,4172025,45,19,vivaangupta1448@gmail.com,Seed,High,Chennai
+1449,Aditya Verma,SaaS,59986,4022382,16,30,adityaverma1449@gmail.com,Bootstrapped,Low,Chennai
+1450,Reyansh Mehta,FinTech,115760,1400978,19,30,reyanshmehta1450@gmail.com,Series B,Low,Kolkata
+1451,Neha Patel,AI,76968,2997921,42,16,nehapatel1451@gmail.com,Seed,Medium,Ahmedabad
+1452,Riya Iyer,SaaS,329711,4080271,26,1,riyaiyer1452@gmail.com,Series B,High,Chennai
+1453,Neha Patel,CleanTech,398774,1414692,17,29,nehapatel1453@gmail.com,Venture Capital,Medium,Delhi
+1454,Vihaan Mehta,E-Commerce,335681,4087894,24,8,vihaanmehta1454@gmail.com,Bootstrapped,Low,Chennai
+1455,Riya Kapoor,AI,222601,2295747,33,11,riyakapoor1455@gmail.com,Venture Capital,Low,Chennai
+1456,Sai Mehta,CleanTech,200372,2472283,30,20,saimehta1456@gmail.com,Series B,Low,Hyderabad
+1457,Sneha Patel,EdTech,120933,4677749,12,15,snehapatel1457@gmail.com,Seed,Low,Mumbai
+1458,Pooja Singh,SaaS,177675,4905985,47,23,poojasingh1458@gmail.com,Series C,High,Chennai
+1459,Priya Iyer,AI,250028,2416472,50,29,priyaiyer1459@gmail.com,Bootstrapped,High,Chennai
+1460,Priya Nair,AI,184659,1197376,2,28,priyanair1460@gmail.com,Seed,Low,Chennai
+1461,Vivaan Singh,Agritech,493925,2150702,26,20,vivaansingh1461@gmail.com,Series C,High,Mumbai
+1462,Riya Kapoor,FinTech,324796,2888040,2,5,riyakapoor1462@gmail.com,Seed,Medium,Mumbai
+1463,Priya Verma,EdTech,99330,3965950,26,20,priyaverma1463@gmail.com,Series C,Medium,Chennai
+1464,Reyansh Verma,CleanTech,165366,1901742,21,6,reyanshverma1464@gmail.com,Series C,Low,Ahmedabad
+1465,Priya Patel,EdTech,293548,3770712,36,23,priyapatel1465@gmail.com,Pre-Seed,High,Ahmedabad
+1466,Ananya Patel,E-Commerce,409978,2966299,34,20,ananyapatel1466@gmail.com,Series C,Low,Chennai
+1467,Meera Gupta,HealthTech,119894,1768529,7,21,meeragupta1467@gmail.com,Bootstrapped,Low,Pune
+1468,Priya Sharma,AI,374725,2148720,29,1,priyasharma1468@gmail.com,Bootstrapped,Low,Bangalore
+1469,Meera Nair,Agritech,123993,4563088,16,30,meeranair1469@gmail.com,Venture Capital,High,Bangalore
+1470,Pooja Mehta,AI,338244,4334412,50,22,poojamehta1470@gmail.com,Bootstrapped,Medium,Delhi
+1471,Reyansh Patel,Agritech,248541,4245151,47,24,reyanshpatel1471@gmail.com,Series B,Medium,Chennai
+1472,Ishaan Mehta,EdTech,69274,4651230,43,1,ishaanmehta1472@gmail.com,Pre-Seed,Medium,Mumbai
+1473,Aditya Iyer,CleanTech,107408,4672184,13,11,adityaiyer1473@gmail.com,Series B,Medium,Chennai
+1474,Vihaan Nair,FinTech,147530,2523116,48,28,vihaannair1474@gmail.com,Series C,Medium,Delhi
+1475,Pooja Verma,AI,498506,3986212,4,8,poojaverma1475@gmail.com,Series C,High,Kolkata
+1476,Meera Sharma,SaaS,425831,1287406,42,1,meerasharma1476@gmail.com,Venture Capital,Medium,Pune
+1477,Aarav Patel,AI,104662,3999544,21,7,aaravpatel1477@gmail.com,Series A,Medium,Chennai
+1478,Aditya Reddy,AI,450670,3817084,30,8,adityareddy1478@gmail.com,Series B,Low,Delhi
+1479,Aditya Reddy,HealthTech,214817,3234143,45,7,adityareddy1479@gmail.com,Venture Capital,High,Bangalore
+1480,Rohan Patel,E-Commerce,158386,2553121,27,25,rohanpatel1480@gmail.com,Seed,High,Kolkata
+1481,Rohan Patel,AI,268627,935755,13,21,rohanpatel1481@gmail.com,Pre-Seed,Low,Chennai
+1482,Rohan Iyer,EdTech,204788,1367304,22,29,rohaniyer1482@gmail.com,Series B,High,Kolkata
+1483,Priya Reddy,Agritech,173266,3960596,28,3,priyareddy1483@gmail.com,Series C,High,Pune
+1484,Pooja Reddy,CleanTech,332326,2103065,35,17,poojareddy1484@gmail.com,Series C,Medium,Pune
+1485,Vihaan Iyer,HealthTech,86314,3170534,3,28,vihaaniyer1485@gmail.com,Seed,Medium,Pune
+1486,Arjun Sharma,SaaS,130479,2643394,14,22,arjunsharma1486@gmail.com,Series C,High,Pune
+1487,Arjun Patel,EdTech,141165,4087043,26,27,arjunpatel1487@gmail.com,Series A,High,Bangalore
+1488,Krishna Nair,FinTech,400388,1889539,41,2,krishnanair1488@gmail.com,Series B,High,Mumbai
+1489,Krishna Iyer,E-Commerce,222830,4895357,36,21,krishnaiyer1489@gmail.com,Series B,Low,Hyderabad
+1490,Arjun Sharma,Agritech,331337,2069008,28,1,arjunsharma1490@gmail.com,Seed,Low,Pune
+1491,Kavya Kapoor,Agritech,463267,3247822,24,21,kavyakapoor1491@gmail.com,Series A,Medium,Bangalore
+1492,Aisha Patel,Agritech,356540,3816998,20,19,aishapatel1492@gmail.com,Bootstrapped,Medium,Mumbai
+1493,Aditya Gupta,FinTech,426084,4973356,30,12,adityagupta1493@gmail.com,Bootstrapped,Medium,Ahmedabad
+1494,Ishaan Singh,SaaS,464539,2009710,4,9,ishaansingh1494@gmail.com,Venture Capital,Medium,Kolkata
+1495,Pooja Reddy,SaaS,453706,3689247,14,10,poojareddy1495@gmail.com,Pre-Seed,Low,Chennai
+1496,Pooja Iyer,AI,148579,3118128,38,28,poojaiyer1496@gmail.com,Seed,Low,Mumbai
+1497,Aisha Patel,HealthTech,212639,2548679,10,13,aishapatel1497@gmail.com,Pre-Seed,High,Kolkata
+1498,Riya Nair,Agritech,178869,2400271,16,7,riyanair1498@gmail.com,Series B,Low,Mumbai
+1499,Reyansh Sharma,HealthTech,236031,2720339,2,27,reyanshsharma1499@gmail.com,Seed,Low,Pune
+1500,Meera Gupta,SaaS,334180,1640097,49,15,meeragupta1500@gmail.com,Seed,Low,Delhi
+1501,Reyansh Mehta,CleanTech,191581,957568,17,8,reyanshmehta1501@gmail.com,Bootstrapped,Low,Chennai
+1502,Diya Verma,EdTech,433534,1049016,13,3,diyaverma1502@gmail.com,Series B,Low,Kolkata
+1503,Aisha Singh,HealthTech,165677,1786410,41,20,aishasingh1503@gmail.com,Venture Capital,Low,Pune
+1504,Arjun Reddy,Agritech,309693,1986805,44,3,arjunreddy1504@gmail.com,Series B,Low,Kolkata
+1505,Rohan Kapoor,E-Commerce,225933,3678466,31,3,rohankapoor1505@gmail.com,Series C,Low,Pune
+1506,Pooja Nair,CleanTech,141419,4131331,18,5,poojanair1506@gmail.com,Venture Capital,Medium,Hyderabad
+1507,Krishna Sharma,E-Commerce,452068,2347860,8,3,krishnasharma1507@gmail.com,Series A,Low,Delhi
+1508,Aditya Verma,CleanTech,411136,4656610,28,27,adityaverma1508@gmail.com,Pre-Seed,High,Bangalore
+1509,Vihaan Nair,FinTech,320629,4103277,28,1,vihaannair1509@gmail.com,Venture Capital,Medium,Chennai
+1510,Arjun Patel,SaaS,98858,1241329,26,15,arjunpatel1510@gmail.com,Series A,Low,Bangalore
+1511,Krishna Reddy,AI,91138,4883404,9,23,krishnareddy1511@gmail.com,Seed,High,Chennai
+1512,Kavya Reddy,HealthTech,253037,672377,18,25,kavyareddy1512@gmail.com,Bootstrapped,Low,Bangalore
+1513,Kavya Iyer,Agritech,280306,2078879,47,5,kavyaiyer1513@gmail.com,Venture Capital,High,Hyderabad
+1514,Neha Kapoor,AI,136469,4717374,49,30,nehakapoor1514@gmail.com,Seed,Medium,Kolkata
+1515,Kavya Mehta,EdTech,279276,1416159,32,19,kavyamehta1515@gmail.com,Pre-Seed,Medium,Pune
+1516,Sai Singh,CleanTech,446209,618201,46,27,saisingh1516@gmail.com,Series A,Medium,Bangalore
+1517,Reyansh Kapoor,Agritech,231274,1976045,30,30,reyanshkapoor1517@gmail.com,Seed,Low,Chennai
+1518,Aisha Gupta,EdTech,188944,1018425,23,28,aishagupta1518@gmail.com,Seed,Low,Kolkata
+1519,Ishaan Mehta,Agritech,410934,2641214,18,14,ishaanmehta1519@gmail.com,Series A,Low,Ahmedabad
+1520,Sai Patel,EdTech,322587,2467174,45,5,saipatel1520@gmail.com,Seed,Low,Chennai
+1521,Sneha Reddy,EdTech,487038,3774500,30,21,snehareddy1521@gmail.com,Bootstrapped,Low,Chennai
+1522,Vivaan Singh,AI,396794,1742357,16,12,vivaansingh1522@gmail.com,Seed,Low,Ahmedabad
+1523,Pooja Reddy,AI,442060,3560940,11,21,poojareddy1523@gmail.com,Pre-Seed,High,Delhi
+1524,Riya Patel,CleanTech,455673,2420885,42,7,riyapatel1524@gmail.com,Series B,Low,Mumbai
+1525,Arjun Reddy,E-Commerce,372389,1937176,41,14,arjunreddy1525@gmail.com,Series B,High,Delhi
+1526,Pooja Verma,SaaS,168637,3167224,43,13,poojaverma1526@gmail.com,Series A,High,Chennai
+1527,Aditya Iyer,SaaS,294127,2555709,11,20,adityaiyer1527@gmail.com,Series B,Medium,Ahmedabad
+1528,Ishaan Nair,EdTech,284521,4613639,19,24,ishaannair1528@gmail.com,Bootstrapped,High,Mumbai
+1529,Sai Iyer,EdTech,228150,2122080,22,22,saiiyer1529@gmail.com,Series B,Medium,Pune
+1530,Krishna Verma,FinTech,345398,1715290,14,1,krishnaverma1530@gmail.com,Venture Capital,Low,Bangalore
+1531,Diya Singh,CleanTech,166217,736767,13,24,diyasingh1531@gmail.com,Series C,High,Bangalore
+1532,Sai Verma,E-Commerce,435486,2300470,43,5,saiverma1532@gmail.com,Series C,High,Pune
+1533,Aisha Patel,HealthTech,407423,2888924,37,29,aishapatel1533@gmail.com,Venture Capital,High,Kolkata
+1534,Vivaan Gupta,CleanTech,213030,4067619,34,24,vivaangupta1534@gmail.com,Seed,Medium,Bangalore
+1535,Sai Verma,SaaS,475268,4721555,32,23,saiverma1535@gmail.com,Venture Capital,Low,Bangalore
+1536,Reyansh Gupta,Agritech,401432,4874816,47,14,reyanshgupta1536@gmail.com,Pre-Seed,High,Ahmedabad
+1537,Reyansh Kapoor,EdTech,120490,3036174,48,4,reyanshkapoor1537@gmail.com,Venture Capital,Medium,Kolkata
+1538,Vihaan Verma,Agritech,376895,1821650,24,7,vihaanverma1538@gmail.com,Pre-Seed,Medium,Bangalore
+1539,Pooja Singh,HealthTech,118332,4028373,44,27,poojasingh1539@gmail.com,Pre-Seed,Low,Ahmedabad
+1540,Ishaan Patel,HealthTech,309848,1114970,33,29,ishaanpatel1540@gmail.com,Series C,High,Pune
+1541,Aditya Verma,AI,139372,4064183,42,1,adityaverma1541@gmail.com,Series C,Medium,Hyderabad
+1542,Diya Sharma,EdTech,228972,4162686,15,23,diyasharma1542@gmail.com,Seed,Medium,Mumbai
+1543,Aisha Verma,E-Commerce,407877,4787336,45,4,aishaverma1543@gmail.com,Pre-Seed,Medium,Kolkata
+1544,Sneha Patel,AI,288906,4538391,48,28,snehapatel1544@gmail.com,Bootstrapped,High,Kolkata
+1545,Meera Verma,AI,413274,2775080,5,1,meeraverma1545@gmail.com,Pre-Seed,High,Kolkata
+1546,Pooja Verma,SaaS,75818,3134547,31,11,poojaverma1546@gmail.com,Series C,Low,Delhi
+1547,Ishaan Iyer,Agritech,409719,3134748,12,28,ishaaniyer1547@gmail.com,Series A,Medium,Bangalore
+1548,Pooja Nair,FinTech,335180,1181830,34,11,poojanair1548@gmail.com,Series A,Medium,Kolkata
+1549,Kavya Patel,SaaS,174163,1436627,34,28,kavyapatel1549@gmail.com,Series A,Medium,Bangalore
+1550,Ananya Nair,SaaS,194515,4753786,10,11,ananyanair1550@gmail.com,Series B,Low,Mumbai
+1551,Diya Patel,Agritech,164386,4725532,5,17,diyapatel1551@gmail.com,Venture Capital,Low,Ahmedabad
+1552,Aisha Kapoor,AI,243078,4534952,13,9,aishakapoor1552@gmail.com,Pre-Seed,Low,Mumbai
+1553,Rohan Singh,FinTech,122843,1034973,31,26,rohansingh1553@gmail.com,Venture Capital,Low,Bangalore
+1554,Meera Gupta,CleanTech,356049,3742682,50,17,meeragupta1554@gmail.com,Seed,High,Chennai
+1555,Aditya Iyer,HealthTech,356834,3901426,37,25,adityaiyer1555@gmail.com,Seed,Medium,Kolkata
+1556,Priya Mehta,EdTech,308256,1496632,43,22,priyamehta1556@gmail.com,Series B,Low,Pune
+1557,Aarav Patel,SaaS,183189,3478143,48,27,aaravpatel1557@gmail.com,Series C,High,Mumbai
+1558,Ananya Kapoor,SaaS,156414,2601399,16,5,ananyakapoor1558@gmail.com,Venture Capital,Medium,Mumbai
+1559,Krishna Kapoor,E-Commerce,234683,4239103,21,28,krishnakapoor1559@gmail.com,Series C,Low,Hyderabad
+1560,Sneha Verma,SaaS,171902,2783690,2,24,snehaverma1560@gmail.com,Series A,Medium,Mumbai
+1561,Meera Nair,E-Commerce,180244,2756939,26,2,meeranair1561@gmail.com,Venture Capital,Medium,Pune
+1562,Ananya Kapoor,HealthTech,74073,4331015,41,12,ananyakapoor1562@gmail.com,Series C,High,Kolkata
+1563,Arjun Verma,E-Commerce,131718,3624923,16,30,arjunverma1563@gmail.com,Pre-Seed,Low,Hyderabad
+1564,Meera Gupta,CleanTech,277724,776126,31,28,meeragupta1564@gmail.com,Series C,Low,Delhi
+1565,Aisha Reddy,HealthTech,76757,1280889,15,15,aishareddy1565@gmail.com,Venture Capital,Medium,Hyderabad
+1566,Ishaan Singh,HealthTech,370452,3249715,2,14,ishaansingh1566@gmail.com,Series C,High,Delhi
+1567,Vivaan Reddy,SaaS,395847,1212745,42,1,vivaanreddy1567@gmail.com,Series A,Medium,Kolkata
+1568,Ananya Kapoor,AI,173675,3640229,20,7,ananyakapoor1568@gmail.com,Series B,High,Bangalore
+1569,Neha Nair,E-Commerce,175957,1851862,25,17,nehanair1569@gmail.com,Seed,High,Mumbai
+1570,Kavya Patel,CleanTech,183036,942388,3,2,kavyapatel1570@gmail.com,Bootstrapped,High,Pune
+1571,Meera Kapoor,FinTech,457597,674955,16,28,meerakapoor1571@gmail.com,Series A,Medium,Ahmedabad
+1572,Pooja Sharma,AI,145898,1742960,39,2,poojasharma1572@gmail.com,Seed,High,Ahmedabad
+1573,Vivaan Patel,HealthTech,477513,4852576,29,11,vivaanpatel1573@gmail.com,Venture Capital,High,Bangalore
+1574,Sai Mehta,E-Commerce,68673,2283472,26,23,saimehta1574@gmail.com,Series A,Low,Mumbai
+1575,Kavya Verma,Agritech,344069,3485967,9,7,kavyaverma1575@gmail.com,Seed,Medium,Pune
+1576,Vivaan Verma,SaaS,312575,1315032,47,11,vivaanverma1576@gmail.com,Series A,Low,Bangalore
+1577,Krishna Sharma,HealthTech,436378,2503651,20,4,krishnasharma1577@gmail.com,Bootstrapped,High,Chennai
+1578,Pooja Gupta,AI,297570,3265999,14,8,poojagupta1578@gmail.com,Seed,Low,Bangalore
+1579,Meera Patel,HealthTech,337024,3209646,8,30,meerapatel1579@gmail.com,Bootstrapped,Medium,Hyderabad
+1580,Rohan Gupta,CleanTech,361085,810675,24,8,rohangupta1580@gmail.com,Series A,Medium,Hyderabad
+1581,Pooja Mehta,CleanTech,248294,4698299,21,6,poojamehta1581@gmail.com,Pre-Seed,High,Bangalore
+1582,Arjun Kapoor,E-Commerce,251082,3162095,23,20,arjunkapoor1582@gmail.com,Series B,High,Hyderabad
+1583,Rohan Iyer,SaaS,189361,3022529,43,23,rohaniyer1583@gmail.com,Series B,Medium,Chennai
+1584,Krishna Singh,EdTech,289316,3262673,46,23,krishnasingh1584@gmail.com,Pre-Seed,Medium,Bangalore
+1585,Krishna Sharma,E-Commerce,77971,3879032,12,11,krishnasharma1585@gmail.com,Seed,Medium,Delhi
+1586,Aditya Kapoor,SaaS,288818,3343550,39,10,adityakapoor1586@gmail.com,Series B,Low,Delhi
+1587,Aarav Singh,SaaS,141151,4296871,12,3,aaravsingh1587@gmail.com,Series A,Medium,Bangalore
+1588,Priya Nair,AI,358061,4594241,48,21,priyanair1588@gmail.com,Series B,High,Pune
+1589,Aarav Kapoor,FinTech,221967,1760925,6,15,aaravkapoor1589@gmail.com,Series C,Medium,Mumbai
+1590,Kavya Kapoor,FinTech,496034,4836369,42,27,kavyakapoor1590@gmail.com,Venture Capital,Low,Chennai
+1591,Pooja Gupta,SaaS,286204,2969929,33,26,poojagupta1591@gmail.com,Series C,High,Bangalore
+1592,Sai Iyer,HealthTech,249650,2287154,7,9,saiiyer1592@gmail.com,Series A,Low,Bangalore
+1593,Aarav Nair,SaaS,262348,3769375,16,28,aaravnair1593@gmail.com,Series B,Medium,Delhi
+1594,Riya Mehta,EdTech,173619,1267583,46,4,riyamehta1594@gmail.com,Series A,Medium,Hyderabad
+1595,Aisha Nair,CleanTech,229645,3195479,23,13,aishanair1595@gmail.com,Series A,High,Chennai
+1596,Krishna Iyer,EdTech,365578,2398022,49,4,krishnaiyer1596@gmail.com,Seed,Medium,Mumbai
+1597,Aditya Verma,E-Commerce,237872,1957921,22,1,adityaverma1597@gmail.com,Bootstrapped,Medium,Pune
+1598,Rohan Kapoor,SaaS,245424,1060857,22,19,rohankapoor1598@gmail.com,Pre-Seed,High,Chennai
+1599,Meera Nair,Agritech,232710,3230225,11,12,meeranair1599@gmail.com,Seed,High,Mumbai
+1600,Diya Gupta,E-Commerce,105254,2412601,8,10,diyagupta1600@gmail.com,Seed,High,Ahmedabad
+1601,Vivaan Singh,FinTech,362558,1888179,47,1,vivaansingh1601@gmail.com,Venture Capital,High,Ahmedabad
+1602,Priya Nair,E-Commerce,486604,4276377,47,2,priyanair1602@gmail.com,Series A,Medium,Hyderabad
+1603,Reyansh Reddy,Agritech,112979,1473524,15,22,reyanshreddy1603@gmail.com,Seed,Medium,Ahmedabad
+1604,Sai Singh,HealthTech,387372,3051445,29,29,saisingh1604@gmail.com,Series A,Low,Bangalore
+1605,Meera Nair,EdTech,237868,1855919,24,14,meeranair1605@gmail.com,Series C,High,Hyderabad
+1606,Ishaan Iyer,EdTech,148271,2950586,9,3,ishaaniyer1606@gmail.com,Series C,Low,Delhi
+1607,Rohan Reddy,AI,402376,1954339,47,23,rohanreddy1607@gmail.com,Bootstrapped,Medium,Chennai
+1608,Kavya Mehta,Agritech,215841,3477000,7,29,kavyamehta1608@gmail.com,Series A,Low,Bangalore
+1609,Aarav Mehta,CleanTech,165898,1691151,12,26,aaravmehta1609@gmail.com,Bootstrapped,Medium,Pune
+1610,Aisha Iyer,Agritech,265096,1509941,36,2,aishaiyer1610@gmail.com,Bootstrapped,Low,Ahmedabad
+1611,Riya Reddy,EdTech,311560,4372894,36,2,riyareddy1611@gmail.com,Venture Capital,High,Ahmedabad
+1612,Sneha Gupta,HealthTech,80241,1329388,35,27,snehagupta1612@gmail.com,Seed,Medium,Chennai
+1613,Sai Nair,CleanTech,484118,3982401,35,20,sainair1613@gmail.com,Series B,High,Pune
+1614,Neha Iyer,E-Commerce,195030,1981551,22,2,nehaiyer1614@gmail.com,Venture Capital,Medium,Chennai
+1615,Aditya Gupta,HealthTech,59787,2841269,12,1,adityagupta1615@gmail.com,Series C,Medium,Kolkata
+1616,Diya Mehta,CleanTech,233945,3384250,24,2,diyamehta1616@gmail.com,Bootstrapped,High,Chennai
+1617,Rohan Singh,HealthTech,234679,1295948,8,27,rohansingh1617@gmail.com,Series A,High,Chennai
+1618,Diya Sharma,SaaS,487588,4007928,19,2,diyasharma1618@gmail.com,Pre-Seed,Low,Bangalore
+1619,Krishna Singh,SaaS,387046,1242161,31,28,krishnasingh1619@gmail.com,Series C,Medium,Kolkata
+1620,Vihaan Sharma,AI,265718,4702830,17,28,vihaansharma1620@gmail.com,Bootstrapped,High,Kolkata
+1621,Reyansh Iyer,FinTech,130827,4133259,46,29,reyanshiyer1621@gmail.com,Series C,High,Kolkata
+1622,Neha Mehta,EdTech,61892,1893484,30,9,nehamehta1622@gmail.com,Seed,Medium,Delhi
+1623,Aditya Reddy,Agritech,368989,2011458,8,24,adityareddy1623@gmail.com,Pre-Seed,Medium,Chennai
+1624,Priya Patel,CleanTech,164643,2755962,13,7,priyapatel1624@gmail.com,Bootstrapped,Medium,Hyderabad
+1625,Ishaan Patel,SaaS,58101,3276192,48,21,ishaanpatel1625@gmail.com,Series A,Low,Chennai
+1626,Vihaan Kapoor,CleanTech,330656,2238526,28,13,vihaankapoor1626@gmail.com,Series A,High,Chennai
+1627,Vivaan Gupta,EdTech,83808,652621,34,29,vivaangupta1627@gmail.com,Series B,Medium,Mumbai
+1628,Neha Singh,HealthTech,201167,3239585,29,10,nehasingh1628@gmail.com,Venture Capital,Medium,Hyderabad
+1629,Kavya Verma,HealthTech,259211,3157593,10,14,kavyaverma1629@gmail.com,Venture Capital,High,Kolkata
+1630,Meera Iyer,FinTech,152441,2916300,23,4,meeraiyer1630@gmail.com,Bootstrapped,Low,Kolkata
+1631,Ananya Mehta,FinTech,223652,3466160,27,7,ananyamehta1631@gmail.com,Pre-Seed,Medium,Ahmedabad
+1632,Kavya Reddy,HealthTech,430073,4908223,25,27,kavyareddy1632@gmail.com,Venture Capital,Low,Mumbai
+1633,Vivaan Iyer,Agritech,315382,1305143,25,5,vivaaniyer1633@gmail.com,Bootstrapped,Medium,Kolkata
+1634,Diya Reddy,AI,264551,2443954,9,26,diyareddy1634@gmail.com,Series B,Low,Delhi
+1635,Sneha Kapoor,FinTech,261123,3789007,50,29,snehakapoor1635@gmail.com,Series B,Medium,Kolkata
+1636,Reyansh Reddy,SaaS,450013,4162438,36,5,reyanshreddy1636@gmail.com,Seed,High,Hyderabad
+1637,Aarav Verma,FinTech,307437,1235984,29,8,aaravverma1637@gmail.com,Pre-Seed,Medium,Bangalore
+1638,Aarav Singh,Agritech,280507,2680504,40,3,aaravsingh1638@gmail.com,Series A,Medium,Ahmedabad
+1639,Reyansh Sharma,Agritech,136861,4825514,35,24,reyanshsharma1639@gmail.com,Pre-Seed,Medium,Delhi
+1640,Neha Verma,FinTech,55317,4409621,18,11,nehaverma1640@gmail.com,Pre-Seed,Medium,Bangalore
+1641,Vihaan Mehta,E-Commerce,163713,1716344,10,20,vihaanmehta1641@gmail.com,Series A,High,Bangalore
+1642,Pooja Singh,Agritech,436831,1431857,8,8,poojasingh1642@gmail.com,Venture Capital,High,Hyderabad
+1643,Rohan Sharma,EdTech,489749,1856902,5,14,rohansharma1643@gmail.com,Pre-Seed,Medium,Delhi
+1644,Krishna Verma,FinTech,246756,2903197,37,6,krishnaverma1644@gmail.com,Seed,Low,Chennai
+1645,Riya Sharma,FinTech,404178,1863687,6,20,riyasharma1645@gmail.com,Venture Capital,Low,Pune
+1646,Aisha Sharma,EdTech,346280,4500742,24,20,aishasharma1646@gmail.com,Bootstrapped,High,Mumbai
+1647,Sai Kapoor,FinTech,124696,1222773,16,24,saikapoor1647@gmail.com,Venture Capital,Medium,Chennai
+1648,Sai Gupta,FinTech,498947,4839383,20,20,saigupta1648@gmail.com,Bootstrapped,Medium,Ahmedabad
+1649,Aarav Gupta,EdTech,56098,1963848,5,11,aaravgupta1649@gmail.com,Series B,Medium,Delhi
+1650,Neha Singh,EdTech,245992,2128512,41,2,nehasingh1650@gmail.com,Pre-Seed,Medium,Kolkata
+1651,Sneha Sharma,FinTech,242168,1267390,5,7,snehasharma1651@gmail.com,Series C,Low,Pune
+1652,Arjun Verma,E-Commerce,383294,3426507,7,4,arjunverma1652@gmail.com,Seed,Low,Pune
+1653,Meera Verma,EdTech,307071,4034967,6,6,meeraverma1653@gmail.com,Pre-Seed,Medium,Kolkata
+1654,Vihaan Singh,SaaS,289124,3752046,33,6,vihaansingh1654@gmail.com,Seed,High,Chennai
+1655,Aditya Gupta,SaaS,374709,4236275,17,8,adityagupta1655@gmail.com,Series B,High,Chennai
+1656,Aisha Nair,HealthTech,119007,1272922,29,5,aishanair1656@gmail.com,Bootstrapped,Low,Hyderabad
+1657,Sneha Sharma,HealthTech,317134,3140910,30,7,snehasharma1657@gmail.com,Series B,High,Pune
+1658,Vihaan Reddy,SaaS,378262,2899065,24,17,vihaanreddy1658@gmail.com,Pre-Seed,Low,Delhi
+1659,Sai Iyer,Agritech,230073,1924708,12,27,saiiyer1659@gmail.com,Pre-Seed,Low,Bangalore
+1660,Meera Patel,Agritech,115524,2810867,11,16,meerapatel1660@gmail.com,Series C,Medium,Mumbai
+1661,Meera Sharma,FinTech,492893,4015101,47,2,meerasharma1661@gmail.com,Series B,Low,Hyderabad
+1662,Meera Singh,EdTech,333465,2511305,23,10,meerasingh1662@gmail.com,Series B,Medium,Pune
+1663,Rohan Reddy,HealthTech,265522,4669057,38,30,rohanreddy1663@gmail.com,Pre-Seed,Low,Mumbai
+1664,Ananya Singh,AI,340928,683978,35,25,ananyasingh1664@gmail.com,Series B,High,Pune
+1665,Aarav Mehta,EdTech,339637,2614246,40,28,aaravmehta1665@gmail.com,Series C,High,Mumbai
+1666,Sneha Verma,FinTech,448198,4300942,42,27,snehaverma1666@gmail.com,Series A,High,Mumbai
+1667,Arjun Verma,FinTech,185462,2454253,41,29,arjunverma1667@gmail.com,Series C,Low,Delhi
+1668,Ishaan Kapoor,AI,118240,1493162,18,20,ishaankapoor1668@gmail.com,Pre-Seed,Low,Delhi
+1669,Ishaan Patel,CleanTech,99153,4224257,24,2,ishaanpatel1669@gmail.com,Series A,High,Kolkata
+1670,Aditya Gupta,AI,480491,4220658,27,26,adityagupta1670@gmail.com,Venture Capital,Medium,Ahmedabad
+1671,Meera Gupta,FinTech,234950,1598937,5,14,meeragupta1671@gmail.com,Venture Capital,Low,Delhi
+1672,Meera Singh,CleanTech,444046,2667040,31,5,meerasingh1672@gmail.com,Bootstrapped,Low,Pune
+1673,Pooja Patel,EdTech,104678,2702330,29,21,poojapatel1673@gmail.com,Series A,High,Bangalore
+1674,Pooja Patel,Agritech,244895,2199727,31,7,poojapatel1674@gmail.com,Pre-Seed,Low,Bangalore
+1675,Kavya Sharma,CleanTech,95595,3325965,2,18,kavyasharma1675@gmail.com,Series C,Medium,Hyderabad
+1676,Neha Kapoor,FinTech,295355,983192,7,19,nehakapoor1676@gmail.com,Series B,Medium,Ahmedabad
+1677,Ishaan Kapoor,AI,77082,2789999,19,30,ishaankapoor1677@gmail.com,Seed,High,Bangalore
+1678,Ananya Verma,HealthTech,404294,4835053,14,12,ananyaverma1678@gmail.com,Pre-Seed,High,Kolkata
+1679,Arjun Nair,Agritech,181675,2569942,46,23,arjunnair1679@gmail.com,Venture Capital,Low,Bangalore
+1680,Sneha Verma,CleanTech,384271,886400,14,9,snehaverma1680@gmail.com,Venture Capital,High,Mumbai
+1681,Diya Kapoor,Agritech,280327,2935003,13,18,diyakapoor1681@gmail.com,Series B,Low,Kolkata
+1682,Riya Nair,Agritech,57090,862303,34,16,riyanair1682@gmail.com,Bootstrapped,High,Hyderabad
+1683,Ishaan Reddy,CleanTech,289825,3223354,17,24,ishaanreddy1683@gmail.com,Series A,High,Pune
+1684,Vihaan Kapoor,AI,454541,2751988,13,8,vihaankapoor1684@gmail.com,Pre-Seed,High,Bangalore
+1685,Meera Iyer,HealthTech,208027,2166484,19,24,meeraiyer1685@gmail.com,Series B,Low,Kolkata
+1686,Sai Kapoor,EdTech,271404,2482361,39,14,saikapoor1686@gmail.com,Venture Capital,Medium,Chennai
+1687,Priya Sharma,Agritech,131112,2971708,28,20,priyasharma1687@gmail.com,Series A,Low,Ahmedabad
+1688,Vihaan Singh,AI,105317,2506754,2,27,vihaansingh1688@gmail.com,Series C,Low,Hyderabad
+1689,Ananya Gupta,EdTech,322600,632251,40,21,ananyagupta1689@gmail.com,Series C,Medium,Bangalore
+1690,Sneha Iyer,E-Commerce,66019,4647051,2,14,snehaiyer1690@gmail.com,Series B,Low,Delhi
+1691,Sneha Singh,FinTech,224256,3457466,2,7,snehasingh1691@gmail.com,Bootstrapped,High,Bangalore
+1692,Krishna Patel,HealthTech,140827,1344023,9,22,krishnapatel1692@gmail.com,Venture Capital,Medium,Kolkata
+1693,Reyansh Kapoor,AI,52568,2519212,21,29,reyanshkapoor1693@gmail.com,Seed,Low,Delhi
+1694,Meera Sharma,AI,451227,1593093,6,29,meerasharma1694@gmail.com,Series B,Medium,Pune
+1695,Meera Nair,AI,118123,3678337,12,13,meeranair1695@gmail.com,Series A,High,Bangalore
+1696,Rohan Reddy,SaaS,71811,2809548,27,18,rohanreddy1696@gmail.com,Venture Capital,Medium,Hyderabad
+1697,Arjun Verma,EdTech,110304,3125534,35,28,arjunverma1697@gmail.com,Series B,Low,Pune
+1698,Aarav Mehta,E-Commerce,217273,3292314,39,10,aaravmehta1698@gmail.com,Series C,High,Ahmedabad
+1699,Rohan Patel,SaaS,254953,2985938,18,5,rohanpatel1699@gmail.com,Series A,Low,Mumbai
+1700,Diya Singh,E-Commerce,433549,2368566,28,21,diyasingh1700@gmail.com,Series A,High,Bangalore
+1701,Rohan Sharma,EdTech,459652,1290724,40,19,rohansharma1701@gmail.com,Series A,Low,Mumbai
+1702,Aarav Nair,CleanTech,456376,1781145,2,21,aaravnair1702@gmail.com,Venture Capital,Medium,Pune
+1703,Neha Nair,FinTech,52488,668249,39,16,nehanair1703@gmail.com,Series A,High,Delhi
+1704,Sneha Kapoor,E-Commerce,62686,2704315,17,18,snehakapoor1704@gmail.com,Pre-Seed,Medium,Ahmedabad
+1705,Priya Reddy,FinTech,187748,1241788,9,19,priyareddy1705@gmail.com,Series C,Medium,Bangalore
+1706,Meera Reddy,FinTech,319285,3926443,5,15,meerareddy1706@gmail.com,Pre-Seed,Low,Mumbai
+1707,Aditya Verma,CleanTech,285597,4823016,37,4,adityaverma1707@gmail.com,Bootstrapped,Medium,Delhi
+1708,Sneha Reddy,EdTech,234157,3277800,33,14,snehareddy1708@gmail.com,Series C,High,Bangalore
+1709,Arjun Kapoor,FinTech,166066,4567735,25,22,arjunkapoor1709@gmail.com,Series A,Low,Pune
+1710,Aisha Mehta,HealthTech,140556,1531043,39,28,aishamehta1710@gmail.com,Series A,Low,Bangalore
+1711,Neha Patel,AI,456262,1466986,50,4,nehapatel1711@gmail.com,Pre-Seed,Low,Pune
+1712,Arjun Singh,HealthTech,306676,4698378,38,6,arjunsingh1712@gmail.com,Venture Capital,High,Pune
+1713,Diya Nair,CleanTech,202401,3786167,31,17,diyanair1713@gmail.com,Series C,Medium,Kolkata
+1714,Vivaan Kapoor,E-Commerce,152372,4471432,2,24,vivaankapoor1714@gmail.com,Seed,Medium,Ahmedabad
+1715,Riya Iyer,AI,386864,4412689,22,11,riyaiyer1715@gmail.com,Series A,Low,Mumbai
+1716,Ananya Reddy,SaaS,468104,1122815,34,7,ananyareddy1716@gmail.com,Venture Capital,High,Pune
+1717,Arjun Reddy,SaaS,297070,1889866,5,6,arjunreddy1717@gmail.com,Bootstrapped,Medium,Hyderabad
+1718,Ananya Sharma,SaaS,462539,4067857,31,2,ananyasharma1718@gmail.com,Seed,Medium,Chennai
+1719,Neha Verma,HealthTech,315293,617837,23,20,nehaverma1719@gmail.com,Pre-Seed,Medium,Kolkata
+1720,Meera Verma,AI,431080,3233250,49,20,meeraverma1720@gmail.com,Seed,Low,Bangalore
+1721,Aditya Singh,Agritech,60061,3697460,35,1,adityasingh1721@gmail.com,Series A,Low,Chennai
+1722,Diya Gupta,E-Commerce,438393,4413265,33,2,diyagupta1722@gmail.com,Series C,Medium,Pune
+1723,Sai Nair,HealthTech,267305,4334500,6,30,sainair1723@gmail.com,Series A,Low,Ahmedabad
+1724,Sai Patel,E-Commerce,246532,2423636,38,9,saipatel1724@gmail.com,Series B,Medium,Hyderabad
+1725,Aarav Singh,CleanTech,317673,2575514,17,2,aaravsingh1725@gmail.com,Series B,High,Mumbai
+1726,Aarav Mehta,E-Commerce,65767,2246034,40,15,aaravmehta1726@gmail.com,Series C,Medium,Chennai
+1727,Sneha Gupta,AI,312608,2382276,25,1,snehagupta1727@gmail.com,Seed,High,Kolkata
+1728,Priya Mehta,Agritech,464239,2440477,35,13,priyamehta1728@gmail.com,Venture Capital,Medium,Chennai
+1729,Krishna Gupta,E-Commerce,415216,3359948,5,10,krishnagupta1729@gmail.com,Pre-Seed,Low,Mumbai
+1730,Kavya Singh,FinTech,466446,2844111,20,6,kavyasingh1730@gmail.com,Seed,Medium,Hyderabad
+1731,Aisha Sharma,Agritech,121505,867272,42,1,aishasharma1731@gmail.com,Series B,Low,Bangalore
+1732,Priya Sharma,E-Commerce,319421,3453905,37,9,priyasharma1732@gmail.com,Bootstrapped,High,Mumbai
+1733,Vihaan Singh,FinTech,283579,4548032,35,10,vihaansingh1733@gmail.com,Venture Capital,Low,Chennai
+1734,Sai Singh,Agritech,234618,3302809,29,21,saisingh1734@gmail.com,Series B,Medium,Pune
+1735,Ishaan Verma,AI,485798,1700516,38,29,ishaanverma1735@gmail.com,Venture Capital,High,Kolkata
+1736,Aisha Singh,E-Commerce,106682,2912713,42,23,aishasingh1736@gmail.com,Pre-Seed,Low,Mumbai
+1737,Pooja Kapoor,Agritech,400636,4977376,41,24,poojakapoor1737@gmail.com,Series A,Low,Pune
+1738,Ishaan Mehta,FinTech,400531,1353888,23,27,ishaanmehta1738@gmail.com,Bootstrapped,Low,Hyderabad
+1739,Aisha Verma,AI,440008,4478130,50,12,aishaverma1739@gmail.com,Seed,Low,Bangalore
+1740,Neha Singh,SaaS,419939,3181124,30,11,nehasingh1740@gmail.com,Series C,High,Delhi
+1741,Riya Singh,EdTech,156248,3903048,48,10,riyasingh1741@gmail.com,Series C,Medium,Chennai
+1742,Pooja Singh,HealthTech,395131,2577039,19,5,poojasingh1742@gmail.com,Venture Capital,High,Chennai
+1743,Vivaan Gupta,E-Commerce,181126,3867227,36,3,vivaangupta1743@gmail.com,Bootstrapped,Low,Ahmedabad
+1744,Arjun Sharma,EdTech,316378,3675867,35,24,arjunsharma1744@gmail.com,Bootstrapped,Low,Kolkata
+1745,Sneha Sharma,SaaS,164322,4046489,41,2,snehasharma1745@gmail.com,Seed,Low,Kolkata
+1746,Krishna Iyer,SaaS,99103,793000,13,22,krishnaiyer1746@gmail.com,Seed,Medium,Ahmedabad
+1747,Neha Singh,EdTech,75988,1168783,21,30,nehasingh1747@gmail.com,Series A,Low,Delhi
+1748,Ishaan Mehta,E-Commerce,297733,2538076,18,8,ishaanmehta1748@gmail.com,Bootstrapped,High,Chennai
+1749,Diya Iyer,E-Commerce,404570,3079135,22,13,diyaiyer1749@gmail.com,Venture Capital,Medium,Mumbai
+1750,Sai Singh,CleanTech,186363,4156067,45,15,saisingh1750@gmail.com,Series C,Medium,Pune
+1751,Vihaan Gupta,E-Commerce,409217,4064364,39,7,vihaangupta1751@gmail.com,Bootstrapped,Low,Pune
+1752,Krishna Verma,FinTech,318780,1931870,10,27,krishnaverma1752@gmail.com,Bootstrapped,Low,Pune
+1753,Meera Singh,E-Commerce,329034,1758663,43,5,meerasingh1753@gmail.com,Venture Capital,Medium,Pune
+1754,Kavya Iyer,Agritech,428501,2108806,26,9,kavyaiyer1754@gmail.com,Seed,Medium,Delhi
+1755,Arjun Mehta,FinTech,326880,1618358,31,26,arjunmehta1755@gmail.com,Venture Capital,Low,Bangalore
+1756,Diya Kapoor,Agritech,419429,4166236,15,21,diyakapoor1756@gmail.com,Series A,High,Bangalore
+1757,Aisha Kapoor,SaaS,139704,988490,11,6,aishakapoor1757@gmail.com,Seed,Low,Chennai
+1758,Aditya Sharma,FinTech,105663,1096610,43,30,adityasharma1758@gmail.com,Series A,High,Hyderabad
+1759,Rohan Gupta,EdTech,161331,2945812,48,2,rohangupta1759@gmail.com,Series C,Medium,Pune
+1760,Meera Sharma,HealthTech,118329,2763003,27,22,meerasharma1760@gmail.com,Venture Capital,High,Bangalore
+1761,Meera Kapoor,EdTech,65303,4491787,34,14,meerakapoor1761@gmail.com,Venture Capital,Low,Delhi
+1762,Ananya Gupta,FinTech,224467,2297406,16,16,ananyagupta1762@gmail.com,Seed,Medium,Chennai
+1763,Sai Gupta,FinTech,175093,1250988,32,26,saigupta1763@gmail.com,Seed,Medium,Mumbai
+1764,Vivaan Kapoor,EdTech,57825,691031,24,3,vivaankapoor1764@gmail.com,Seed,Medium,Ahmedabad
+1765,Sneha Reddy,Agritech,333635,1585373,14,28,snehareddy1765@gmail.com,Venture Capital,High,Ahmedabad
+1766,Priya Sharma,AI,469544,1320381,20,5,priyasharma1766@gmail.com,Bootstrapped,High,Mumbai
+1767,Ananya Gupta,FinTech,330379,3529387,19,6,ananyagupta1767@gmail.com,Bootstrapped,Medium,Kolkata
+1768,Aditya Nair,CleanTech,99265,1568753,32,9,adityanair1768@gmail.com,Pre-Seed,High,Mumbai
+1769,Rohan Verma,EdTech,302278,4746975,20,17,rohanverma1769@gmail.com,Series A,High,Hyderabad
+1770,Arjun Reddy,FinTech,274612,1873540,46,21,arjunreddy1770@gmail.com,Series A,Medium,Kolkata
+1771,Diya Patel,SaaS,377444,4194005,41,7,diyapatel1771@gmail.com,Seed,Medium,Delhi
+1772,Neha Nair,HealthTech,397405,934612,31,20,nehanair1772@gmail.com,Series C,High,Kolkata
+1773,Rohan Sharma,Agritech,239630,3317650,18,21,rohansharma1773@gmail.com,Bootstrapped,Medium,Chennai
+1774,Vivaan Reddy,CleanTech,352704,2763609,24,16,vivaanreddy1774@gmail.com,Pre-Seed,Medium,Chennai
+1775,Sneha Verma,EdTech,195757,3871003,12,19,snehaverma1775@gmail.com,Series C,High,Pune
+1776,Sneha Iyer,EdTech,123556,4402613,19,22,snehaiyer1776@gmail.com,Series B,Medium,Kolkata
+1777,Meera Kapoor,FinTech,182423,1509795,37,1,meerakapoor1777@gmail.com,Seed,High,Delhi
+1778,Kavya Iyer,E-Commerce,113826,3840310,45,15,kavyaiyer1778@gmail.com,Series C,Low,Bangalore
+1779,Sneha Gupta,HealthTech,417650,966460,12,14,snehagupta1779@gmail.com,Series C,Low,Chennai
+1780,Kavya Patel,SaaS,206456,1004084,49,3,kavyapatel1780@gmail.com,Series C,High,Bangalore
+1781,Vihaan Patel,FinTech,220414,3762003,13,1,vihaanpatel1781@gmail.com,Series A,High,Pune
+1782,Meera Singh,SaaS,72961,1241135,21,29,meerasingh1782@gmail.com,Series A,High,Chennai
+1783,Meera Verma,SaaS,84954,3535847,20,14,meeraverma1783@gmail.com,Pre-Seed,High,Chennai
+1784,Krishna Gupta,SaaS,110789,1949141,40,4,krishnagupta1784@gmail.com,Series B,High,Ahmedabad
+1785,Aarav Nair,E-Commerce,376215,4483389,12,19,aaravnair1785@gmail.com,Venture Capital,Medium,Kolkata
+1786,Aarav Iyer,Agritech,177223,4764597,37,22,aaraviyer1786@gmail.com,Series C,High,Pune
+1787,Aisha Iyer,E-Commerce,141921,888476,2,30,aishaiyer1787@gmail.com,Bootstrapped,High,Delhi
+1788,Meera Verma,SaaS,449050,2378784,47,28,meeraverma1788@gmail.com,Series C,Medium,Ahmedabad
+1789,Arjun Patel,Agritech,385217,1920021,21,23,arjunpatel1789@gmail.com,Venture Capital,Medium,Ahmedabad
+1790,Aditya Kapoor,EdTech,412494,1557284,9,3,adityakapoor1790@gmail.com,Seed,Medium,Delhi
+1791,Aisha Reddy,CleanTech,396138,813156,43,28,aishareddy1791@gmail.com,Seed,Low,Hyderabad
+1792,Arjun Verma,SaaS,420049,1032116,30,18,arjunverma1792@gmail.com,Venture Capital,Medium,Pune
+1793,Diya Nair,Agritech,389043,2050132,2,12,diyanair1793@gmail.com,Venture Capital,High,Chennai
+1794,Vihaan Verma,CleanTech,422187,2173079,6,4,vihaanverma1794@gmail.com,Pre-Seed,Medium,Kolkata
+1795,Arjun Gupta,EdTech,377026,817273,49,20,arjungupta1795@gmail.com,Series B,Low,Ahmedabad
+1796,Ishaan Reddy,CleanTech,257103,2283288,4,28,ishaanreddy1796@gmail.com,Bootstrapped,High,Mumbai
+1797,Aditya Kapoor,FinTech,240781,4024169,13,2,adityakapoor1797@gmail.com,Series B,Low,Ahmedabad
+1798,Arjun Sharma,E-Commerce,210380,3563087,44,5,arjunsharma1798@gmail.com,Pre-Seed,Medium,Pune
+1799,Sneha Singh,Agritech,143428,4124372,11,30,snehasingh1799@gmail.com,Bootstrapped,Low,Chennai
+1800,Ananya Patel,E-Commerce,270357,3055981,18,21,ananyapatel1800@gmail.com,Venture Capital,High,Bangalore
+1801,Ananya Nair,EdTech,206537,3281848,33,28,ananyanair1801@gmail.com,Venture Capital,High,Mumbai
+1802,Aarav Gupta,AI,499654,1122044,23,12,aaravgupta1802@gmail.com,Series A,Low,Mumbai
+1803,Kavya Patel,FinTech,405768,3270459,12,4,kavyapatel1803@gmail.com,Series A,High,Kolkata
+1804,Meera Nair,EdTech,212074,2020930,44,29,meeranair1804@gmail.com,Pre-Seed,Medium,Bangalore
+1805,Vivaan Iyer,HealthTech,109650,3273933,44,21,vivaaniyer1805@gmail.com,Series B,Low,Kolkata
+1806,Ishaan Reddy,E-Commerce,493639,1031618,35,25,ishaanreddy1806@gmail.com,Seed,High,Chennai
+1807,Sai Mehta,EdTech,232355,3720672,20,30,saimehta1807@gmail.com,Series C,High,Ahmedabad
+1808,Reyansh Verma,SaaS,172315,1864237,29,10,reyanshverma1808@gmail.com,Seed,Low,Bangalore
+1809,Priya Nair,HealthTech,323789,1480091,38,21,priyanair1809@gmail.com,Bootstrapped,Low,Hyderabad
+1810,Rohan Mehta,SaaS,430466,1572272,29,24,rohanmehta1810@gmail.com,Series C,Low,Ahmedabad
+1811,Pooja Iyer,FinTech,307176,4035006,12,12,poojaiyer1811@gmail.com,Seed,Medium,Chennai
+1812,Meera Nair,E-Commerce,469500,1628541,22,10,meeranair1812@gmail.com,Venture Capital,Low,Kolkata
+1813,Krishna Patel,FinTech,106161,4142873,7,12,krishnapatel1813@gmail.com,Series B,Medium,Hyderabad
+1814,Kavya Mehta,CleanTech,475972,4980027,27,24,kavyamehta1814@gmail.com,Seed,Low,Chennai
+1815,Krishna Iyer,SaaS,216913,1501124,39,13,krishnaiyer1815@gmail.com,Seed,Medium,Bangalore
+1816,Ishaan Gupta,FinTech,238877,3347703,22,16,ishaangupta1816@gmail.com,Venture Capital,High,Kolkata
+1817,Rohan Kapoor,Agritech,335497,652832,3,17,rohankapoor1817@gmail.com,Seed,Low,Chennai
+1818,Ananya Patel,EdTech,348170,1413670,34,15,ananyapatel1818@gmail.com,Series C,Medium,Delhi
+1819,Riya Mehta,Agritech,163943,2362937,42,2,riyamehta1819@gmail.com,Series C,Medium,Hyderabad
+1820,Arjun Singh,Agritech,266413,2466912,3,30,arjunsingh1820@gmail.com,Series B,Medium,Ahmedabad
+1821,Aarav Mehta,FinTech,283940,3499333,14,4,aaravmehta1821@gmail.com,Series B,Medium,Mumbai
+1822,Meera Patel,AI,241233,1354881,47,7,meerapatel1822@gmail.com,Series A,Medium,Kolkata
+1823,Rohan Gupta,HealthTech,388441,1899266,9,30,rohangupta1823@gmail.com,Seed,High,Mumbai
+1824,Diya Nair,AI,485121,3496804,45,24,diyanair1824@gmail.com,Pre-Seed,Low,Bangalore
+1825,Neha Reddy,E-Commerce,499011,3995681,4,7,nehareddy1825@gmail.com,Series B,High,Mumbai
+1826,Rohan Verma,FinTech,383423,1041250,42,10,rohanverma1826@gmail.com,Seed,Medium,Mumbai
+1827,Reyansh Gupta,FinTech,141172,2610600,22,14,reyanshgupta1827@gmail.com,Series C,Medium,Chennai
+1828,Meera Singh,AI,238492,2771525,38,20,meerasingh1828@gmail.com,Venture Capital,Medium,Mumbai
+1829,Ishaan Gupta,EdTech,401495,2963062,5,15,ishaangupta1829@gmail.com,Bootstrapped,Low,Bangalore
+1830,Reyansh Singh,SaaS,375929,2386875,33,26,reyanshsingh1830@gmail.com,Seed,Medium,Kolkata
+1831,Pooja Kapoor,CleanTech,465142,4154804,17,16,poojakapoor1831@gmail.com,Series C,Medium,Hyderabad
+1832,Krishna Gupta,CleanTech,424119,2501392,17,12,krishnagupta1832@gmail.com,Series C,High,Pune
+1833,Neha Kapoor,E-Commerce,428131,4495970,24,16,nehakapoor1833@gmail.com,Series A,Low,Kolkata
+1834,Riya Reddy,HealthTech,321910,3704033,43,13,riyareddy1834@gmail.com,Venture Capital,Medium,Ahmedabad
+1835,Sneha Iyer,EdTech,376541,3037069,12,1,snehaiyer1835@gmail.com,Venture Capital,High,Bangalore
+1836,Arjun Singh,FinTech,90225,2787388,20,11,arjunsingh1836@gmail.com,Seed,Medium,Mumbai
+1837,Ananya Iyer,AI,125659,863043,19,6,ananyaiyer1837@gmail.com,Series B,Low,Chennai
+1838,Diya Nair,AI,199611,1944230,21,24,diyanair1838@gmail.com,Series A,Medium,Mumbai
+1839,Kavya Gupta,SaaS,430291,2447664,29,21,kavyagupta1839@gmail.com,Pre-Seed,Medium,Ahmedabad
+1840,Arjun Reddy,E-Commerce,74338,614539,13,18,arjunreddy1840@gmail.com,Pre-Seed,Low,Kolkata
+1841,Vivaan Iyer,AI,153802,2209615,42,9,vivaaniyer1841@gmail.com,Series A,Medium,Chennai
+1842,Aisha Patel,HealthTech,415045,1244715,19,18,aishapatel1842@gmail.com,Pre-Seed,Medium,Ahmedabad
+1843,Sneha Reddy,CleanTech,153163,4885559,27,11,snehareddy1843@gmail.com,Series B,High,Pune
+1844,Sai Nair,AI,138857,2155442,36,13,sainair1844@gmail.com,Pre-Seed,High,Chennai
+1845,Pooja Verma,FinTech,69149,3423974,40,18,poojaverma1845@gmail.com,Pre-Seed,Low,Ahmedabad
+1846,Kavya Reddy,E-Commerce,277727,1152375,18,28,kavyareddy1846@gmail.com,Series A,Low,Chennai
+1847,Neha Reddy,HealthTech,347444,1251980,30,3,nehareddy1847@gmail.com,Pre-Seed,Low,Mumbai
+1848,Ishaan Sharma,SaaS,57888,1300980,43,22,ishaansharma1848@gmail.com,Pre-Seed,Low,Delhi
+1849,Sai Sharma,AI,98896,4837554,26,2,saisharma1849@gmail.com,Series B,Low,Chennai
+1850,Diya Kapoor,Agritech,180685,4526916,50,9,diyakapoor1850@gmail.com,Pre-Seed,Low,Pune
+1851,Riya Sharma,AI,77597,4345728,10,15,riyasharma1851@gmail.com,Series A,High,Mumbai
+1852,Ananya Gupta,SaaS,88888,3338089,6,25,ananyagupta1852@gmail.com,Pre-Seed,High,Hyderabad
+1853,Sneha Sharma,HealthTech,242726,2115013,3,19,snehasharma1853@gmail.com,Series C,Medium,Ahmedabad
+1854,Ananya Singh,SaaS,390115,942803,6,11,ananyasingh1854@gmail.com,Series C,Low,Bangalore
+1855,Rohan Nair,EdTech,50904,2012506,36,6,rohannair1855@gmail.com,Bootstrapped,High,Chennai
+1856,Aarav Iyer,E-Commerce,75471,2805927,40,16,aaraviyer1856@gmail.com,Seed,Low,Pune
+1857,Diya Nair,AI,393912,1634657,20,5,diyanair1857@gmail.com,Series B,High,Ahmedabad
+1858,Aisha Mehta,FinTech,296334,1722829,38,13,aishamehta1858@gmail.com,Pre-Seed,High,Chennai
+1859,Meera Kapoor,CleanTech,123197,4612535,5,17,meerakapoor1859@gmail.com,Venture Capital,Medium,Mumbai
+1860,Vivaan Verma,EdTech,188696,2141101,34,13,vivaanverma1860@gmail.com,Venture Capital,Low,Delhi
+1861,Vivaan Singh,AI,66643,4666788,4,12,vivaansingh1861@gmail.com,Series A,Low,Delhi
+1862,Ishaan Gupta,EdTech,126476,4294367,41,4,ishaangupta1862@gmail.com,Series C,Low,Bangalore
+1863,Meera Sharma,SaaS,481895,3067129,42,17,meerasharma1863@gmail.com,Series B,High,Chennai
+1864,Pooja Sharma,Agritech,475383,622682,9,24,poojasharma1864@gmail.com,Venture Capital,Medium,Delhi
+1865,Sai Verma,Agritech,318568,4290493,39,24,saiverma1865@gmail.com,Seed,Medium,Bangalore
+1866,Arjun Mehta,CleanTech,174906,4663933,27,2,arjunmehta1866@gmail.com,Series B,High,Ahmedabad
+1867,Priya Nair,HealthTech,131506,4654485,44,19,priyanair1867@gmail.com,Pre-Seed,Low,Bangalore
+1868,Sai Verma,AI,288904,1586210,36,11,saiverma1868@gmail.com,Pre-Seed,High,Ahmedabad
+1869,Pooja Patel,AI,385169,1935914,47,19,poojapatel1869@gmail.com,Seed,Medium,Bangalore
+1870,Pooja Verma,FinTech,231349,3417438,21,11,poojaverma1870@gmail.com,Bootstrapped,Low,Chennai
+1871,Krishna Verma,SaaS,236077,935726,38,20,krishnaverma1871@gmail.com,Venture Capital,Low,Delhi
+1872,Aarav Reddy,Agritech,405997,3268312,42,27,aaravreddy1872@gmail.com,Series B,High,Pune
+1873,Vivaan Iyer,FinTech,439476,1260811,3,30,vivaaniyer1873@gmail.com,Series C,Medium,Ahmedabad
+1874,Neha Iyer,HealthTech,165003,4563546,24,21,nehaiyer1874@gmail.com,Series A,Low,Kolkata
+1875,Sai Sharma,FinTech,432582,2724069,45,18,saisharma1875@gmail.com,Bootstrapped,High,Kolkata
+1876,Aisha Mehta,HealthTech,306299,2073632,46,23,aishamehta1876@gmail.com,Pre-Seed,Medium,Hyderabad
+1877,Aisha Singh,FinTech,52385,3221895,14,14,aishasingh1877@gmail.com,Pre-Seed,Medium,Chennai
+1878,Aditya Verma,CleanTech,279020,1462168,29,14,adityaverma1878@gmail.com,Series A,Medium,Hyderabad
+1879,Kavya Mehta,EdTech,174953,3241630,41,2,kavyamehta1879@gmail.com,Pre-Seed,High,Bangalore
+1880,Ishaan Mehta,EdTech,128027,4796492,17,30,ishaanmehta1880@gmail.com,Series A,High,Ahmedabad
+1881,Priya Sharma,HealthTech,353933,1306332,44,29,priyasharma1881@gmail.com,Series C,Low,Hyderabad
+1882,Arjun Patel,EdTech,247243,4742486,16,16,arjunpatel1882@gmail.com,Series B,High,Ahmedabad
+1883,Arjun Nair,FinTech,138874,2133993,20,6,arjunnair1883@gmail.com,Series C,High,Bangalore
+1884,Aisha Sharma,FinTech,357560,4255379,4,26,aishasharma1884@gmail.com,Series C,Medium,Delhi
+1885,Aisha Verma,EdTech,460227,3145323,9,28,aishaverma1885@gmail.com,Bootstrapped,Medium,Delhi
+1886,Vihaan Gupta,E-Commerce,409014,2659227,38,2,vihaangupta1886@gmail.com,Series C,High,Ahmedabad
+1887,Arjun Verma,E-Commerce,226806,2183188,19,20,arjunverma1887@gmail.com,Seed,Medium,Hyderabad
+1888,Krishna Singh,E-Commerce,305990,4225620,49,16,krishnasingh1888@gmail.com,Venture Capital,High,Delhi
+1889,Ananya Reddy,E-Commerce,159666,3556796,28,17,ananyareddy1889@gmail.com,Series B,High,Kolkata
+1890,Ishaan Iyer,E-Commerce,375618,3543114,50,14,ishaaniyer1890@gmail.com,Series B,Medium,Kolkata
+1891,Meera Nair,EdTech,376798,4840078,30,10,meeranair1891@gmail.com,Series A,High,Mumbai
+1892,Krishna Verma,EdTech,319042,4002393,33,18,krishnaverma1892@gmail.com,Bootstrapped,High,Delhi
+1893,Rohan Reddy,CleanTech,179430,2909720,18,2,rohanreddy1893@gmail.com,Series B,Medium,Chennai
+1894,Neha Mehta,HealthTech,79723,4280796,42,21,nehamehta1894@gmail.com,Seed,High,Bangalore
+1895,Ananya Singh,EdTech,219538,4620897,16,1,ananyasingh1895@gmail.com,Seed,Low,Delhi
+1896,Neha Kapoor,CleanTech,72598,4544619,9,26,nehakapoor1896@gmail.com,Bootstrapped,High,Kolkata
+1897,Arjun Mehta,Agritech,311829,3151323,42,5,arjunmehta1897@gmail.com,Series B,High,Bangalore
+1898,Meera Kapoor,SaaS,202590,3673777,21,16,meerakapoor1898@gmail.com,Pre-Seed,Low,Chennai
+1899,Krishna Mehta,SaaS,238015,1459801,13,11,krishnamehta1899@gmail.com,Seed,High,Pune
+1900,Arjun Iyer,E-Commerce,155090,3798233,44,27,arjuniyer1900@gmail.com,Series B,Low,Hyderabad
+1901,Meera Sharma,SaaS,228949,4059970,4,2,meerasharma1901@gmail.com,Bootstrapped,Medium,Hyderabad
+1902,Sai Verma,SaaS,158116,2614496,16,4,saiverma1902@gmail.com,Series C,High,Pune
+1903,Pooja Reddy,HealthTech,455727,4735895,21,2,poojareddy1903@gmail.com,Venture Capital,Medium,Mumbai
+1904,Vivaan Nair,HealthTech,422100,3260558,7,25,vivaannair1904@gmail.com,Seed,High,Hyderabad
+1905,Riya Gupta,HealthTech,495152,4857927,30,29,riyagupta1905@gmail.com,Pre-Seed,Low,Pune
+1906,Kavya Gupta,EdTech,446123,1819016,20,17,kavyagupta1906@gmail.com,Series A,High,Mumbai
+1907,Ishaan Kapoor,EdTech,234818,3246176,20,13,ishaankapoor1907@gmail.com,Series A,Medium,Ahmedabad
+1908,Arjun Singh,EdTech,381909,1834953,46,2,arjunsingh1908@gmail.com,Bootstrapped,Low,Pune
+1909,Kavya Verma,EdTech,221894,3653537,22,7,kavyaverma1909@gmail.com,Series A,Medium,Chennai
+1910,Sneha Iyer,SaaS,118827,4184720,7,4,snehaiyer1910@gmail.com,Series C,Medium,Pune
+1911,Ishaan Kapoor,HealthTech,95487,1552544,49,14,ishaankapoor1911@gmail.com,Series A,Medium,Mumbai
+1912,Aisha Verma,HealthTech,363615,2843468,20,3,aishaverma1912@gmail.com,Series A,High,Hyderabad
+1913,Sneha Mehta,Agritech,145434,2515563,11,5,snehamehta1913@gmail.com,Seed,Medium,Pune
+1914,Arjun Singh,E-Commerce,249877,1911509,6,9,arjunsingh1914@gmail.com,Venture Capital,High,Hyderabad
+1915,Aisha Patel,CleanTech,89179,3859270,4,27,aishapatel1915@gmail.com,Series C,Low,Delhi
+1916,Vihaan Kapoor,Agritech,163407,3434292,19,25,vihaankapoor1916@gmail.com,Series A,High,Ahmedabad
+1917,Diya Sharma,E-Commerce,227242,3694197,28,3,diyasharma1917@gmail.com,Venture Capital,High,Ahmedabad
+1918,Arjun Gupta,CleanTech,132041,1878942,45,6,arjungupta1918@gmail.com,Bootstrapped,Medium,Kolkata
+1919,Aisha Patel,E-Commerce,122928,780709,17,4,aishapatel1919@gmail.com,Bootstrapped,High,Hyderabad
+1920,Aisha Verma,E-Commerce,110112,2850955,32,16,aishaverma1920@gmail.com,Seed,Medium,Bangalore
+1921,Ananya Nair,E-Commerce,366578,1199188,29,7,ananyanair1921@gmail.com,Seed,Low,Bangalore
+1922,Neha Sharma,E-Commerce,399501,2917086,38,16,nehasharma1922@gmail.com,Venture Capital,Low,Chennai
+1923,Ananya Reddy,AI,204633,3980552,25,20,ananyareddy1923@gmail.com,Series A,Medium,Chennai
+1924,Ananya Nair,Agritech,78792,4861768,14,29,ananyanair1924@gmail.com,Venture Capital,Low,Ahmedabad
+1925,Neha Singh,AI,398471,4496963,32,20,nehasingh1925@gmail.com,Pre-Seed,High,Pune
+1926,Sneha Singh,Agritech,351970,4194157,44,9,snehasingh1926@gmail.com,Seed,Medium,Pune
+1927,Ishaan Patel,SaaS,489035,2793338,37,22,ishaanpatel1927@gmail.com,Series C,Medium,Mumbai
+1928,Vivaan Singh,HealthTech,275885,1197028,13,11,vivaansingh1928@gmail.com,Venture Capital,Medium,Mumbai
+1929,Sneha Kapoor,E-Commerce,67185,4638369,8,28,snehakapoor1929@gmail.com,Series C,High,Bangalore
+1930,Vivaan Gupta,SaaS,319407,2755200,49,12,vivaangupta1930@gmail.com,Series A,High,Mumbai
+1931,Pooja Kapoor,E-Commerce,92257,3997281,7,9,poojakapoor1931@gmail.com,Series C,Low,Delhi
+1932,Pooja Gupta,CleanTech,80083,3201652,26,7,poojagupta1932@gmail.com,Seed,Low,Delhi
+1933,Kavya Kapoor,CleanTech,89846,816392,17,29,kavyakapoor1933@gmail.com,Series B,Medium,Hyderabad
+1934,Sneha Verma,FinTech,411074,4438245,14,21,snehaverma1934@gmail.com,Pre-Seed,Medium,Chennai
+1935,Arjun Mehta,FinTech,419859,3806578,42,3,arjunmehta1935@gmail.com,Seed,Medium,Chennai
+1936,Arjun Verma,AI,396106,3295578,35,17,arjunverma1936@gmail.com,Seed,High,Chennai
+1937,Meera Singh,EdTech,219512,1649524,44,5,meerasingh1937@gmail.com,Series A,Medium,Kolkata
+1938,Ishaan Nair,SaaS,276962,2952800,15,10,ishaannair1938@gmail.com,Series C,Medium,Pune
+1939,Vihaan Singh,SaaS,305640,1401208,46,8,vihaansingh1939@gmail.com,Seed,High,Kolkata
+1940,Vivaan Kapoor,SaaS,173846,3969096,47,3,vivaankapoor1940@gmail.com,Bootstrapped,High,Pune
+1941,Aisha Iyer,AI,271305,1703533,33,8,aishaiyer1941@gmail.com,Series C,High,Chennai
+1942,Ishaan Verma,EdTech,350537,3734359,2,19,ishaanverma1942@gmail.com,Series B,High,Ahmedabad
+1943,Reyansh Sharma,E-Commerce,82135,772524,6,13,reyanshsharma1943@gmail.com,Pre-Seed,Medium,Ahmedabad
+1944,Sai Singh,CleanTech,393634,3352817,49,5,saisingh1944@gmail.com,Venture Capital,Low,Kolkata
+1945,Ananya Iyer,CleanTech,472941,1131145,33,5,ananyaiyer1945@gmail.com,Pre-Seed,Low,Ahmedabad
+1946,Kavya Gupta,EdTech,343021,2358427,44,22,kavyagupta1946@gmail.com,Bootstrapped,Low,Hyderabad
+1947,Riya Sharma,Agritech,383862,3967127,38,24,riyasharma1947@gmail.com,Pre-Seed,Medium,Hyderabad
+1948,Priya Mehta,Agritech,494043,2085521,50,5,priyamehta1948@gmail.com,Series A,Medium,Mumbai
+1949,Pooja Verma,E-Commerce,211370,1051345,46,23,poojaverma1949@gmail.com,Series C,High,Chennai
+1950,Priya Nair,CleanTech,326597,2456079,24,2,priyanair1950@gmail.com,Pre-Seed,Medium,Delhi
+1951,Meera Kapoor,SaaS,421615,1023733,8,9,meerakapoor1951@gmail.com,Series A,Low,Bangalore
+1952,Vihaan Sharma,SaaS,90740,731358,32,27,vihaansharma1952@gmail.com,Bootstrapped,High,Ahmedabad
+1953,Diya Kapoor,CleanTech,372960,4310731,25,1,diyakapoor1953@gmail.com,Series C,Low,Mumbai
+1954,Krishna Iyer,AI,343422,2219303,32,11,krishnaiyer1954@gmail.com,Series A,Medium,Mumbai
+1955,Aarav Reddy,E-Commerce,445706,1048474,13,2,aaravreddy1955@gmail.com,Series C,High,Mumbai
+1956,Ishaan Gupta,CleanTech,221876,2415199,6,15,ishaangupta1956@gmail.com,Seed,Medium,Hyderabad
+1957,Priya Reddy,AI,244728,697852,25,15,priyareddy1957@gmail.com,Series C,Low,Chennai
+1958,Riya Reddy,SaaS,271400,1767894,47,14,riyareddy1958@gmail.com,Series B,Low,Delhi
+1959,Ishaan Sharma,AI,348953,2868458,36,24,ishaansharma1959@gmail.com,Series C,High,Bangalore
+1960,Ananya Gupta,HealthTech,438043,3988759,40,29,ananyagupta1960@gmail.com,Seed,Low,Pune
+1961,Reyansh Iyer,E-Commerce,329640,4611777,41,26,reyanshiyer1961@gmail.com,Series A,Low,Bangalore
+1962,Riya Gupta,EdTech,451990,1803654,5,10,riyagupta1962@gmail.com,Series B,Medium,Mumbai
+1963,Meera Sharma,HealthTech,474101,2973623,26,12,meerasharma1963@gmail.com,Venture Capital,Low,Bangalore
+1964,Aisha Iyer,SaaS,203629,924141,32,18,aishaiyer1964@gmail.com,Bootstrapped,Medium,Hyderabad
+1965,Aarav Gupta,E-Commerce,121570,2225081,45,1,aaravgupta1965@gmail.com,Venture Capital,Low,Mumbai
+1966,Pooja Singh,EdTech,186361,2930539,25,2,poojasingh1966@gmail.com,Series C,Medium,Hyderabad
+1967,Sneha Iyer,SaaS,464084,4959013,42,19,snehaiyer1967@gmail.com,Series C,Low,Pune
+1968,Reyansh Verma,EdTech,287714,3306387,2,29,reyanshverma1968@gmail.com,Bootstrapped,High,Hyderabad
+1969,Riya Mehta,HealthTech,242236,693360,43,5,riyamehta1969@gmail.com,Pre-Seed,Low,Ahmedabad
+1970,Sneha Reddy,FinTech,412615,895860,30,7,snehareddy1970@gmail.com,Series B,Low,Delhi
+1971,Kavya Kapoor,AI,79394,2456464,14,26,kavyakapoor1971@gmail.com,Series A,High,Bangalore
+1972,Riya Sharma,EdTech,217874,816842,40,20,riyasharma1972@gmail.com,Series C,High,Chennai
+1973,Priya Mehta,EdTech,488333,3228515,14,3,priyamehta1973@gmail.com,Series C,High,Hyderabad
+1974,Krishna Kapoor,EdTech,114404,1972033,15,16,krishnakapoor1974@gmail.com,Pre-Seed,Low,Bangalore
+1975,Kavya Nair,CleanTech,461766,4132583,39,6,kavyanair1975@gmail.com,Bootstrapped,Medium,Hyderabad
+1976,Ishaan Kapoor,CleanTech,132084,2968292,27,5,ishaankapoor1976@gmail.com,Series C,Medium,Chennai
+1977,Ananya Iyer,CleanTech,130274,2778088,11,14,ananyaiyer1977@gmail.com,Venture Capital,High,Bangalore
+1978,Vivaan Nair,HealthTech,395681,4884079,49,8,vivaannair1978@gmail.com,Series C,Low,Chennai
+1979,Aarav Patel,EdTech,463018,1097015,49,21,aaravpatel1979@gmail.com,Seed,High,Kolkata
+1980,Riya Kapoor,AI,372494,3551351,41,20,riyakapoor1980@gmail.com,Series C,High,Ahmedabad
+1981,Ishaan Singh,AI,58920,4884911,5,12,ishaansingh1981@gmail.com,Series A,High,Bangalore
+1982,Arjun Patel,HealthTech,284136,1209018,31,28,arjunpatel1982@gmail.com,Series B,High,Kolkata
+1983,Kavya Sharma,AI,69093,1510965,37,20,kavyasharma1983@gmail.com,Venture Capital,Medium,Kolkata
+1984,Priya Kapoor,CleanTech,72995,2938131,31,9,priyakapoor1984@gmail.com,Bootstrapped,Medium,Kolkata
+1985,Rohan Singh,E-Commerce,495993,4674019,18,9,rohansingh1985@gmail.com,Bootstrapped,Medium,Mumbai
+1986,Vihaan Reddy,HealthTech,162946,4049330,44,14,vihaanreddy1986@gmail.com,Series A,Medium,Mumbai
+1987,Vihaan Gupta,SaaS,307657,4733900,48,10,vihaangupta1987@gmail.com,Series C,Medium,Mumbai
+1988,Sai Reddy,AI,202846,1416701,13,10,saireddy1988@gmail.com,Seed,Low,Hyderabad
+1989,Neha Reddy,HealthTech,404434,2879699,13,3,nehareddy1989@gmail.com,Venture Capital,Medium,Chennai
+1990,Aarav Iyer,AI,113071,2431380,32,21,aaraviyer1990@gmail.com,Series C,Low,Pune
+1991,Krishna Gupta,E-Commerce,202061,3782046,6,11,krishnagupta1991@gmail.com,Series C,High,Pune
+1992,Riya Reddy,Agritech,224074,3760319,29,7,riyareddy1992@gmail.com,Venture Capital,High,Pune
+1993,Riya Mehta,FinTech,325444,1270304,29,18,riyamehta1993@gmail.com,Pre-Seed,Medium,Kolkata
+1994,Reyansh Gupta,Agritech,246643,4356505,39,20,reyanshgupta1994@gmail.com,Series C,High,Mumbai
+1995,Reyansh Verma,SaaS,146287,4315147,24,14,reyanshverma1995@gmail.com,Venture Capital,Medium,Kolkata
+1996,Krishna Mehta,SaaS,155803,2810723,42,30,krishnamehta1996@gmail.com,Series A,Low,Mumbai
+1997,Ishaan Singh,Agritech,473368,1987112,6,27,ishaansingh1997@gmail.com,Series B,Low,Bangalore
+1998,Pooja Kapoor,E-Commerce,271429,4290308,38,19,poojakapoor1998@gmail.com,Series B,High,Chennai
+1999,Rohan Singh,CleanTech,129385,2154539,48,13,rohansingh1999@gmail.com,Series A,Low,Delhi
+2000,Diya Kapoor,HealthTech,228528,3834531,40,27,diyakapoor2000@gmail.com,Bootstrapped,Medium,Ahmedabad

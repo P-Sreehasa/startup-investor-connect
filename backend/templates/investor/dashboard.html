@@ -1,0 +1,294 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="ui container" style="padding-top: 30px; padding-bottom: 50px;">
+
+    <!-- Profile Section -->
+    <div class="ui segment profile-segment">
+        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+            <div style="background: #F1F5F9; color: var(--accent); padding: 12px; border-radius: 50%;">
+                <i class="briefcase icon large" style="margin:0;"></i>
+            </div>
+            <div>
+                <h2 class="ui header" style="margin: 0; color: var(--primary);">
+                    {{ investor.Name }}
+                    <div class="sub header" style="margin-top: 5px;">Investor Profile</div>
+                </h2>
+            </div>
+        </div>
+
+        <div class="ui divider"></div>
+
+        <div class="ui two column stackable grid">
+            <div class="column">
+                <div class="ui list">
+                    <div class="item">
+                        <i class="envelope outline icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Email</div>
+                            <span style="font-weight: 600;">{{ investor.Email }}</span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="map marker alternate icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Location</div>
+                            <span style="font-weight: 600;">{{ investor.Location }}</span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="tags icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Preferred Sectors</div>
+                            <span style="font-weight: 600;">{{ investor.Preferred_sectors
+                                }}</span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="chart line icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Stage Preference</div>
+                            <span style="font-weight: 600;">{{ investor.Stage_preference
+                                }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="column">
+                <div class="ui list">
+                    <div class="item">
+                        <i class="money bill alternate outline icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Investment Range</div>
+                            <span style="font-weight: 600;">₹{{ investor.Min_investment }} -
+                                ₹{{ investor.Max_investment }}</span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="shield alternate icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Risk Tolerance</div>
+                            <span style="font-weight: 600;">{{ investor.Risk_tolerance
+                                }}</span>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <i class="users icon text-accent"></i>
+                        <div class="content">
+                            <div class="header text-secondary">Preferred Team Size</div>
+                            <span style="font-weight: 600;">{{ investor.Preferred_team_size
+                                }}</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Matches Section -->
+    <h3 class="ui header dividing" style="margin-top: 40px;">
+        <i class="rocket icon text-accent"></i>
+        <div class="content">Top Startup Matches</div>
+    </h3>
+
+    {% if matches %}
+    <!-- Cards Section -->
+    <div class="ui stackable two column grid">
+        {% for match in matches %}
+        <div class="column">
+            <div class="ui fluid card">
+                <div class="content">
+                    {% with is_modal=False, st=match, modal_id=loop.index %}
+                    {% include 'investor/startup_card_content.html' %}
+                    {% endwith %}
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Modals Section -->
+    {% for match in matches %}
+    <div class="ui modal" id="modal-{{ loop.index }}">
+        <i class="close icon"></i>
+        <div class="header">
+            Matches in {{ match.range_group }} Range
+        </div>
+        <div class="scrolling content">
+            {% if match.range_group == "90-100" %}
+            <div class="ui success message">
+                <div class="header">Elite Match! (90-100%)</div>
+                <p>These startups are highly aligned with your investment thesis.</p>
+            </div>
+            {% elif match.range_group == "80-89" %}
+            <div class="ui info message">
+                <div class="header">Strong Match (80-89%)</div>
+                <p>Great potential. Review these startups carefully.</p>
+            </div>
+            {% elif match.range_group == "70-79" %}
+            <div class="ui warning message">
+                <div class="header">Good Match (70-79%)</div>
+                <p>Solid options, but might need more due diligence.</p>
+            </div>
+            {% endif %}
+
+            {% if match.related_matches %}
+            <div class="ui stackable two column grid">
+                {% for sub_match in match.related_matches %}
+                <div class="column">
+                    <div class="ui fluid card">
+                        <div class="content">
+                            {% with is_modal=True, st=sub_match, modal_id=loop.index %}
+                            {% include 'investor/startup_card_content.html' %}
+                            {% endwith %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="ui message">
+                <p>No other matches in this range.</p>
+            </div>
+            {% endif %}
+        </div>
+        <div class="actions">
+            <div class="ui black deny button">
+                Close
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+
+    {% elif show_broad_prompt %}
+    <div class="ui message info">
+        <div class="header">No exact matches found</div>
+        <p>We couldn't find startups perfectly matching your specific sectors. However, we found startups in the broader
+            category.</p>
+        <button class="ui button primary"
+            onclick="document.getElementById('broad-matches-container').style.display='block'; this.style.display='none';">
+            View Broad Matches
+        </button>
+    </div>
+
+    <!-- Hidden Broad Matches Container -->
+    <div id="broad-matches-container" style="display: none;">
+        <h3 class="ui header">Matches in Broad Sector</h3>
+
+        <div class="ui stackable two column grid">
+            {% for match in broad_matches.matches %}
+            <div class="column">
+                <div class="ui fluid card">
+                    <div class="content">
+                        {% with is_modal=False, st=match, modal_id=loop.index + 100 %}
+                        {% include 'investor/startup_card_content.html' %}
+                        {% endwith %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Broad Matches Below 70 -->
+        {% if broad_matches.below_70_matches %}
+        <h4 class="ui horizontal divider header">
+            Other Potential Matches
+        </h4>
+        <div class="ui stackable two column grid">
+            {% for match in broad_matches.below_70_matches %}
+            <div class="column">
+                <div class="ui fluid card" style="opacity: 0.8;">
+                    <div class="content">
+                        {% with is_modal=False, st=match, modal_id=loop.index + 200 %}
+                        {% include 'investor/startup_card_content.html' %}
+                        {% endwith %}
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Modals for Broad Matches -->
+    {% for match in broad_matches.matches %}
+    <div class="ui modal" id="modal-{{ loop.index + 100 }}">
+        <i class="close icon"></i>
+        <div class="header">
+            Matches in {{ match.range_group }} Range (Broad Match)
+        </div>
+        <div class="scrolling content">
+            {% if match.related_matches %}
+            <div class="ui stackable two column grid">
+                {% for sub_match in match.related_matches %}
+                <div class="column">
+                    <div class="ui fluid card">
+                        <div class="content">
+                            {% with is_modal=True, st=sub_match, modal_id=loop.index + 300 %}
+                            {% include 'investor/startup_card_content.html' %}
+                            {% endwith %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="ui message">
+                <p>No other matches in this range.</p>
+            </div>
+            {% endif %}
+        </div>
+        <div class="actions">
+            <div class="ui black deny button">Close</div>
+        </div>
+    </div>
+    {% endfor %}
+
+    {% else %}
+    <div class="ui message warning">
+        <div class="header">No Matches Found</div>
+        <p>We couldn't find any startups matching your criteria right now. Check back later!</p>
+    </div>
+    {% endif %}
+
+</div>
+
+<script>
+    // Helper functions to clean up inline JS and fix linter errors
+    function toggleWhyMatch(btn) {
+        var el = btn.nextElementSibling;
+        el.style.display = (el.style.display === 'none') ? 'block' : 'none';
+    }
+
+    function toggleDetails(btn) {
+        var container = btn.parentElement;
+        var full = container.querySelector('.pitch-full');
+        if (full.style.display === 'none') {
+            full.style.display = 'block';
+            btn.textContent = 'Hide Details';
+        } else {
+            full.style.display = 'none';
+            btn.textContent = 'View Details';
+        }
+    }
+
+    function toggleContact(btn) {
+        var container = btn.parentElement;
+        var contactInfo = container.querySelector('.contact-info');
+
+        if (contactInfo) {
+            if (contactInfo.style.display === 'none') {
+                contactInfo.style.display = 'block';
+                btn.textContent = 'Hide Contact';
+                btn.classList.remove('basic');
+                btn.classList.add('primary');
+            } else {
+                contactInfo.style.display = 'none';
+                btn.textContent = 'Show Contact';
+                btn.classList.remove('primary');
+                btn.classList.add('basic');
+            }
+        }
+    }
+</script>
+{% endblock %}
